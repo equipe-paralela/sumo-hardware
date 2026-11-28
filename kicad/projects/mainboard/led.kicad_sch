@@ -1534,7 +1534,7 @@
 		(uuid "6f2a8ca8-cc70-4dca-81a4-26ee116d4683")
 	)
 	(hierarchical_label "LRGB_DOUT_3V3"
-		(shape input)
+		(shape output)
 		(at 201.93 99.06 0)
 		(effects
 			(font
