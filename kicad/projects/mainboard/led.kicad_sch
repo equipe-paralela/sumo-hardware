@@ -5,10 +5,11 @@
 	(uuid "a8c8ad57-a153-4715-ab0f-637452986e5e")
 	(paper "A4")
 	(title_block
-		(title "dolphin/mainboard/led")
-		(date "2026-08-03")
-		(rev "v2")
+		(title "mainboard/led")
+		(date "2026-11-30")
+		(rev "v3")
 		(company "Equipe Paralela")
+		(comment 1 "designed by: Guilherme Nunes Trofino")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -1286,7 +1287,31 @@
 		)
 		(uuid "0798e187-d557-4dc2-b95d-d78a39f1a683")
 	)
-	(text "one per LED, place close to power lines"
+	(text "RGB Addressable LEDs"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "072ce972-74f7-449a-b6ce-3a779d6ae0a8")
+	)
+	(text "This project is avaliable at: https://github.com/equipe-paralela/sumo-hardware"
+		(exclude_from_sim no)
+		(at 231.394 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+		)
+		(uuid "12011e7c-69b2-4fa6-afba-fed535c7166d")
+	)
+	(text "one per LED, place close to power pins"
 		(exclude_from_sim no)
 		(at 95.25 86.36 0)
 		(effects
@@ -1297,6 +1322,18 @@
 			(justify left)
 		)
 		(uuid "56aa6ca9-feab-499f-a197-7b0817bef0dd")
+	)
+	(text "Addressable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.\n\nThe WS2812B RGB LEDs are not rated for 3V3 operation but they work with both 3V3 power and signals. If necessary, change their voltage to the 5V rating."
+		(exclude_from_sim no)
+		(at 31.75 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "85e97203-026e-4836-88b1-2ed61ba49500")
 	)
 	(junction
 		(at 111.76 88.9)
@@ -1546,7 +1583,7 @@
 	)
 	(symbol
 		(lib_id "dolphin:LOGO_Paralela_10MM")
-		(at 186.69 173.99 0)
+		(at 184.15 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1557,7 +1594,7 @@
 		(fields_autoplaced yes)
 		(uuid "123157eb-3492-4ab4-82ca-302cfb4476ed")
 		(property "Reference" "#G7"
-			(at 186.69 169.6231 0)
+			(at 184.15 167.0831 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1568,7 +1605,7 @@
 			)
 		)
 		(property "Value" "LOGO_10MM"
-			(at 186.69 178.3569 0)
+			(at 184.15 175.8169 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1579,7 +1616,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 173.99 0)
+			(at 184.15 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1590,7 +1627,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 173.99 0)
+			(at 184.15 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1601,7 +1638,7 @@
 			)
 		)
 		(property "Description" "Equipe Paralela 10mm logo"
-			(at 186.69 173.99 0)
+			(at 184.15 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2120,7 +2157,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 275.59 173.99 0)
+		(at 276.86 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2131,7 +2168,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5397d22-c223-49a9-a047-aa3d65cebf97")
 		(property "Reference" "#SYM6"
-			(at 275.59 167.005 0)
+			(at 276.86 167.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2142,7 +2179,7 @@
 			)
 		)
 		(property "Value" "Logo_Open_Hardware_Small"
-			(at 275.59 179.705 0)
+			(at 276.86 179.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2153,7 +2190,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 173.99 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2164,7 +2201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 173.99 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2175,7 +2212,7 @@
 			)
 		)
 		(property "Description" "Open Hardware logo, small"
-			(at 275.59 173.99 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
