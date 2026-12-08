@@ -1275,8 +1275,8 @@
 		)
 	)
 	(rectangle
-		(start 95.25 87.63)
-		(end 120.65 110.49)
+		(start 36.83 90.17)
+		(end 88.9 113.03)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1313,7 +1313,7 @@
 	)
 	(text "one per LED, place close to power pins"
 		(exclude_from_sim no)
-		(at 95.25 86.36 0)
+		(at 36.83 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1336,32 +1336,80 @@
 		(uuid "85e97203-026e-4836-88b1-2ed61ba49500")
 	)
 	(junction
-		(at 111.76 88.9)
+		(at 54.61 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cfd7ca3-1aea-402e-be38-1743e4ffb49c")
+	)
+	(junction
+		(at 80.01 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e9d4fc6-de6f-4bb8-ab6d-37edc65b5c97")
 	)
 	(junction
-		(at 111.76 109.22)
+		(at 67.31 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2af9fc57-ce13-476b-a749-8276fe86900e")
+	)
+	(junction
+		(at 158.75 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54b2ed27-1a8b-4a2e-bbfb-30afa7fa412b")
+	)
+	(junction
+		(at 158.75 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a52720a-d1be-4ba7-97e1-4a0aec878f95")
+	)
+	(junction
+		(at 54.61 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cb9042e-f248-4472-98ca-1d51eefdaa7c")
+	)
+	(junction
+		(at 196.85 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71a10395-2938-422e-997f-d5e5fa6baf8d")
+	)
+	(junction
+		(at 196.85 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "922fdf2f-aa41-4ec5-ab7a-4776ed310347")
+	)
+	(junction
+		(at 80.01 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98674c21-a845-4b79-90b5-72fb14541ca7")
 	)
 	(junction
-		(at 152.4 109.22)
+		(at 120.65 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de3d3b13-336e-40e1-8fc7-6085dbd8285e")
 	)
 	(junction
-		(at 152.4 88.9)
+		(at 120.65 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5fb965b-d3ac-48fc-82a9-b66c7257d545")
 	)
+	(junction
+		(at 67.31 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff76915f-4b6b-4464-ae94-c994d656d0a9")
+	)
 	(wire
 		(pts
-			(xy 190.5 109.22) (xy 190.5 106.68)
+			(xy 158.75 111.76) (xy 158.75 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1371,7 +1419,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 88.9) (xy 190.5 88.9)
+			(xy 120.65 91.44) (xy 158.75 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1381,7 +1429,17 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 102.87) (xy 99.06 109.22)
+			(xy 41.91 105.41) (xy 41.91 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b574136-50d3-4701-80e6-f7c1cb31a39d")
+	)
+	(wire
+		(pts
+			(xy 67.31 105.41) (xy 67.31 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1391,7 +1449,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 95.25) (xy 99.06 88.9)
+			(xy 67.31 97.79) (xy 67.31 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1401,7 +1459,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 88.9) (xy 152.4 91.44)
+			(xy 120.65 91.44) (xy 120.65 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1411,17 +1469,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 88.9) (xy 111.76 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "374693d2-98fb-442c-849f-32f329c5c4cc")
-	)
-	(wire
-		(pts
-			(xy 160.02 99.06) (xy 182.88 99.06)
+			(xy 128.27 101.6) (xy 151.13 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1431,7 +1479,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 88.9) (xy 111.76 95.25)
+			(xy 80.01 91.44) (xy 80.01 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1441,7 +1489,37 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 102.87) (xy 111.76 109.22)
+			(xy 204.47 101.6) (xy 227.33 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5449c94a-ebd4-4416-a65f-2121b486e145")
+	)
+	(wire
+		(pts
+			(xy 196.85 109.22) (xy 196.85 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b73ff24-d2be-4b39-a256-f45f714f2e7f")
+	)
+	(wire
+		(pts
+			(xy 234.95 93.98) (xy 234.95 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eeb4203-24ee-4b42-8cf3-088173eb8723")
+	)
+	(wire
+		(pts
+			(xy 80.01 105.41) (xy 80.01 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1451,7 +1529,37 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 109.22) (xy 152.4 111.76)
+			(xy 41.91 91.44) (xy 54.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67aecddc-7efa-4cad-a2d8-0746240e9a23")
+	)
+	(wire
+		(pts
+			(xy 196.85 111.76) (xy 158.75 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a81aad4-a445-428f-87d2-714509e41d8d")
+	)
+	(wire
+		(pts
+			(xy 234.95 109.22) (xy 234.95 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7002bd4f-2a5b-42ca-9fc0-f0a31f4b697a")
+	)
+	(wire
+		(pts
+			(xy 120.65 111.76) (xy 120.65 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1461,7 +1569,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 109.22) (xy 190.5 109.22)
+			(xy 120.65 111.76) (xy 158.75 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1471,7 +1579,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 109.22) (xy 152.4 109.22)
+			(xy 80.01 111.76) (xy 120.65 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1481,7 +1589,37 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 88.9) (xy 152.4 88.9)
+			(xy 54.61 105.41) (xy 54.61 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aab6ef4-0ea6-4419-9b5a-bcc992db8e81")
+	)
+	(wire
+		(pts
+			(xy 41.91 111.76) (xy 54.61 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b2e13b7-e3ab-478a-b88c-0a0b8522ff61")
+	)
+	(wire
+		(pts
+			(xy 54.61 97.79) (xy 54.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f675e94-3974-4db1-a204-b01160849e0a")
+	)
+	(wire
+		(pts
+			(xy 80.01 91.44) (xy 120.65 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1491,7 +1629,27 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 99.06) (xy 144.78 99.06)
+			(xy 196.85 91.44) (xy 234.95 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8056f5d4-1060-4f35-a613-bc5718a2ebf9")
+	)
+	(wire
+		(pts
+			(xy 41.91 97.79) (xy 41.91 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d06943-27a8-4244-9bc6-b465bcce09c9")
+	)
+	(wire
+		(pts
+			(xy 111.76 101.6) (xy 113.03 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1501,7 +1659,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 86.36) (xy 152.4 88.9)
+			(xy 120.65 88.9) (xy 120.65 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1511,7 +1669,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 106.68) (xy 152.4 109.22)
+			(xy 242.57 101.6) (xy 245.11 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a243e03a-6d5b-47b7-870c-112c9ddf547e")
+	)
+	(wire
+		(pts
+			(xy 120.65 109.22) (xy 120.65 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1521,7 +1689,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 109.22) (xy 111.76 109.22)
+			(xy 67.31 111.76) (xy 80.01 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1531,7 +1699,17 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 88.9) (xy 190.5 91.44)
+			(xy 158.75 91.44) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0a4a1f2-1ff4-4ce9-9118-cd2f1c4036bc")
+	)
+	(wire
+		(pts
+			(xy 158.75 91.44) (xy 158.75 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1541,7 +1719,17 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 99.06) (xy 201.93 99.06)
+			(xy 54.61 111.76) (xy 67.31 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0210b7d-c86c-4556-9506-ef6067accd88")
+	)
+	(wire
+		(pts
+			(xy 166.37 101.6) (xy 189.23 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1549,8 +1737,48 @@
 		)
 		(uuid "c5ef3f4d-d9a2-49e4-b5ac-3e6337b17144")
 	)
+	(wire
+		(pts
+			(xy 196.85 93.98) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9db9172-d9dd-43d1-8bcf-9910657944f4")
+	)
+	(wire
+		(pts
+			(xy 67.31 91.44) (xy 80.01 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ec802f-4fa6-4853-825c-1d65b65a6656")
+	)
+	(wire
+		(pts
+			(xy 54.61 91.44) (xy 67.31 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dda01866-8936-4fab-b943-e9215a6167ec")
+	)
+	(wire
+		(pts
+			(xy 196.85 111.76) (xy 234.95 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed2c41e7-b8e9-4a39-8211-740fd30a0496")
+	)
 	(label "LRGB_1"
-		(at 171.45 99.06 0)
+		(at 139.7 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1559,9 +1787,40 @@
 		)
 		(uuid "1502ed77-196d-416e-9324-83d911225117")
 	)
+	(label "LRGB_3"
+		(at 215.9 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify bottom)
+		)
+		(uuid "4a008752-8600-4ee8-b083-dd5ddadb6c7e")
+	)
+	(label "LRGB_2"
+		(at 177.8 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify bottom)
+		)
+		(uuid "6c8be668-fd4d-4f5a-9ecb-d84ea887744c")
+	)
+	(hierarchical_label "LRGB_DOUT_3V3"
+		(shape output)
+		(at 245.11 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22f23fdf-5c1a-48dc-9397-ea728d129990")
+	)
 	(hierarchical_label "LRGB_DIN_3V3"
 		(shape input)
-		(at 143.51 99.06 180)
+		(at 111.76 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1569,17 +1828,6 @@
 			(justify right)
 		)
 		(uuid "6f2a8ca8-cc70-4dca-81a4-26ee116d4683")
-	)
-	(hierarchical_label "LRGB_DOUT_3V3"
-		(shape output)
-		(at 201.93 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9232db2-8ea1-4837-9057-28641353d1db")
 	)
 	(symbol
 		(lib_id "dolphin:LOGO_Paralela_10MM")
@@ -1659,7 +1907,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 190.5 99.06 0)
+		(at 234.95 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1667,9 +1915,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "34ab08a3-75ce-47fe-8dd3-f37bff6889c6")
-		(property "Reference" "D7"
-			(at 191.77 90.17 0)
+		(uuid "12f2bb9a-3db0-418d-86c7-dfdce6e8a253")
+		(property "Reference" "D10"
+			(at 236.22 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1680,7 +1928,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 191.77 92.71 0)
+			(at 236.22 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1691,7 +1939,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 191.77 106.68 0)
+			(at 236.22 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1703,7 +1951,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 193.04 108.585 0)
+			(at 237.49 111.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1715,7 +1963,96 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 190.5 99.06 0)
+			(at 234.95 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a293326-865e-4cde-b843-c3676806d93c")
+		)
+		(pin "4"
+			(uuid "09a21ed0-76b9-4148-b1b9-9714c08abc07")
+		)
+		(pin "1"
+			(uuid "beb21075-cabb-466c-bd93-45b24e71902a")
+		)
+		(pin "3"
+			(uuid "d0e26f0c-6e78-4bb2-bf75-ad5c66889600")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/e5bd3834-e249-4a9f-a509-fa9135b420e9"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 158.75 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34ab08a3-75ce-47fe-8dd3-f37bff6889c6")
+		(property "Reference" "D7"
+			(at 160.02 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 160.02 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 161.29 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 158.75 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1747,8 +2084,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 152.4 111.76 0)
+		(lib_id "Device:C")
+		(at 54.61 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1757,30 +2094,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "612c064d-772f-48a8-a59a-e6af200602ad")
-		(property "Reference" "#PWR035"
-			(at 152.4 118.11 0)
-			(hide yes)
+		(uuid "4107abb0-afa9-447a-b9ec-408f57ba6a5d")
+		(property "Reference" "C7"
+			(at 58.42 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 152.4 116.84 0)
+		(property "Value" "1u"
+			(at 58.42 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 152.4 111.76 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 55.5752 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1791,7 +2129,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 111.76 0)
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc00a06e-7314-46cd-86ff-c1a4678a4487")
+		)
+		(pin "2"
+			(uuid "e5cf2ef7-2879-4c2a-b40e-dbdfde0d10d1")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/e5bd3834-e249-4a9f-a509-fa9135b420e9"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "612c064d-772f-48a8-a59a-e6af200602ad")
+		(property "Reference" "#PWR035"
+			(at 120.65 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1802,7 +2221,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 111.76 0)
+			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1826,7 +2245,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 111.76 99.06 0)
+		(at 80.01 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1837,7 +2256,7 @@
 		(fields_autoplaced yes)
 		(uuid "84d523bf-99fa-4882-b0b1-26527870a1c8")
 		(property "Reference" "C6"
-			(at 115.57 97.7899 0)
+			(at 83.82 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1848,7 +2267,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 115.57 100.3299 0)
+			(at 83.82 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1859,7 +2278,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 112.7252 102.87 0)
+			(at 80.9752 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1870,7 +2289,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 99.06 0)
+			(at 80.01 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1881,7 +2300,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 111.76 99.06 0)
+			(at 80.01 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1908,7 +2327,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 152.4 86.36 0)
+		(at 120.65 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1919,7 +2338,7 @@
 		(fields_autoplaced yes)
 		(uuid "9b2324b8-a6b8-4f6d-842f-31908462d1d2")
 		(property "Reference" "#PWR034"
-			(at 152.4 90.17 0)
+			(at 120.65 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1930,7 +2349,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 152.4 81.28 0)
+			(at 120.65 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1940,7 +2359,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 86.36 0)
+			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1951,7 +2370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 86.36 0)
+			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1962,7 +2381,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 152.4 86.36 0)
+			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1985,8 +2404,97 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812B")
+		(at 196.85 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5103504-4141-47a8-aa47-08fb5f62de25")
+		(property "Reference" "D8"
+			(at 198.12 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 198.12 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 198.12 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 199.39 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 196.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1a362a57-de27-4381-9d8e-b1c74091f9ec")
+		)
+		(pin "4"
+			(uuid "11f344de-9c7c-4c95-ba59-dd9d42f59ce3")
+		)
+		(pin "1"
+			(uuid "1820ad3e-8ff6-45de-b8a5-10c132e718c3")
+		)
+		(pin "3"
+			(uuid "2677a372-d3b2-4969-befd-867af919ffcb")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/e5bd3834-e249-4a9f-a509-fa9135b420e9"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 99.06 99.06 0)
+		(at 67.31 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1997,7 +2505,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6905877-a0b4-4f89-8c44-6555a83e2115")
 		(property "Reference" "C1"
-			(at 102.87 97.7899 0)
+			(at 71.12 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2008,7 +2516,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 102.87 100.3299 0)
+			(at 71.12 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2019,7 +2527,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 100.0252 102.87 0)
+			(at 68.2752 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2030,7 +2538,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 99.06 0)
+			(at 67.31 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,7 +2549,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 99.06 99.06 0)
+			(at 67.31 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2068,7 +2576,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 152.4 99.06 0)
+		(at 120.65 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2078,7 +2586,7 @@
 		(dnp no)
 		(uuid "e6eb051d-475f-4f6d-831f-5ba871e24f5d")
 		(property "Reference" "D6"
-			(at 153.67 90.17 0)
+			(at 121.92 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2089,7 +2597,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 153.67 92.71 0)
+			(at 121.92 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2100,7 +2608,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 153.67 106.68 0)
+			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2112,7 +2620,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 154.94 108.585 0)
+			(at 123.19 111.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2632,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 152.4 99.06 0)
+			(at 120.65 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2226,6 +2734,88 @@
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/e5bd3834-e249-4a9f-a509-fa9135b420e9"
 					(reference "#SYM6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 41.91 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fdc4dd69-be93-4af9-957e-79dbeb7604da")
+		(property "Reference" "C8"
+			(at 45.72 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 45.72 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 42.8752 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 41.91 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22d5b0cc-355f-47cf-9a80-08d54c3cefad")
+		)
+		(pin "2"
+			(uuid "2929a58c-2207-419b-9155-c93d92ef8bd8")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/e5bd3834-e249-4a9f-a509-fa9135b420e9"
+					(reference "C8")
 					(unit 1)
 				)
 			)

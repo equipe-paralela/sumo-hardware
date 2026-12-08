@@ -164,6 +164,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "dolphin:LOGO_Paralela_10MM"
 			(pin_names
 				(offset 1.016)
@@ -608,6 +731,19 @@
 		(uuid "11ad4f7e-d8e7-4db2-8c5e-5a8b362f01a9")
 	)
 	(rectangle
+		(start 105.41 149.86)
+		(end 157.48 165.1)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 72 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6cad08eb-1a01-4719-b008-412fc2822d8d")
+	)
+	(rectangle
 		(start 22.86 67.31)
 		(end 49.53 165.1)
 		(stroke
@@ -657,7 +793,7 @@
 		)
 		(uuid "36db11cb-941a-414c-93e9-6f16325b91c5")
 	)
-	(text "The Equipe Paralela team is always available if there are any questions are suggestions about this open source project."
+	(text "The Equipe Paralela team is always available if there are any questions or suggestions about this open source project."
 		(exclude_from_sim no)
 		(at 31.75 184.15 0)
 		(effects
@@ -680,6 +816,18 @@
 			(justify left)
 		)
 		(uuid "4b64e4d0-de00-4760-a6b6-49168468ddc7")
+	)
+	(text "mechanical supports"
+		(exclude_from_sim no)
+		(at 105.41 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "5083301c-6f57-4f04-9e23-cf4f8b112c74")
 	)
 	(text "inputs"
 		(exclude_from_sim no)
@@ -738,6 +886,22 @@
 			)
 		)
 		(uuid "fb9cf687-a859-4440-b3fd-51f2972fffa8")
+	)
+	(no_connect
+		(at 111.76 160.02)
+		(uuid "37cdc12b-f6af-49c9-a8cd-9d4552f2e51d")
+	)
+	(no_connect
+		(at 124.46 160.02)
+		(uuid "5c345686-ecfb-4f3a-96f7-8994600769b1")
+	)
+	(no_connect
+		(at 149.86 160.02)
+		(uuid "70f3af0e-daa9-4068-bf7e-94b366381e1e")
+	)
+	(no_connect
+		(at 137.16 160.02)
+		(uuid "b3914220-1ce1-416b-b999-b1b2620d781f")
 	)
 	(wire
 		(pts
@@ -6386,6 +6550,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 137.16 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33652817-82e9-4a39-8599-4e975dcb57a1")
+		(property "Reference" "H3"
+			(at 139.7 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 139.7 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1508289e-5f91-458a-9990-2ec1ee19ebeb")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
 		(at 276.86 173.99 0)
 		(unit 1)
@@ -6462,6 +6705,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 111.76 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60449508-8f93-4bfb-a49c-67b90fd4395b")
+		(property "Reference" "H1"
+			(at 114.3 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 114.3 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 111.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 111.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60266f49-ee50-46be-96a7-770fdcd41955")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "dolphin:LOGO_Paralela_10MM")
 		(at 184.15 171.45 0)
 		(unit 1)
@@ -6532,6 +6854,164 @@
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
 					(reference "#G3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 149.86 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a913e4b7-7570-446e-8c9a-d62b75822b0b")
+		(property "Reference" "H4"
+			(at 152.4 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 152.4 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c98b726c-597c-4f17-b0cc-30bf0d411bb5")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 124.46 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fad187fc-a5ff-4c81-9cb3-4906e47876fc")
+		(property "Reference" "H2"
+			(at 127 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 127 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b209c16-9bf2-4e9c-b20d-9f0a223b3bdb")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -6691,7 +7171,7 @@
 				(justify right)
 			)
 		)
-		(pin "IO10_3V3" bidirectional
+		(pin "IO16_3V3" bidirectional
 			(at 44.45 80.01 0)
 			(uuid "b499b591-a05a-466f-a1aa-9dd9fea66139")
 			(effects
@@ -6847,7 +7327,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_D+_5V" bidirectional
+		(pin "USB_5V_D+" bidirectional
 			(at 57.15 106.68 180)
 			(uuid "f8870875-8f3e-457f-ab56-8d9310d6b615")
 			(effects
@@ -6857,7 +7337,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_D-_5V" bidirectional
+		(pin "USB_5V_D-" bidirectional
 			(at 57.15 104.14 180)
 			(uuid "c3786d79-aa31-4ba5-a10f-630de115e82a")
 			(effects
@@ -7037,7 +7517,7 @@
 				(justify left)
 			)
 		)
-		(pin "IO10_3V3" bidirectional
+		(pin "IO16_3V3" bidirectional
 			(at 57.15 80.01 180)
 			(uuid "2adead39-356c-41a2-a0be-ce2063936a04")
 			(effects
@@ -7325,7 +7805,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_D-_5V" bidirectional
+		(pin "USB_5V_D-" bidirectional
 			(at 44.45 104.14 0)
 			(uuid "8239615b-c880-4d4b-b1ff-7532d8e47198")
 			(effects
@@ -7335,7 +7815,7 @@
 				(justify right)
 			)
 		)
-		(pin "USB_D+_5V" bidirectional
+		(pin "USB_5V_D+" bidirectional
 			(at 44.45 106.68 0)
 			(uuid "1b3b6fa5-269c-49eb-a069-c6dc2dd3b226")
 			(effects
