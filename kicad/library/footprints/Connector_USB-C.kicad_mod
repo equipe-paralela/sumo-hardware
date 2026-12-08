@@ -8,7 +8,7 @@
 		(at 0 -7 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "145022c6-36a4-434d-9b7f-746826e80350")
+		(uuid "505cde10-6d2a-4270-8628-ea13def85e1a")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "521ddb29-8c13-4849-91a4-035a4bd06e1d")
+		(uuid "dfb9a577-2d4c-4853-a0bb-94f9e4b21beb")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e042c4fa-b0d6-4840-9717-99c022efee83")
+		(uuid "cc6a9c5b-63ae-4d2d-8762-fbcc445e751d")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "18557d76-78c7-4853-b3c2-a1d617bf8337")
+		(uuid "d27e4cee-e398-47ae-9ec8-4e394f8d2a7f")
 		(effects
 			(font
 				(size 1 1)
@@ -253,13 +253,24 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/../../library/3d_models/Connector_USB-C.step"
 		(offset
-			(xyz 4.5 0 2.35)
+			(xyz 4.5 0 8.5)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
 			(xyz -90 -0 -90)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 3.75 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
 		)
 	)
 )
