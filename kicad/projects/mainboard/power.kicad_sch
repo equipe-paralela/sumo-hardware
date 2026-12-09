@@ -3879,6 +3879,12 @@
 		(uuid "bfae311d-d94c-4ab4-a0ea-0a3b6f44f8a1")
 	)
 	(junction
+		(at 114.3 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4d0d491-8563-4a06-bba1-c9e26322d6a0")
+	)
+	(junction
 		(at 165.1 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4285,6 +4291,16 @@
 			(type default)
 		)
 		(uuid "6de39245-adb0-4a68-a669-1c963c6ccf1a")
+	)
+	(wire
+		(pts
+			(xy 114.3 85.09) (xy 115.57 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71000aa3-6415-4444-8877-6ecccfe8c446")
 	)
 	(wire
 		(pts
@@ -4755,6 +4771,16 @@
 			(justify bottom)
 		)
 		(uuid "0d5d41a0-2691-4b76-a340-cf4317282dbd")
+	)
+	(label "PFET_VREF"
+		(at 115.57 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "599e4138-d351-4124-9b8e-cec5ad1c44b0")
 	)
 	(label "LED_3V3"
 		(at 256.54 86.36 0)

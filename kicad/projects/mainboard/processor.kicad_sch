@@ -3987,7 +3987,7 @@
 				)
 				(uuid "0432336f-d3b1-42d0-9ad9-d21f34a3ae5e")
 			)
-			(table_cell "MUX_SEL2_3V3"
+			(table_cell "MUX_SEL3_3V3"
 				(exclude_from_sim no)
 				(at 234.95 88.9 0)
 				(size 25.4 2.54)
@@ -4090,7 +4090,7 @@
 				)
 				(uuid "ca4f71f9-67b0-4fb6-a7fc-b05c02cd203b")
 			)
-			(table_cell "MS_RST_3V3"
+			(table_cell ""
 				(exclude_from_sim no)
 				(at 234.95 93.98 0)
 				(size 25.4 2.54)
@@ -4350,7 +4350,7 @@
 				)
 				(uuid "ff396a4b-649c-4edc-a82c-599df89cab9b")
 			)
-			(table_cell "MUX_SEL3_3V3"
+			(table_cell "MUX_SEL2_3V3"
 				(exclude_from_sim no)
 				(at 234.95 106.68 0)
 				(size 25.4 2.54)
@@ -4402,7 +4402,7 @@
 				)
 				(uuid "785418ce-d244-417a-adc5-49d57b6ab866")
 			)
-			(table_cell "ENC_R_B_3V3^{ (4)}"
+			(table_cell "ENC_R_A_3V3^{ (4)}"
 				(exclude_from_sim no)
 				(at 234.95 109.22 0)
 				(size 25.4 2.54)
@@ -4453,7 +4453,7 @@
 				)
 				(uuid "3e1a9a28-43e8-4c82-8a37-d854a1255ca1")
 			)
-			(table_cell "ENC_R_A_3V3^{ (4)}"
+			(table_cell "MS_RST_3V3^{ (4)}"
 				(exclude_from_sim no)
 				(at 234.95 111.76 0)
 				(size 25.4 2.54)
@@ -4465,6 +4465,7 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(thickness 0.1588)
 						(color 72 0 0 1)
 					)
 				)
@@ -4504,7 +4505,7 @@
 				)
 				(uuid "23a40e7f-99d4-4092-830f-713e77c358f3")
 			)
-			(table_cell ""
+			(table_cell "MS_OUT_3V3^{ (4)}"
 				(exclude_from_sim no)
 				(at 234.95 114.3 0)
 				(size 25.4 2.54)
@@ -4912,7 +4913,7 @@
 				)
 				(uuid "db559060-748b-4ddc-b8d5-4f3755e05316")
 			)
-			(table_cell "MS_OUT_3V3"
+			(table_cell "ESC_R_3V3"
 				(exclude_from_sim no)
 				(at 234.95 134.62 0)
 				(size 25.4 2.54)
@@ -4963,7 +4964,7 @@
 				)
 				(uuid "dca20474-f1f1-4c1c-9c06-50f030b22b60")
 			)
-			(table_cell "ESC_R_3V3"
+			(table_cell "ENC_R_B_3V3"
 				(exclude_from_sim no)
 				(at 234.95 137.16 0)
 				(size 25.4 2.54)
@@ -5035,6 +5036,17 @@
 		)
 		(uuid "10f74291-e0b7-481a-89ed-2157c0caea87")
 	)
+	(hierarchical_label "ENC_R_B_3V3"
+		(shape input)
+		(at 167.64 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "350638e6-964c-4f98-ba05-25ce75e00015")
+	)
 	(hierarchical_label "MUX_SEL0_3V3"
 		(shape output)
 		(at 167.64 96.52 0)
@@ -5090,17 +5102,6 @@
 		)
 		(uuid "57fcf122-0163-4bd3-9937-40b5496c6138")
 	)
-	(hierarchical_label "ENC_R_A_3V3"
-		(shape input)
-		(at 167.64 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "59b7adc1-b6d9-4e7b-9a23-f58318efc5a4")
-	)
 	(hierarchical_label "LRGB_DIN_3V3"
 		(shape output)
 		(at 132.08 106.68 180)
@@ -5134,16 +5135,16 @@
 		)
 		(uuid "88f2c73b-817a-4404-a9b6-1c8bcafcad0b")
 	)
-	(hierarchical_label "MUX_SEL3_3V3"
+	(hierarchical_label "MS_RST_3V3"
 		(shape output)
-		(at 132.08 132.08 180)
+		(at 167.64 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "971c3666-f6e3-4cdd-86da-ba95a449f115")
+		(uuid "8c26e7c3-8b59-4e07-bf1f-8b4f8f01ed67")
 	)
 	(hierarchical_label "I2C_SDA_3V3"
 		(shape bidirectional)
@@ -5156,27 +5157,16 @@
 		)
 		(uuid "97e2038b-a26b-4d17-9ca3-d8b77c00f1a2")
 	)
-	(hierarchical_label "ENC_L_A_3V3"
-		(shape input)
-		(at 132.08 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "980f2b49-2add-4e58-a043-9d9f820c2023")
-	)
-	(hierarchical_label "MS_OUT_3V3"
-		(shape input)
-		(at 167.64 137.16 0)
+	(hierarchical_label "MUX_SEL3_3V3"
+		(shape output)
+		(at 167.64 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a04c58a4-6b23-40c5-a7ce-62264b68f18d")
+		(uuid "a0425144-7b1c-4d2e-9488-77b3615b56d9")
 	)
 	(hierarchical_label "MUX_SEL1_3V3"
 		(shape output)
@@ -5188,28 +5178,6 @@
 			(justify left)
 		)
 		(uuid "a0b44ec5-5041-4a37-a8e3-0412ed2f3b9e")
-	)
-	(hierarchical_label "ENC_L_B_3V3"
-		(shape input)
-		(at 132.08 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b3829c6e-1fc3-4b4b-a1bf-4384dd960f20")
-	)
-	(hierarchical_label "MS_RST_3V3"
-		(shape output)
-		(at 167.64 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b5818fc4-1fe0-40aa-be3b-070ba7e89050")
 	)
 	(hierarchical_label "SPI_MISO_3V3"
 		(shape input)
@@ -5233,16 +5201,16 @@
 		)
 		(uuid "bd7e312d-7126-4a60-aa3c-755e7c69e9de")
 	)
-	(hierarchical_label "ENC_R_B_3V3"
-		(shape input)
-		(at 167.64 109.22 0)
+	(hierarchical_label "MUX_SEL2_3V3"
+		(shape output)
+		(at 132.08 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "c6eb820d-7dbe-4c68-8f39-43e54586c323")
+		(uuid "c83acc3d-8ebc-4d00-8c6a-9bbf36674bf3")
 	)
 	(hierarchical_label "RC_CH4_3V3"
 		(shape input)
@@ -5254,6 +5222,28 @@
 			(justify left)
 		)
 		(uuid "d127e07b-f5f3-4a13-bb5b-fceaf2c96817")
+	)
+	(hierarchical_label "ENC_R_A_3V3"
+		(shape input)
+		(at 167.64 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4a3893e-190c-4672-9224-ce0854826df7")
+	)
+	(hierarchical_label "ENC_L_B_3V3"
+		(shape input)
+		(at 132.08 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d9e60c74-3da3-46e1-9615-4fe2befb1079")
 	)
 	(hierarchical_label "SPI_CSn_3V3"
 		(shape output)
@@ -5277,16 +5267,16 @@
 		)
 		(uuid "dea17cad-3740-4ccb-acce-070ec70f442a")
 	)
-	(hierarchical_label "MUX_SEL2_3V3"
-		(shape output)
-		(at 167.64 106.68 0)
+	(hierarchical_label "ENC_L_A_3V3"
+		(shape input)
+		(at 132.08 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "e23ba097-d31c-4131-a78b-37b6b49cdf23")
+		(uuid "e38da14a-3179-4c92-9a11-637570655cf8")
 	)
 	(hierarchical_label "IR_OUT_3V3"
 		(shape input)
@@ -5320,6 +5310,17 @@
 			(justify left)
 		)
 		(uuid "e84a79d9-f725-4326-9b35-f5c835a8e80b")
+	)
+	(hierarchical_label "MS_OUT_3V3"
+		(shape input)
+		(at 167.64 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb6afb7c-d5d1-43f5-876f-97a016eacb15")
 	)
 	(hierarchical_label "USB_5V_D+"
 		(shape bidirectional)
