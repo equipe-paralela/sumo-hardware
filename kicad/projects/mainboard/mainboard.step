@@ -2,7 +2,11 @@ ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('KiCad electronic assembly'),'2;1');
 <<<<<<< HEAD
+<<<<<<< HEAD
 FILE_NAME('mainboard.step','2026-12-09T20:00:20',('Pcbnew'),('Kicad'),
+=======
+FILE_NAME('mainboard.step','2026-12-11T08:08:38',('Pcbnew'),('Kicad'),
+>>>>>>> main
 =======
 FILE_NAME('mainboard.step','2026-12-11T08:08:38',('Pcbnew'),('Kicad'),
 >>>>>>> main
@@ -327251,6 +327255,9 @@ SHAPE_REPRESENTATION_RELATIONSHIP() );
 #178817 = SURFACE_STYLE_FILL_AREA(#178818);
 #178818 = FILL_AREA_STYLE('',(#178819));
 #178819 = FILL_AREA_STYLE_COLOUR('',#177888);
+<<<<<<< HEAD
+>>>>>>> main
+=======
 >>>>>>> main
 ENDSEC;
 END-ISO-10303-21;
