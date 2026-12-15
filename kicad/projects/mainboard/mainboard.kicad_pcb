@@ -33187,7 +33187,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 1)
 		)
 		(style
 			(thickness 0.1)
@@ -33198,7 +33198,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "70,0000 mm"
+		(gr_text "70,0 mm"
 			(at 187.6 106.5 90)
 			(layer "Dwgs.User")
 			(uuid "40bfe794-92b6-464d-b204-cabb9508b4e1")
@@ -33224,7 +33224,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 2)
 		)
 		(style
 			(thickness 0.1)
@@ -33235,7 +33235,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "6,2500 mm"
+		(gr_text "6,25 mm"
 			(at 182.6 74.625 90)
 			(layer "Dwgs.User")
 			(uuid "475b4f8a-58bb-4cd9-9f1b-54668241dfac")
@@ -33261,7 +33261,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 1)
 		)
 		(style
 			(thickness 0.1)
@@ -33272,7 +33272,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "55,0000 mm"
+		(gr_text "55,0 mm"
 			(at 148.5 60.6 0)
 			(layer "Dwgs.User")
 			(uuid "6cb37f87-ee1b-4045-9dbc-8f7c3621ca41")
@@ -33298,7 +33298,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 1)
 		)
 		(style
 			(thickness 0.2)
@@ -33309,7 +33309,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "4,0000 mm"
+		(gr_text "4,0 mm"
 			(at 174 69.1 0)
 			(layer "Dwgs.User")
 			(uuid "b7ef7b47-64ef-4931-9c4f-c1bd4f0639d1")
@@ -33335,7 +33335,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 1)
 		)
 		(style
 			(thickness 0.1)
@@ -33346,7 +33346,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "19,5000 mm"
+		(gr_text "19,5 mm"
 			(at 148.5 65.6 0)
 			(layer "Dwgs.User")
 			(uuid "bc727491-412b-4838-9aba-aee13a54d3db")
@@ -33372,7 +33372,7 @@
 			(suffix "")
 			(units 3)
 			(units_format 1)
-			(precision 4)
+			(precision 1)
 		)
 		(style
 			(thickness 0.2)
@@ -33383,7 +33383,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "4,0000 mm"
+		(gr_text "4,0 mm"
 			(at 179.2 73.5 90)
 			(layer "Dwgs.User")
 			(uuid "e08608aa-72fb-45ea-b8a9-31c348ae984d")
