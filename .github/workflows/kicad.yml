@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        project: [ "encoder", "line", "mainboard" ]
+        project: [ "encoder", "failsafe", "line", "mainboard" ]
 
     steps:
       - name: Checkout
