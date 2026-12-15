@@ -1571,17 +1571,6 @@
 		)
 		(uuid "f3f40dc5-f7e9-47ac-94d5-2bad9ae3245f")
 	)
-	(hierarchical_label "ENC_L_B_3V3"
-		(shape output)
-		(at 123.19 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "31ab7bee-f79d-40b9-b64a-bdb4d3783e65")
-	)
 	(hierarchical_label "ESC_R_3V3"
 		(shape input)
 		(at 172.72 130.81 0)
@@ -1593,7 +1582,7 @@
 		)
 		(uuid "3575f437-b8c9-4cd7-87ef-368bef67fc3f")
 	)
-	(hierarchical_label "ENC_R_A_3V3"
+	(hierarchical_label "ENC_L_A_3V3"
 		(shape output)
 		(at 123.19 92.71 180)
 		(effects
@@ -1602,18 +1591,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9bd5e41d-e020-4e62-bb79-fa6e949526a6")
-	)
-	(hierarchical_label "ENC_R_B_3V3"
-		(shape output)
-		(at 123.19 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bc106eec-4c17-4331-acbc-e709f565443d")
+		(uuid "56c2b203-0d38-4b3d-8010-a7ef3893363a")
 	)
 	(hierarchical_label "ESC_L_3V3"
 		(shape input)
@@ -1626,7 +1604,18 @@
 		)
 		(uuid "c11003cb-02ae-4212-9517-3d471af5f2ed")
 	)
-	(hierarchical_label "ENC_L_A_3V3"
+	(hierarchical_label "ENC_L_B_3V3"
+		(shape output)
+		(at 123.19 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c36a8cf8-5e31-4de4-9977-de2b861e2940")
+	)
+	(hierarchical_label "ENC_R_A_3V3"
 		(shape output)
 		(at 123.19 130.81 180)
 		(effects
@@ -1635,7 +1624,18 @@
 			)
 			(justify right)
 		)
-		(uuid "f9148373-e795-4446-a9de-c2b74710b79f")
+		(uuid "c4104140-061b-4ae3-a688-713815eb2cf1")
+	)
+	(hierarchical_label "ENC_R_B_3V3"
+		(shape output)
+		(at 123.19 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e7db199f-f505-46f6-a4e3-581348dceb36")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
@@ -1648,7 +1648,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "011ee8b4-54f5-4dcb-9b5d-fddfe2e43b55")
-		(property "Reference" "J7"
+		(property "Reference" "J5"
 			(at 166.37 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1713,7 +1713,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "J7")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -1730,7 +1730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f5b04af-f749-405f-b700-c152f6ea7c8c")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR07"
 			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1790,93 +1790,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 138.43 95.25 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1801a95f-abed-4b28-a9af-04d5cda1053b")
-		(property "Reference" "J1"
-			(at 138.43 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ENC_R"
-			(at 138.43 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "de1781df-fb12-4880-93cf-9abea7b4afb8")
-		)
-		(pin "2"
-			(uuid "7dc2111e-8f2a-4fa4-a649-ae14c08f4654")
-		)
-		(pin "1"
-			(uuid "fd17dbfb-8ea1-45de-8b15-649b00ca8d4c")
-		)
-		(pin "3"
-			(uuid "8812120d-a64f-4c20-be9f-1f720ef7a659")
-		)
-		(instances
-			(project "mainboard"
-				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "J1")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -1894,7 +1808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2211476e-05df-4184-99cb-adfa84cdf652")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR08"
 			(at 129.54 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -1954,93 +1868,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 138.43 133.35 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "438133f2-3812-4801-b6b4-647b04d99323")
-		(property "Reference" "J2"
-			(at 138.43 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ENC_R"
-			(at 138.43 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical"
-			(at 138.43 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 138.43 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "06ca7664-2b80-40bd-ba8b-66a08d7e16c8")
-		)
-		(pin "2"
-			(uuid "261721c6-c3ad-4af3-80db-6af79194dba2")
-		)
-		(pin "1"
-			(uuid "2f2563b0-7f3c-4d20-80fd-c3c0183adc0d")
-		)
-		(pin "3"
-			(uuid "beb304a0-560c-4b0c-8c56-e429c4d283bf")
-		)
-		(instances
-			(project "mainboard"
-				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "J2")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -2058,7 +1886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6427e64b-94d3-45b1-b9f9-86ea20291bbf")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR010"
 			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2118,7 +1946,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#PWR044")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -2136,7 +1964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f59b83d-db80-4849-9182-b75e109e87d1")
-		(property "Reference" "#SYM7"
+		(property "Reference" "#SYM5"
 			(at 276.86 167.005 0)
 			(hide yes)
 			(show_name no)
@@ -2194,7 +2022,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#SYM7")
+					(reference "#SYM5")
 					(unit 1)
 				)
 			)
@@ -2211,7 +2039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd2c404a-24d5-4fd6-a9b8-d2b1363d06e4")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 166.37 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2276,7 +2104,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2294,7 +2122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0c92b89-160b-49f3-b045-824fd92e6260")
-		(property "Reference" "#G8"
+		(property "Reference" "#G5"
 			(at 184.15 167.0831 0)
 			(hide yes)
 			(show_name no)
@@ -2352,7 +2180,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#G8")
+					(reference "#G5")
 					(unit 1)
 				)
 			)
@@ -2371,7 +2199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9722a93-df16-46b0-b35d-c9bb16fd8be4")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR09"
 			(at 185.42 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -2431,7 +2259,179 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
-					(reference "#PWR045")
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 138.43 133.35 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d33a4055-4166-4df6-b4ef-4c30fc7b7e44")
+		(property "Reference" "J3"
+			(at 138.43 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ENC_R"
+			(at 138.43 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical"
+			(at 138.43 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 138.43 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "d166010e-ba1d-4e2d-bf5c-6de01207776a")
+		)
+		(pin "2"
+			(uuid "55dc96b7-d552-41b0-9a33-52ac0a0babb9")
+		)
+		(pin "1"
+			(uuid "9d3b1ea6-a0f9-49dd-b5f0-195c25bba858")
+		)
+		(pin "3"
+			(uuid "97959cf4-6f37-4ba8-a297-1fe8fdcbab37")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 138.43 95.25 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd9c3785-9898-47d8-9325-5ec6d5e98535")
+		(property "Reference" "J2"
+			(at 138.43 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ENC_L"
+			(at 138.43 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical"
+			(at 138.43 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 138.43 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "4fa386de-ed02-4dfb-a92e-031728825a32")
+		)
+		(pin "2"
+			(uuid "65648e0f-e181-47ce-912c-989fedde7dcb")
+		)
+		(pin "1"
+			(uuid "3c260105-db8a-464f-8cd5-e9506857f5a2")
+		)
+		(pin "3"
+			(uuid "9cf57151-6ff2-4917-941a-62da16109dd3")
+		)
+		(instances
+			(project "mainboard"
+				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/513a9f57-a7c9-4b56-8da9-aa3f2b6a958b"
+					(reference "J2")
 					(unit 1)
 				)
 			)

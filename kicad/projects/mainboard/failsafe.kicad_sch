@@ -1828,7 +1828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6930e019-a3ef-4a0f-b429-46a2a5ccfac6")
-		(property "Reference" "#G9"
+		(property "Reference" "#G2"
 			(at 184.15 167.0831 0)
 			(hide yes)
 			(show_name no)
@@ -1886,7 +1886,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/8bd7bd37-e3d7-446a-9a86-d24697c23d5f"
-					(reference "#G9")
+					(reference "#G2")
 					(unit 1)
 				)
 			)
@@ -1904,7 +1904,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76dbb738-42be-4777-8107-a27f21cdd280")
-		(property "Reference" "#SYM8"
+		(property "Reference" "#SYM2"
 			(at 276.86 167.005 0)
 			(hide yes)
 			(show_name no)
@@ -1962,7 +1962,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/8bd7bd37-e3d7-446a-9a86-d24697c23d5f"
-					(reference "#SYM8")
+					(reference "#SYM2")
 					(unit 1)
 				)
 			)
@@ -1981,7 +1981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b28f7b3-8e18-4c2d-a598-21b75935c9bc")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR02"
 			(at 71.12 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2042,7 +2042,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/8bd7bd37-e3d7-446a-9a86-d24697c23d5f"
-					(reference "#PWR074")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2059,7 +2059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca5b4b40-605b-41d4-9127-0f0589c8ffa8")
-		(property "Reference" "J5"
+		(property "Reference" "J1"
 			(at 57.15 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2134,7 +2134,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/8bd7bd37-e3d7-446a-9a86-d24697c23d5f"
-					(reference "J5")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -2152,7 +2152,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f327b48a-89b7-4572-be1b-2019e39979ef")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR01"
 			(at 60.96 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2213,7 +2213,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79/8bd7bd37-e3d7-446a-9a86-d24697c23d5f"
-					(reference "#PWR075")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)

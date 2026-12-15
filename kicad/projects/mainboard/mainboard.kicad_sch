@@ -795,13 +795,12 @@
 	)
 	(text "The Equipe Paralela team is always available if there are any questions or suggestions about this open source project."
 		(exclude_from_sim no)
-		(at 31.75 184.15 0)
+		(at 95.25 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(color 72 0 0 1)
 			)
-			(justify left)
 		)
 		(uuid "39fb3aa0-910b-4d8f-8ccc-29ec2dd54ad1")
 	)
@@ -876,7 +875,7 @@
 		)
 		(uuid "eac274cd-d05e-43da-b6c6-2eb89481f909")
 	)
-	(text "70 mm of height by 55 mm of width"
+	(text "2 layers with 70 mm of height by 55 mm of width"
 		(exclude_from_sim no)
 		(at 234.95 154.94 0)
 		(effects
@@ -6795,7 +6794,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79a6cf6e-2efb-41ae-bf4e-a47269edd28a")
-		(property "Reference" "#G3"
+		(property "Reference" "#G1"
 			(at 184.15 167.0831 0)
 			(hide yes)
 			(show_name no)
@@ -6853,7 +6852,7 @@
 		(instances
 			(project "mainboard"
 				(path "/3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
-					(reference "#G3")
+					(reference "#G1")
 					(unit 1)
 				)
 			)
