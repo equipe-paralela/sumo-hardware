@@ -717,9 +717,47 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Block Diagram"
+	(rectangle
+		(start 120.65 85.09)
+		(end 135.89 132.08)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 72 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2b66ba8d-98b2-4285-89c8-040c4a178f66")
+	)
+	(rectangle
+		(start 22.86 85.09)
+		(end 53.34 132.08)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 72 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c736a63-0522-4abf-898e-b59ad97a6ce8")
+	)
+	(text "mechanical supports"
 		(exclude_from_sim no)
-		(at 37.084 68.58 0)
+		(at 120.65 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "28c75b97-f746-4618-956b-988e1b80264a")
+	)
+	(text "bottom view"
+		(exclude_from_sim no)
+		(at 234.95 97.79 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -728,11 +766,25 @@
 				(color 72 0 0 1)
 			)
 		)
+		(uuid "6e5ead8b-92c8-4cfa-bb02-923aae068d7a")
+	)
+	(text "Block Diagram"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 1)
+				(bold yes)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
 		(uuid "6fcc2e7d-4f4e-4977-971f-1b7d879c3dee")
 	)
 	(text "The Equipe Paralela team is always available if there are any questions or suggestions about this open source project."
 		(exclude_from_sim no)
-		(at 95.25 165.1 0)
+		(at 95.25 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -740,6 +792,55 @@
 			)
 		)
 		(uuid "78920a8b-1d49-42d6-893f-9acb26713500")
+	)
+	(text "PCB Views"
+		(exclude_from_sim no)
+		(at 234.95 25.4 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 1)
+				(bold yes)
+				(color 72 0 0 1)
+			)
+		)
+		(uuid "823d10bf-349b-41f1-80c7-9d25358848df")
+	)
+	(text "2 layers with 12.5 mm of height by 70 mm of width"
+		(exclude_from_sim no)
+		(at 234.95 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+		)
+		(uuid "96fb8183-bb54-444f-8df2-6e9d5a5168cb")
+	)
+	(text "inputs / outputs"
+		(exclude_from_sim no)
+		(at 22.86 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9ee05955-041d-45b6-ac75-115abec9a98a")
+	)
+	(text "top view"
+		(exclude_from_sim no)
+		(at 234.95 34.29 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 72 0 0 1)
+			)
+		)
+		(uuid "ae38cb4f-9676-462b-9c16-ef40111ac527")
 	)
 	(text "This project is avaliable at: https://github.com/equipe-paralela/sumo-hardware"
 		(exclude_from_sim no)
@@ -752,17 +853,29 @@
 		)
 		(uuid "d05b2666-30c0-4951-b86f-1d0703b7b32a")
 	)
+	(text "These project is designed to receive the infrared signals from both a VS1838B receiver and a JSumo MicroStart and act as a failsafe trigger\nfor the autonomous 3kgs sumo robots mode.\n\nEach page contains details of the respective section."
+		(exclude_from_sim no)
+		(at 31.75 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 72 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "eaa564fa-b022-4744-b4e6-addd2cbb6caf")
+	)
 	(no_connect
-		(at 133.35 85.09)
+		(at 127 97.79)
 		(uuid "59178f5c-0fa0-43b6-ad21-246918d003d3")
 	)
 	(no_connect
-		(at 133.35 110.49)
+		(at 127 123.19)
 		(uuid "e95945ff-bef6-4f40-8091-1c5089644c16")
 	)
 	(wire
 		(pts
-			(xy 63.5 111.76) (xy 76.2 111.76)
+			(xy 50.8 124.46) (xy 63.5 124.46)
 		)
 		(stroke
 			(width 0)
@@ -772,7 +885,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 104.14) (xy 76.2 104.14)
+			(xy 50.8 116.84) (xy 63.5 116.84)
 		)
 		(stroke
 			(width 0)
@@ -782,7 +895,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 82.55) (xy 76.2 82.55)
+			(xy 50.8 95.25) (xy 63.5 95.25)
 		)
 		(stroke
 			(width 0)
@@ -792,7 +905,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 109.22) (xy 76.2 109.22)
+			(xy 50.8 121.92) (xy 63.5 121.92)
 		)
 		(stroke
 			(width 0)
@@ -954,7 +1067,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 133.35 82.55 0)
+		(at 127 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -965,7 +1078,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f9ab2ed-fa9c-45ae-9362-a07e7dac80ec")
 		(property "Reference" "H1"
-			(at 135.89 80.0099 0)
+			(at 129.54 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -976,7 +1089,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 135.89 82.5499 0)
+			(at 129.54 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -987,7 +1100,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 133.35 82.55 0)
+			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -998,7 +1111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 82.55 0)
+			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1009,7 +1122,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 133.35 82.55 0)
+			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1033,7 +1146,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 133.35 107.95 0)
+		(at 127 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1044,7 +1157,7 @@
 		(fields_autoplaced yes)
 		(uuid "c3edc8bb-9392-47ac-b486-053e0bd76516")
 		(property "Reference" "H2"
-			(at 135.89 105.4099 0)
+			(at 129.54 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1055,7 +1168,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 135.89 107.9499 0)
+			(at 129.54 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1066,7 +1179,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 133.35 107.95 0)
+			(at 127 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1077,7 +1190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 107.95 0)
+			(at 127 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1088,7 +1201,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 133.35 107.95 0)
+			(at 127 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1111,7 +1224,7 @@
 		)
 	)
 	(sheet
-		(at 76.2 101.6)
+		(at 63.5 114.3)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1127,7 +1240,7 @@
 		)
 		(uuid "2eab4f81-fd0d-4d4a-af14-ef3ddeef267a")
 		(property "Sheetname" "infrared"
-			(at 76.2 100.8884 0)
+			(at 63.5 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1138,7 +1251,7 @@
 			)
 		)
 		(property "Sheetfile" "infrared.kicad_sch"
-			(at 76.2 114.8846 0)
+			(at 63.5 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1149,7 +1262,7 @@
 			)
 		)
 		(pin "IR_OUT_3V3" output
-			(at 76.2 104.14 180)
+			(at 63.5 116.84 180)
 			(uuid "86919bb4-ca6b-4a61-9df2-2131a042eeda")
 			(effects
 				(font
@@ -1159,7 +1272,7 @@
 			)
 		)
 		(pin "MS_OUT_3V3" output
-			(at 76.2 109.22 180)
+			(at 63.5 121.92 180)
 			(uuid "ccc8b373-f5b6-49e8-bc95-b5628522b64e")
 			(effects
 				(font
@@ -1169,7 +1282,7 @@
 			)
 		)
 		(pin "MS_RST_3V3" input
-			(at 76.2 111.76 180)
+			(at 63.5 124.46 180)
 			(uuid "78f23ed2-1341-4c09-a156-7c5304e0b1be")
 			(effects
 				(font
@@ -1187,7 +1300,7 @@
 		)
 	)
 	(sheet
-		(at 38.1 76.2)
+		(at 25.4 88.9)
 		(size 25.4 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1203,7 +1316,7 @@
 		)
 		(uuid "4568a412-14a6-47f2-967e-de0ccd9f3099")
 		(property "Sheetname" "mainboard"
-			(at 38.1 75.4884 0)
+			(at 25.4 88.1884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1214,7 +1327,7 @@
 			)
 		)
 		(property "Sheetfile" "mainboard.kicad_sch"
-			(at 38.1 114.8846 0)
+			(at 25.4 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1225,7 +1338,7 @@
 			)
 		)
 		(pin "IR_OUT_3V3" input
-			(at 63.5 104.14 0)
+			(at 50.8 116.84 0)
 			(uuid "ce303446-97fb-459e-91a4-dcf5c9561e71")
 			(effects
 				(font
@@ -1235,7 +1348,7 @@
 			)
 		)
 		(pin "LRGB_DIN_3V3" output
-			(at 63.5 82.55 0)
+			(at 50.8 95.25 0)
 			(uuid "a039c033-e027-4faa-a40a-4e410e9cd631")
 			(effects
 				(font
@@ -1245,7 +1358,7 @@
 			)
 		)
 		(pin "MS_OUT_3V3" input
-			(at 63.5 109.22 0)
+			(at 50.8 121.92 0)
 			(uuid "64142db8-d6dd-48f3-b6a6-097190da5734")
 			(effects
 				(font
@@ -1255,7 +1368,7 @@
 			)
 		)
 		(pin "MS_RST_3V3" output
-			(at 63.5 111.76 0)
+			(at 50.8 124.46 0)
 			(uuid "f0b73fae-4c82-48b2-9bac-3f9b75da972d")
 			(effects
 				(font
@@ -1273,7 +1386,7 @@
 		)
 	)
 	(sheet
-		(at 76.2 76.2)
+		(at 63.5 88.9)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1289,7 +1402,7 @@
 		)
 		(uuid "80b89379-d7e6-4500-aa5c-b1ceac77b5b8")
 		(property "Sheetname" "leds"
-			(at 76.2 75.4884 0)
+			(at 63.5 88.1884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1300,7 +1413,7 @@
 			)
 		)
 		(property "Sheetfile" "leds.kicad_sch"
-			(at 76.2 89.4846 0)
+			(at 63.5 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1311,7 +1424,7 @@
 			)
 		)
 		(pin "LRGB_DIN_3V3" input
-			(at 76.2 82.55 180)
+			(at 63.5 95.25 180)
 			(uuid "43b78c88-0ca8-42eb-b8c1-6ae09dd66973")
 			(effects
 				(font
@@ -1321,7 +1434,7 @@
 			)
 		)
 		(pin "LRGB_DOUT_3V3" output
-			(at 114.3 82.55 0)
+			(at 101.6 95.25 0)
 			(uuid "66399da5-e62e-4565-803b-a78a06f9d00d")
 			(effects
 				(font
