@@ -46,15 +46,21 @@ jobs:
       - name: Display SCH ERC Report
         if: always()
         run: |
-          if [ -f exports/${{ matrix.project }}_erc.rpt ]; then
-            cat exports/${{ matrix.project }}_erc.rpt
+          report="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}_erc.rpt"
+          if [ -f "$report" ]; then
+            cat "$report"
+          else
+            exit 1
           fi
 
       - name: Display PCB DRC Report
         if: always()
         run: |
-          if [ -f exports/${{ matrix.project }}_drc.rpt ]; then
-            cat exports/${{ matrix.project }}_drc.rpt
+          report="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}_drc.rpt"
+          if [ -f "$report" ]; then
+            cat "$report"
+          else
+            exit 1
           fi
 
       - name: Verify Generated Files
