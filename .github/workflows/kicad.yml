@@ -19,9 +19,11 @@ jobs:
   verify-project:
     name: Verify KiCAD Project
     permissions:
-      contents: write
+      contents: read
     runs-on: ubuntu-latest
-    container: kicad/kicad:10.0.6
+    container:
+      image: kicad/kicad:10.0.6
+      options: --user root
     strategy:
       matrix:
         project: [ "encoder", "line", "mainboard" ]
