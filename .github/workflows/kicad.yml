@@ -38,7 +38,7 @@ jobs:
 
       - name: Execute equipe-paralela.kicad_jobset
         env:
-          KICAD10_3DMODEL_DIR: "./3dmodels"
+          KICAD10_3DMODEL_DIR: "${{ github.workspace }}/3dmodels"
         run: |
           cd "kicad/projects/${{ matrix.project }}"
           kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
