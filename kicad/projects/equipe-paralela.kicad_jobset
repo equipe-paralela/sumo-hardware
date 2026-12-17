@@ -1,0 +1,542 @@
+{
+  "jobs": [
+    {
+      "description": "Perform SCH ERC",
+      "id": "1a3ebdfd-f311-411d-95b0-d642f3758631",
+      "settings": {
+        "description": "",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "${PROJECTNAME}_erc.rpt",
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "sch_erc"
+    },
+    {
+      "description": "Perform PCB DRC",
+      "id": "f5c7d3dd-2512-4284-969d-6714a1049456",
+      "settings": {
+        "description": "",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "${PROJECTNAME}_drc.rpt",
+        "parity": true,
+        "refill_zones": true,
+        "report_all_track_errors": false,
+        "save_board": false,
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "pcb_drc"
+    },
+    {
+      "description": "Generate SCH BOM",
+      "id": "a48f9f88-5083-48bf-9cf0-d89c78aac14c",
+      "settings": {
+        "bom_format_preset_name": "CSV",
+        "bom_preset_name": "",
+        "description": "",
+        "exclude_dnp": false,
+        "field_delimiter": ",",
+        "fields_group_by": [],
+        "fields_labels": [
+          "DNP",
+          "Quantity",
+          "Reference",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "Sim.Device",
+          "Sim.Pins",
+          "#"
+        ],
+        "fields_ordered": [
+          "${DNP}",
+          "__${QUANTITY}",
+          "Reference",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "__Description",
+          "__Sim.Device",
+          "__Sim.Pins",
+          "__${ITEM_NUMBER}"
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "${PROJECTNAME}.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "Reference",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Export SCH PDF",
+      "id": "2d88ade3-7712-4a67-b666-493f8f50ceac",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "KiCad Classic",
+        "description": "",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "${PROJECTNAME}.pdf",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "show_hop_over": false,
+        "use_background_color": true,
+        "variant_name": "",
+        "variant_names": []
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "Export PCB Drill Files",
+      "id": "2d4b58d0-736a-4a16-a104-9f6826ba9997",
+      "settings": {
+        "description": "",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": false,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "excellon",
+        "generate_map": false,
+        "generate_report": false,
+        "generate_tenting": false,
+        "gerber_precision": 5,
+        "map_format": "pdf",
+        "output_dir": "./gerbers/",
+        "report_filename": "",
+        "units": "mm",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "Export PCB Gerbers Files",
+      "id": "6a5881b5-64f1-4e13-8629-3ec40a21200f",
+      "settings": {
+        "black_and_white": true,
+        "check_zones": true,
+        "create_gerber_job_file": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "B.Cu",
+          "B.Mask",
+          "B.Paste",
+          "B.SilkS",
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "In4.Cu",
+          "In3.Cu",
+          "In2.Cu",
+          "In1.Cu",
+          "F.Cu",
+          "F.Mask",
+          "F.Paste",
+          "F.SilkS",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "./gerbers/",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 6,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "use_protel_file_extension": true,
+        "use_x2_format": true,
+        "variant": ""
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "Export PCB GLB",
+      "id": "92c5db9c-d659-4ddc-b642-232393534cc6",
+      "settings": {
+        "board_only": false,
+        "board_outlines_chaining_epsilon": 0.01,
+        "component_filter": "",
+        "cut_vias_in_body": false,
+        "description": "",
+        "export_board_body": true,
+        "export_components": true,
+        "export_inner_copper": false,
+        "export_pads": false,
+        "export_silkscreen": true,
+        "export_soldermask": false,
+        "export_tracks": false,
+        "export_zones": false,
+        "extra_pad_thickness": true,
+        "fill_all_vias": false,
+        "format": "glb",
+        "fuse_shapes": false,
+        "has_user_origin": false,
+        "include_dnp": true,
+        "include_unspecified": true,
+        "net_filter": "",
+        "occt_format": 4,
+        "optimize_step": true,
+        "output_filename": "${PROJECTNAME}.glb",
+        "overwrite": true,
+        "subst_models": true,
+        "use_defined_origin": false,
+        "use_drill_origin": false,
+        "use_grid_origin": false,
+        "use_pcb_center_origin": true,
+        "user_origin.x": 135.499996,
+        "user_origin.y": 102.999998,
+        "variant": "",
+        "vrml_model_dir": "",
+        "vrml_relative_paths": false,
+        "vrml_units": "m"
+      },
+      "type": "pcb_export_3d"
+    },
+    {
+      "description": "Export PCP STEP",
+      "id": "d9acf2ff-9ee8-4043-a923-95b60d10d552",
+      "settings": {
+        "board_only": false,
+        "board_outlines_chaining_epsilon": 0.01,
+        "component_filter": "",
+        "cut_vias_in_body": false,
+        "description": "",
+        "export_board_body": true,
+        "export_components": true,
+        "export_inner_copper": false,
+        "export_pads": false,
+        "export_silkscreen": true,
+        "export_soldermask": false,
+        "export_tracks": false,
+        "export_zones": false,
+        "extra_pad_thickness": true,
+        "fill_all_vias": false,
+        "format": "step",
+        "fuse_shapes": false,
+        "has_user_origin": false,
+        "include_dnp": true,
+        "include_unspecified": true,
+        "net_filter": "",
+        "occt_format": 0,
+        "optimize_step": true,
+        "output_filename": "${PROJECTNAME}.step",
+        "overwrite": true,
+        "subst_models": true,
+        "use_defined_origin": false,
+        "use_drill_origin": false,
+        "use_grid_origin": false,
+        "use_pcb_center_origin": true,
+        "user_origin.x": 135.499996,
+        "user_origin.y": 102.999998,
+        "variant": "",
+        "vrml_model_dir": "",
+        "vrml_relative_paths": false,
+        "vrml_units": "m"
+      },
+      "type": "pcb_export_3d"
+    },
+    {
+      "description": "Render PCB PNG Bottom",
+      "id": "d69fd1ff-929e-4e2f-9249-646b2df51ac4",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "",
+        "floor": false,
+        "format": "png",
+        "height": 1080,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_bottom.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": false,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": false,
+        "preset": "",
+        "procedural_textures": false,
+        "quality": "basic",
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "side": "bottom",
+        "use_board_stackup_colors": true,
+        "variant": "",
+        "width": 1920,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Render PCB PNG Bottom Isometric ",
+      "id": "512a8964-f4de-4e47-a494-8956eacebcd4",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "",
+        "floor": false,
+        "format": "png",
+        "height": 1080,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_bottom_isometric.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": false,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": false,
+        "preset": "",
+        "procedural_textures": false,
+        "quality": "basic",
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "side": "bottom",
+        "use_board_stackup_colors": true,
+        "variant": "",
+        "width": 1920,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Render PCB PNG Top",
+      "id": "7f8737ce-3b77-45a7-8e07-765bdd16c22e",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "",
+        "floor": false,
+        "format": "png",
+        "height": 1080,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_top.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": false,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": false,
+        "preset": "",
+        "procedural_textures": false,
+        "quality": "basic",
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "side": "top",
+        "use_board_stackup_colors": true,
+        "variant": "",
+        "width": 1920,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "Render PCB PNG Top Isometric",
+      "id": "36895c01-2277-46f4-b676-8fc65892128f",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "",
+        "floor": false,
+        "format": "png",
+        "height": 1080,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_top_isometric.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": false,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": false,
+        "preset": "",
+        "procedural_textures": false,
+        "quality": "basic",
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "side": "top",
+        "use_board_stackup_colors": true,
+        "variant": "",
+        "width": 1920,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "files",
+      "id": "5e204007-a22e-4bc0-bd58-190e6cb39bf2",
+      "only": [
+        "1a3ebdfd-f311-411d-95b0-d642f3758631",
+        "f5c7d3dd-2512-4284-969d-6714a1049456",
+        "a48f9f88-5083-48bf-9cf0-d89c78aac14c",
+        "2d88ade3-7712-4a67-b666-493f8f50ceac",
+        "2d4b58d0-736a-4a16-a104-9f6826ba9997",
+        "6a5881b5-64f1-4e13-8629-3ec40a21200f",
+        "92c5db9c-d659-4ddc-b642-232393534cc6",
+        "d9acf2ff-9ee8-4043-a923-95b60d10d552"
+      ],
+      "settings": {
+        "output_path": "./exports/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "images",
+      "id": "738bb819-4af1-45fd-9676-c37a4632c83f",
+      "only": [
+        "d69fd1ff-929e-4e2f-9249-646b2df51ac4",
+        "512a8964-f4de-4e47-a494-8956eacebcd4",
+        "7f8737ce-3b77-45a7-8e07-765bdd16c22e",
+        "36895c01-2277-46f4-b676-8fc65892128f"
+      ],
+      "settings": {
+        "output_path": "./exports/images/"
+      },
+      "type": "folder"
+    }
+  ]
+}
