@@ -2,5 +2,5 @@ BOM
 ===
 
 .. csv-table::
-    :file: ../../../../../../../kicad/projects/mainboard/mainboard.csv
+    :file: ../../../../../../../kicad/projects/mainboard/exports/mainboard.csv
     :header-rows: 1
