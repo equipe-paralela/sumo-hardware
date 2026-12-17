@@ -21,6 +21,7 @@ jobs:
     permissions:
       contents: read
     runs-on: ubuntu-latest
+    container: kicad/kicad:10.0.6
     strategy:
       matrix:
         project: [ "encoder", "line", "mainboard" ]
@@ -35,122 +36,52 @@ jobs:
           sudo apt-get install -y --no-install-recommends kicad-packages3d
           sudo mv /usr/share/kicad/3dmodels ./3dmodels
 
-      - name: Verify Rules
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
+      - name: Execute equipe-paralela.kicad_jobset
+        run: |
+          cd "kicad/projects/${{ matrix.project }}"
+          kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
 
-          footprint_libraries: "dolphin=kicad/library/footprints"
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
-
-          run_erc: true
-          run_drc: true
-
-      - name: ERC Report
+      - name: Display SCH ERC Report
         if: always()
         run: |
-          if [ -f erc.rpt ]; then
-            cat erc.rpt
+          if [ -f exports/${{ matrix.project }}_erc.rpt ]; then
+            cat exports/${{ matrix.project }}_erc.rpt
           fi
 
-      - name: DRC Report
+      - name: Display PCB DRC Report
         if: always()
         run: |
-          if [ -f drc.rpt ]; then
-            cat drc.rpt
+          if [ -f exports/${{ matrix.project }}_drc.rpt ]; then
+            cat exports/${{ matrix.project }}_drc.rpt
           fi
 
-      - name: Export BOM CSV
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
+      - name: Verify Generated Files
+        run: |
+          cd kicad/projects/${{ matrix.project }}/
 
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
+          if ([ `ls -1 exports/gerbers/* | wc -l ` -ne 12 ]); then
+            echo "Invalid number of fabrication files"
+            exit 1
+          fi
 
-          schematic_output_bom_fields: "${DNP},${QUANTITY},Reference,Value,Footprint,Datasheet"
-          schematic_output_bom_labels: "DNP,QTY,REF,value,footprint,datasheet"
-          schematic_output_bom_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.csv"
-          schematic_output_bom: true
+          if ([ `ls -1 exports/images/* | wc -l ` -ne 4 ]); then
+            echo "Invalid number of image files"
+            exit 1
+          fi
 
-      - name: Export SCH PDF
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
+          if ([ `ls -1 exports/${{ matrix.project }}* | wc -l ` -ne 6 ]); then
+            echo "Invalid number of other files"
+            exit 1
+          fi
 
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
-
-          schematic_output_pdf_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf"
-          schematic_output_pdf: true
+      - name: Compress Gerbers and Drill Files to .zip
+        run: |
+          sudo apt-get install -y zip unzip
+          sudo zip -j kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.zip kicad/projects/${{ matrix.project }}/exports/gerbers/*
 
       - name: Copy SCH PDF to docs
         run: |
-          cp kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
-
-      - name: Export PCB STEP
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_step_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.step"
-          pcb_output_step: true
-
-      - name: Export PCB Image Top
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_image_file_name: "kicad/projects/${{ matrix.project }}/images/${{ matrix.project }}_top.png"
-          pcb_output_image_side: "top"
-          pcb_output_image_background: "transparent"
-          pcb_output_image_width: 1920
-          pcb_output_image_floor: false
-          pcb_output_image_perspective: false
-          pcb_output_image_zoom: "1.0"
-          pcb_output_image_quality: "basic"
-          pcb_output_image_rotate: "0,0,0"
-          pcb_output_image: true
-
-      - name: Export PCB Image Bottom
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_image_file_name: "kicad/projects/${{ matrix.project }}/images/${{ matrix.project }}_bottom.png"
-          pcb_output_image_side: "bottom"
-          pcb_output_image_background: "transparent"
-          pcb_output_image_width: 1920
-          pcb_output_image_floor: false
-          pcb_output_image_perspective: false
-          pcb_output_image_zoom: "1.0"
-          pcb_output_image_quality: "basic"
-          pcb_output_image_rotate: "0,0,0"
-          pcb_output_image: true
-
-      - name: Export Gerbers and Drill Files
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          pcb_output_gerbers_and_drill_folder_name: "kicad/projects/${{ matrix.project }}/gerbers"
-          pcb_output_gerbers_and_drill: true
-
-      - name: Zip Gerbers and Drill Files
-        run: |
-          sudo zip -j kicad/projects/${{ matrix.project }}/${{ matrix.project }}.zip kicad/projects/${{ matrix.project }}/gerbers/*
+          cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 #v7.0.2
@@ -158,11 +89,12 @@ jobs:
           name: artifacts-${{ matrix.project }}
           path: |
             **/docs/source/_static/pdf/${{ matrix.project }}.pdf
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.csv
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.step
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.zip
-            **/kicad/projects/${{ matrix.project }}/images/*.png
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.csv
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.glb
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.step
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.zip
+            **/kicad/projects/${{ matrix.project }}/exports/images/*.png
 
 
   auto-commit:
@@ -191,4 +123,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@4dc6a2eaa28d93d9006234eba20f1ae71db6dced #v7.3.0
         with:
           commit_message: "chore(ci): update generated KiCAD files [skip ci]"
-          file_pattern: 'docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'
+          file_pattern: 'docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.glb kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'
