@@ -19,7 +19,7 @@ jobs:
   verify-project:
     name: Verify KiCAD Project
     permissions:
-      contents: read
+      contents: write
     runs-on: ubuntu-latest
     container: kicad/kicad:10.0.6
     strategy:
