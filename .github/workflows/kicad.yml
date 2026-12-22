@@ -81,6 +81,8 @@ jobs:
 
       - name: Copy SCH PDF to docs
         run: |
+          mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/pdf"
+
           cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
 
       - name: Upload Artifacts
