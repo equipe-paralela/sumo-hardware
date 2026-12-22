@@ -38,7 +38,17 @@ jobs:
       - name: Execute equipe-paralela.kicad_jobset
         env:
           KICAD10_3DMODEL_DIR:    "/usr/share/kicad/3dmodels"
+          KICAD10_FOOTPRINT_DIR:  "/usr/share/kicad/footprints"
+          KICAD10_SYMBOL_DIR:     "/usr/share/kicad/symbols"
         run: |
+          kicad_version=$(kicad-cli --version | grep -oP '\d+\.\d+')
+          src_dir="/home/kicad/.config/kicad/$kicad_version"
+          dst_dir="$HOME/.config/kicad/$kicad_version"
+
+          mkdir -p "$dst_dir"
+          cp -f "$src_dir/sym-lib-table" "$dst_dir/sym-lib-table"
+          cp -f "$src_dir/fp-lib-table"  "$dst_dir/fp-lib-table"
+
           cd "${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
           kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
 
