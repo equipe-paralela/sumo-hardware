@@ -74,8 +74,10 @@ jobs:
 
       - name: Compress Gerbers and Drill Files to .zip
         run: |
+          project_dir="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
+
           sudo apt-get install -y zip unzip
-          sudo zip -j kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.zip kicad/projects/${{ matrix.project }}/exports/gerbers/*
+          sudo zip -r "$project_dir/exports/${{ matrix.project }}.zip" "$project_dir/exports/gerbers"
 
       - name: Copy SCH PDF to docs
         run: |
