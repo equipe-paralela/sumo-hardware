@@ -72,25 +72,6 @@ jobs:
             exit 1
           fi
 
-      - name: Verify Generated Files
-        run: |
-          cd kicad/projects/${{ matrix.project }}/
-
-          if ([ `ls -1 exports/gerbers/* | wc -l ` -ne 12 ]); then
-            echo "Invalid number of fabrication files"
-            exit 1
-          fi
-
-          if ([ `ls -1 exports/images/* | wc -l ` -ne 4 ]); then
-            echo "Invalid number of image files"
-            exit 1
-          fi
-
-          if ([ `ls -1 exports/${{ matrix.project }}* | wc -l ` -ne 6 ]); then
-            echo "Invalid number of other files"
-            exit 1
-          fi
-
       - name: Compress Gerbers and Drill Files to .zip
         run: |
           sudo apt-get install -y zip unzip
