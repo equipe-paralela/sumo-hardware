@@ -14,8 +14,68 @@ on:
 
 
 jobs:
+  select-projects:
+    name: Select Projects to Verify
+    outputs:
+      projects: ${{ steps.diff.outputs.projects }}
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+
+      - name: Select Projects by Modified Files
+        id: diff
+        run: |
+          GLOBAL_FILES='equipe-paralela\.kicad_jobset|kicad/library/|kicad\.yml'
+          PROJECTS_NAMES=("encoder" "line" "mainboard")
+
+          base_sha="${{ github.event.pull_request.base.sha }}"
+          head_sha="${{ github.sha }}"
+          modified_files="$(
+            git diff --name-only --diff-filter=ACDMRT $base_sha $head_sha | xargs
+          )"
+          echo "diff files: '$modified_files'"
+
+          modified_projects=()
+          if [[ ! $modified_files =~ $GLOBAL_FILES ]]; then
+            echo "no changes in global files, selecting projects."
+
+            for project_name in "${PROJECTS_NAMES[@]}"; do
+              project_path="kicad/projects/$project_name/"
+
+              if [[ $modified_files =~ $project_path ]]; then
+                modified_projects+=("$project_name")
+
+                echo "file(s) edited in the '$project_path' folder, including project."
+              else
+                echo "no files edited in the '$project_path' folder, skipping project."
+              fi
+            done
+          else
+            modified_projects=("${PROJECTS_NAMES[@]}")
+
+            echo "changes in global files, selecting all projects."
+          fi
+
+          selected_projects=""
+          for project_name in "${modified_projects[@]}"; do
+            if [[ "$selected_projects" == "" ]]; then
+              selected_projects="\"$project_name\""
+            else
+              selected_projects="${selected_projects}, \"$project_name\""
+            fi
+          done
+
+          echo "projects to verify: $selected_projects"
+          echo "projects=[ $selected_projects ]" >> "$GITHUB_OUTPUT"
+
+
   verify-project:
     name: Verify KiCAD Project
+    needs: select-projects
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -24,7 +84,7 @@ jobs:
       options: --user root
     strategy:
       matrix:
-        project: [ "encoder", "line", "mainboard" ]
+        project: ${{ fromJSON(needs.select-projects.outputs.projects) }}
 
     steps:
       - name: Checkout
