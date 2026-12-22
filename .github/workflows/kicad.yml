@@ -39,7 +39,7 @@ jobs:
         env:
           KICAD10_3DMODEL_DIR:    "/usr/share/kicad/3dmodels"
         run: |
-          cd "kicad/projects/${{ matrix.project }}"
+          cd "${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
           kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
 
       - name: Display SCH ERC Report
