@@ -30,15 +30,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
 
-      - name: Install KiCad 3D Models
+      - name: Install KiCAD 3D Models
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends kicad-packages3d
-          sudo mv /usr/share/kicad/3dmodels ./3dmodels
 
       - name: Execute equipe-paralela.kicad_jobset
         env:
-          KICAD10_3DMODEL_DIR: "${{ github.workspace }}/3dmodels"
+          KICAD10_3DMODEL_DIR:    "/usr/share/kicad/3dmodels"
         run: |
           cd "kicad/projects/${{ matrix.project }}"
           kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
