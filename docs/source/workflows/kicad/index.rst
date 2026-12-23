@@ -41,7 +41,7 @@ The ``[skip ci]`` flag tells GitHub to skip most Continuous Integrations workflo
 
 .. tip::
 
-    Running the `KiCAD Jobset <https://docs.kicad.org/master/en/kicad/kicad.html#jobsets>`_ for a ``project`` can be done with following command:
+    Running the `KiCAD Jobset <https://docs.kicad.org/master/en/kicad/kicad.html#jobsets>`_ for a ``project`` locally can be done with following command:
 
     .. code-block:: bash
 
