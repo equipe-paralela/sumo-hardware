@@ -12,145 +12,140 @@ on:
       - synchronize
 
 
-env:
-  KICAD10_3DMODEL_DIR: "./3dmodels"
 
 jobs:
-  verify-project:
-    name: Verify KiCAD Project
+  select-projects:
+    name: Select Projects
+    outputs:
+      projects: ${{ steps.select.outputs.projects }}
     permissions:
       contents: read
     runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout with Full History
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Select Projects by Modified Files
+        id: select
+        run: |
+          GLOBAL_FILES='equipe-paralela\.kicad_jobset|kicad/library/|kicad\.yml'
+          PROJECTS_NAMES=("encoder" "line" "mainboard")
+
+          base_sha="${{ github.event.pull_request.base.sha }}"
+          head_sha="${{ github.sha }}"
+          modified_files="$(
+            git diff --name-only --diff-filter=ACDMRT $base_sha $head_sha | xargs
+          )"
+          echo "modified files: '$modified_files'"
+
+          modified_projects=()
+          if [[ ! $modified_files =~ $GLOBAL_FILES ]]; then
+            echo "no changes in global files, selecting projects."
+
+            for project_name in "${PROJECTS_NAMES[@]}"; do
+              project_path="kicad/projects/$project_name/"
+
+              if [[ $modified_files =~ $project_path ]]; then
+                modified_projects+=("$project_name")
+
+                echo "file(s) edited in the '$project_path' folder, including project."
+              else
+                echo "no files edited in the '$project_path' folder, skipping project."
+              fi
+            done
+          else
+            modified_projects=("${PROJECTS_NAMES[@]}")
+
+            echo "changes in global files, selecting all projects."
+          fi
+
+          selected_projects=""
+          for project_name in "${modified_projects[@]}"; do
+            if [[ "$selected_projects" == "" ]]; then
+              selected_projects="\"$project_name\""
+            else
+              selected_projects="${selected_projects}, \"$project_name\""
+            fi
+          done
+
+          echo "projects to verify: $selected_projects"
+          echo "projects=[ $selected_projects ]" >> "$GITHUB_OUTPUT"
+
+
+  verify-project:
+    name: Verify KiCAD Project
+    needs: select-projects
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0.6
+      options: --user root
     strategy:
       matrix:
-        project: [ "encoder", "line", "mainboard" ]
+        project: ${{ fromJSON(needs.select-projects.outputs.projects) }}
 
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
 
-      - name: Install KiCad 3D Models
+      - name: Install KiCAD 3D Models
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends kicad-packages3d
-          sudo mv /usr/share/kicad/3dmodels ./3dmodels
 
-      - name: Verify Rules
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
+      - name: Execute KiCAD Jobset
+        env:
+          KICAD10_3DMODEL_DIR:    "/usr/share/kicad/3dmodels"
+          KICAD10_FOOTPRINT_DIR:  "/usr/share/kicad/footprints"
+          KICAD10_SYMBOL_DIR:     "/usr/share/kicad/symbols"
+        run: |
+          kicad_version=$(kicad-cli --version | grep -oP '\d+\.\d+')
+          src_dir="/home/kicad/.config/kicad/$kicad_version"
+          dst_dir="$HOME/.config/kicad/$kicad_version"
 
-          footprint_libraries: "dolphin=kicad/library/footprints"
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
+          mkdir -p "$dst_dir"
+          cp -f "$src_dir/sym-lib-table" "$dst_dir/sym-lib-table"
+          cp -f "$src_dir/fp-lib-table"  "$dst_dir/fp-lib-table"
 
-          run_erc: true
-          run_drc: true
+          cd "${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
+          kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "${{ matrix.project }}.kicad_pro"
 
-      - name: ERC Report
+      - name: Display SCH ERC Report
         if: always()
         run: |
-          if [ -f erc.rpt ]; then
-            cat erc.rpt
+          report="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}_erc.rpt"
+          if [ -f "$report" ]; then
+            cat "$report"
+          else
+            exit 1
           fi
 
-      - name: DRC Report
+      - name: Display PCB DRC Report
         if: always()
         run: |
-          if [ -f drc.rpt ]; then
-            cat drc.rpt
+          report="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}_drc.rpt"
+          if [ -f "$report" ]; then
+            cat "$report"
+          else
+            exit 1
           fi
 
-      - name: Export BOM CSV
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
+      - name: Compress Gerbers Files to .zip
+        run: |
+          project_dir="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
 
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
-
-          schematic_output_bom_fields: "${DNP},${QUANTITY},Reference,Value,Footprint,Datasheet"
-          schematic_output_bom_labels: "DNP,QTY,REF,value,footprint,datasheet"
-          schematic_output_bom_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.csv"
-          schematic_output_bom: true
-
-      - name: Export SCH PDF
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          schematic_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_sch"
-
-          symbol_libraries: "dolphin=kicad/library/symbols/dolphin.kicad_sym"
-
-          schematic_output_pdf_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf"
-          schematic_output_pdf: true
+          sudo apt-get install -y zip unzip
+          sudo zip -r "$project_dir/exports/${{ matrix.project }}.zip" "$project_dir/exports/gerbers"
 
       - name: Copy SCH PDF to docs
         run: |
-          cp kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
+          mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/pdf"
 
-      - name: Export PCB STEP
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_step_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.step"
-          pcb_output_step: true
-
-      - name: Export PCB Image Top
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_image_file_name: "kicad/projects/${{ matrix.project }}/images/${{ matrix.project }}_top.png"
-          pcb_output_image_side: "top"
-          pcb_output_image_background: "transparent"
-          pcb_output_image_width: 1920
-          pcb_output_image_floor: false
-          pcb_output_image_perspective: false
-          pcb_output_image_zoom: "1.0"
-          pcb_output_image_quality: "basic"
-          pcb_output_image_rotate: "0,0,0"
-          pcb_output_image: true
-
-      - name: Export PCB Image Bottom
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          footprint_libraries: "dolphin=kicad/library/footprints"
-
-          pcb_output_image_file_name: "kicad/projects/${{ matrix.project }}/images/${{ matrix.project }}_bottom.png"
-          pcb_output_image_side: "bottom"
-          pcb_output_image_background: "transparent"
-          pcb_output_image_width: 1920
-          pcb_output_image_floor: false
-          pcb_output_image_perspective: false
-          pcb_output_image_zoom: "1.0"
-          pcb_output_image_quality: "basic"
-          pcb_output_image_rotate: "0,0,0"
-          pcb_output_image: true
-
-      - name: Export Gerbers and Drill Files
-        uses: actions-for-kicad/kicad-actions@a9f126ff27df502685a1f0048f45b48e0dd04838 #v2.5-k10.0.5
-        with:
-          project_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pro"
-          pcb_file_name: "kicad/projects/${{ matrix.project }}/${{ matrix.project }}.kicad_pcb"
-
-          pcb_output_gerbers_and_drill_folder_name: "kicad/projects/${{ matrix.project }}/gerbers"
-          pcb_output_gerbers_and_drill: true
-
-      - name: Zip Gerbers and Drill Files
-        run: |
-          sudo zip -j kicad/projects/${{ matrix.project }}/${{ matrix.project }}.zip kicad/projects/${{ matrix.project }}/gerbers/*
+          cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 #v7.0.2
@@ -158,11 +153,12 @@ jobs:
           name: artifacts-${{ matrix.project }}
           path: |
             **/docs/source/_static/pdf/${{ matrix.project }}.pdf
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.csv
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.pdf
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.step
-            **/kicad/projects/${{ matrix.project }}/${{ matrix.project }}.zip
-            **/kicad/projects/${{ matrix.project }}/images/*.png
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.csv
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.glb
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.step
+            **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.zip
+            **/kicad/projects/${{ matrix.project }}/exports/images/*.png
 
 
   auto-commit:
@@ -191,4 +187,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 #v7.3.1
         with:
           commit_message: "chore(ci): update generated KiCAD files [skip ci]"
-          file_pattern: 'docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'
+          file_pattern: 'docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.glb kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'

@@ -4,13 +4,77 @@ Encoder
 :Version: v1
 :Author: Guilherme Nunes Trofino
 
-.. toctree::
-    :maxdepth: 2
-
-    files/index
-
 Designed to precisely measure motor rotation using the `AS5147U <https://www.mouser.com/datasheet/3/5912/1/AS5147U_AS5247U_DS000639_4_00.pdf>`_ high-resolution redundant rotary magnetic position sensor for fast absolute angle measurement over a full
 360-degree range with a reduced form factor.
+
+Files
+=====
+
+.. dropdown:: BOM
+    :animate: fade-in-slide-down
+    :icon: database
+
+    .. csv-table::
+        :file: ../../../../../kicad/projects/encoder/exports/encoder.csv
+        :header-rows: 1
+
+.. dropdown:: SCH
+    :animate: fade-in-slide-down
+    :icon: file
+
+    .. pdf-include:: ../../../_static/pdf/encoder.pdf
+
+
+.. dropdown:: PCB
+    :animate: fade-in-slide-down
+    :icon: image
+
+    .. grid:: 2
+        :gutter: 1
+        :margin: 0
+        :padding: 0
+
+        .. grid-item-card::  Bottom
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/encoder/exports/images/encoder_bottom.png
+                        :scale: 90 %
+                        :alt: PCB Default Bottom View
+                        :align: center
+                        :name: encoder-pcb-view-bottom-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/encoder/exports/images/encoder_bottom_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Bottom View
+                        :align: center
+                        :name: encoder-pcb-view-bottom-isometric
+
+        .. grid-item-card::  Top
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/encoder/exports/images/encoder_top.png
+                        :scale: 90 %
+                        :alt: PCB Default Top View
+                        :align: center
+                        :name: encoder-pcb-view-top-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/encoder/exports/images/encoder_top_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Top View
+                        :align: center
+                        :name: encoder-pcb-view-top-isometric
 
 Features
 ========
