@@ -11,14 +11,21 @@ KiCAD
 What It Does
 ------------
 
-This workflow ensures that every KiCAD project passes the **Electrical Rules Check (ERC)** for the schematics and the **Design Rules Check (DRC)** for the PCBs via the `kicad-actions <https://github.com/actions-for-kicad/kicad-actions>`_ before proceeding to export the following files:
+This workflow ensures that every modified KiCAD project passes the **Electrical Rules Check (ERC)** for the schematics and the **Design Rules Check (DRC)** for the PCBs via the `kicad-cli <https://docs.kicad.org/master/en/cli/cli.html>`_ before running the ``equipe-paralela.kicad_jobset`` and exporting the following files:
 
-- BOM as CSV
+- SCH BOM as CSV
 - SCH as PDF
+- PCB as GLB
 - PCB as STEP
-- PCB from the Top perspective as PNG
-- PCB from the Bottom perspective as PNG
-- Gerbers and Drill files as ZIP
+- PCB from the top perspective as PNG
+- PCB from the top perspective isometric as PNG
+- PCB from the bottom perspective as PNG
+- PCB from the bottom perspective isometric as PNG
+- PCB gerbers files as ZIP
+
+.. note::
+
+    When either the ``.github/workflows/kicad.yml`` workflow, the ``equipe-paralela.kicad_jobset`` file, or any of the ``kicad/library/`` files are modified, all projects will be selected for exporting. Otherwise, **only the modified projects** are selected.
 
 Those files will be then added to the repository via the `git-auto-commit-action <https://github.com/stefanzweifel/git-auto-commit-action>`_ with the following message:
 
@@ -37,17 +44,27 @@ When It Does
 
 .. literalinclude:: ../../../../.github/workflows/kicad.yml
     :language: yaml
-    :start-after: name:
-    :end-before: env:
+    :start-after: name: KiCAD
+    :end-before: jobs:
 
-This workflow runs whenever a push or pull request to the main branch of the repository affects either the ``kicad.yml`` workflow file or any file the ``kicad/`` folder.
+This workflow runs whenever a pull request to the main branch of the repository affects either the ``kicad.yml`` workflow file or any file the ``kicad/`` folder.
+
+.. note::
+
+    File paths that trigger all projects exporting are defined in the ``GLOBAL_FILES`` variable using `POSIX ERE <https://en.wikibooks.org/wiki/Regular_Expressions/POSIX-Extended_Regular_Expressions>`_ syntax:
+
+    .. literalinclude:: ../../../../.github/workflows/kicad.yml
+        :language: yaml
+        :start-after: fetch-depth: 0
+        :end-before: PROJECTS_NAMES=
+
 
 How to... Add Projects
 -----------------------
 
 .. literalinclude:: ../../../../.github/workflows/kicad.yml
     :language: yaml
-    :start-after: verify-project:
-    :end-before: steps:
+    :start-after: fetch-depth: 0
+    :end-before: base_sha=
 
-Whenever a new project is added to the repository ``kicad/projects/`` folder it **must** be included in the GitHub Actions strategy matrix project list to ensure it will be verified.
+Whenever a new project is added to the repository ``kicad/projects/`` folder it **must** be included in the ``PROJECTS_NAMES`` variable to ensure it will be verified.
