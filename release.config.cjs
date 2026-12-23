@@ -92,47 +92,47 @@ module.exports = {
       {
         assets: [
           {
-            path: "kicad/projects/encoder/encoder.zip",
+            path: "kicad/projects/encoder/exports/encoder.zip",
             name: "encoder-GER-${nextRelease.gitTag}.zip",
             label: "Encoder Gerber Files"
           },
           {
-            path: "kicad/projects/encoder/encoder.step",
+            path: "kicad/projects/encoder/exports/encoder.step",
             name: "encoder-PCB-${nextRelease.gitTag}.step",
             label: "Encoder PCB STEP"
           },
           {
-            path: "kicad/projects/encoder/encoder.pdf",
+            path: "kicad/projects/encoder/exports/encoder.pdf",
             name: "encoder-SCH-${nextRelease.gitTag}.pdf",
             label: "Encoder Schematic PDF"
           },
           {
-            path: "kicad/projects/line/line.zip",
+            path: "kicad/projects/line/exports/line.zip",
             name: "line-GER-${nextRelease.gitTag}.zip",
             label: "Line Sensor Gerber Files"
           },
           {
-            path: "kicad/projects/line/line.step",
+            path: "kicad/projects/line/exports/line.step",
             name: "line-PCB-${nextRelease.gitTag}.step",
             label: "Line Sensor PCB STEP"
           },
           {
-            path: "kicad/projects/line/line.pdf",
+            path: "kicad/projects/line/exports/line.pdf",
             name: "line-SCH-${nextRelease.gitTag}.pdf",
             label: "Line Sensor Schematic PDF"
           },
           {
-            path: "kicad/projects/mainboard/mainboard.zip",
+            path: "kicad/projects/mainboard/exports/mainboard.zip",
             name: "mainboard-GER-${nextRelease.gitTag}.zip",
             label: "Mainboard Gerber Files"
           },
           {
-            path: "kicad/projects/mainboard/mainboard.step",
+            path: "kicad/projects/mainboard/exports/mainboard.step",
             name: "mainboard-PCB-${nextRelease.gitTag}.step",
             label: "Mainboard PCB STEP"
           },
           {
-            path: "kicad/projects/mainboard/mainboard.pdf",
+            path: "kicad/projects/mainboard/exports/mainboard.pdf",
             name: "mainboard-SCH-${nextRelease.gitTag}.pdf",
             label: "Mainboard Schematic PDF"
           }
