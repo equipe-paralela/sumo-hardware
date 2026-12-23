@@ -873,7 +873,7 @@
         "uuid": "5b3a4462-a93e-472b-b3bd-80e0d9149143"
       }
     ],
-    "used_designators": "#G1-4,#SYM1-4,H1-2,J1-2,D1-8,C1-10,R1-7,Q1-2,SW1,#PWR1-10,IR1-2",
+    "used_designators": "#FLG1-5,#G1-4,#SYM1-4,H1-2,J1-2,D1-8,C1-10,R1-7,Q1-2,SW1,#PWR1-10,IR1-2",
     "variants": []
   },
   "sheets": [

@@ -866,6 +866,10 @@
 		(uuid "eaa564fa-b022-4744-b4e6-addd2cbb6caf")
 	)
 	(no_connect
+		(at 101.6 95.25)
+		(uuid "03e555b3-06b4-4c30-89ac-95b97f789fd5")
+	)
+	(no_connect
 		(at 127 97.79)
 		(uuid "59178f5c-0fa0-43b6-ad21-246918d003d3")
 	)
