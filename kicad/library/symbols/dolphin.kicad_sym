@@ -2044,6 +2044,169 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "Receiver_Infrared_VS1838B"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "IR?"
+			(at 0 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VS1838B"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "dolphin:Receiver_Infrared_VS1838B"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.sivago.com.cn/upload/pdf/2022/VS1838B.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "38 kHz infrared receiver module"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Receiver_Infrared_VS1838B_1_0"
+			(pin power_in line
+				(at 6.35 2.54 180)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 6.35 0 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 6.35 -2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Receiver_Infrared_VS1838B_1_1"
+			(rectangle
+				(start -3.81 5.08)
+				(end 3.81 -5.08)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type color)
+					(color 255 255 194 1)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(embedded_files
+			(file
+				(name "Receiver_Infrared_VS1838B.kicad_mod")
+				(type other)
+				(data |KLUv/WC7EMUoAApVcA4oAG+2DhweKv6HsNDofdzsEkeCU2fL+FVrOWy4lSWykJKK2/v/HyFVrPEA
+					2ADCAJwKe5O5RtkUMWddDxcJJVGefwmnny6wUIKaL3qJV/N36Q9xJoY2Vb2UjTQxVtDbgCofcTSE
+					xQNiaOI4/5h4i8TzsBia/IXFaVg8DyY2LJznfYwP0UOb4DfHXrK2p8a3ufo5GUsPnzMlgUtEeTDh
+					WB44X5HAn3iM4xF50EQxNhNNnnZoaFgoAQJEIFAS5d/jm48VT/MQpoG8IwIZiqRJluTCgYmE1XMe
+					RggwDChJ8xXtUIYipaFU+Ic/iJI0zNPNP16CQ8PigWlSljQlD2Zxmqfg0LBQBrBi9ABCA37TTXwg
+					aDRPYfn3EUryPJYG8jBMdAgNkz3m8lNvQoZi6ooLxdddjBSfu8jtNcaS0XLZCjc9sk62KqmlXGai
+					rM/wm9NjlCyqS2Zo85tK6X5jbM2YobxtYk6b30P5GnO6udinRKrYpfQKohdbXNGtzn+oE+lvpnYx
+					1R8zxhpcHIyTPKTicUgSD1wq/ATTPA4zFHy0pBQDZfI0/Sz+sTgakMg8Eqd5CEVkQuObbjjNO0Xk
+					0YANafzTb3FAIu9gJBoSEiJMI/EkzfN0THCpBFlXVTrUnu7U5ipTqe2QewkpD2Z5IEvznH+rsbXW
+					Ll4u11feWkz5Xoyb6hFlK0asd1Nbxrqrm3IyYs6oaRO5x2ToLami1ZBC7rpbM2aYrL2pOm02+NqV
+					eXJf7ulTJ5VtJU9/ttnY0+yYnmuul2IMRcviJn7+eMFsvTpT+6Y6bamUcugaGbf43jN3jHMt5tK5
+					NxcvTucIvqbquVdjTwruJq96IqY2IUwpt73Hy1pq4whZY/hczH/QU720yZhLqVhrx9aCEZ6GwFLU
+					2oIP1z/9w89FzbN123TUOp2Dm5hrYiC4275t9IsHdZpPP0yD3tGPL1RYeN6JkYH84zAEOA2oBFQ0
+					3fjiYDAEZCjQYEGCCAcIFDgeMhQN+BC+U7z/iqv9tl4v+5vTdduE6igZrra6XDnnEca1abFK1dBT
+					k26u5lS2+kdFbe3zvknK839Me5sXSlZ3CRXaZJY+/1WC3NRJeHTjJcCl8YajKZpvwHcij0jjKTAU
+					30w4vSCAkjgocTiWBjbGO16zvCSiNHPTt+yt3rnic+nrzbFc5E+X0wwQBBhAREAYgIjAAMCJJI+F
+					f1Jy1NBB1UszreOMK23uYp5Je92LDD1kpi2AnaABnUIIGWNEZkSEgiS1MXCICI3g6AZJnX8PuHGl
+					HuJ3MeGzxmbtTXbWbFMS5z7Jwk8SsM86R5zz9hfNkk0h7RABnHymAzqmXBKOP4jRUl7KRmCaM6Ge
+					E1/HocIg6O7+ymGZt6TOKIupdOFDY6HV9FtvUND78SAcYq/yCKxY9LBlPFDuAAEdkxAH9oThrSjx
+					AAOsIZqgbQL144q5swsdoeGZGiwdyC1cYBNdayCMhHaEqWsMSxYhOFKuO45C2b4nULchFr1QAzy7
+					4BVdCvC8hSQTPMw3HW51XhWtLaOKum5vC2oiZpqeaTvuFVTV9AtCRlt+GoWmvXCWP+qoqSbPVBMg
+					sB2ErWUVCGFpu22n4Y4zWLVVszac13ykMUdMDBxCWxnpZa7QRqm3ovcUoxnPnbom0lIFP8m6XVVo
+					kyPKzmX7wMtu7kOsGVJHkKOrtsb8otUE4Q3gmTIUEkMf6tGOfGpnNSac7RrHyR2uAKih898GV2/x
+					5EGr|
+				)
+				(checksum "F538B125C809A1E7C42213D4B78B87AE")
+			)
+		)
+	)
 	(symbol "Regulator_DC-DC_MINI-360"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2170,6 +2333,63 @@
 				(fill
 					(type color)
 					(color 255 255 194 1)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Receiver_Infrared_MicroStart"
+		(extends "Receiver_Infrared_VS1838B")
+		(property "Reference" "IR?"
+			(at 0 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MicroStart"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "dolphin:Receiver_Infrared_MicroStart"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jsumo.com/microstart-sumo-minisumo-robot-start-module"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "38 kHz infrared receiver module for sony protocol"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
