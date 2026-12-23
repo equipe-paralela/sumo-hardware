@@ -12243,7 +12243,7 @@
 		(layer "Dwgs.User")
 		(uuid "e2d80927-cb5c-4aeb-a1d1-31fdb07b442a")
 		(pts
-			(xy 117 108) (xy 113.5 108)
+			(xy 117 108) (xy 112.5 108)
 		)
 		(leader_length 3.81)
 		(format
@@ -12261,8 +12261,8 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "R 3,5"
-			(at 107 108 0)
+		(gr_text "R 4,5"
+			(at 106 108 0)
 			(layer "Dwgs.User")
 			(uuid "e2d80927-cb5c-4aeb-a1d1-31fdb07b442a")
 			(effects
@@ -12278,7 +12278,7 @@
 		(layer "Dwgs.User")
 		(uuid "254ef3bb-7ac2-4abb-ab52-831e3669ee2e")
 		(pts
-			(xy 180 108) (xy 117 108)
+			(xy 180 111.5) (xy 117 111.5)
 		)
 		(height 10.5)
 		(orientation 0)
@@ -12300,7 +12300,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "63mm"
-			(at 148.5 117.35 0)
+			(at 148.5 120.85 0)
 			(layer "Dwgs.User")
 			(uuid "254ef3bb-7ac2-4abb-ab52-831e3669ee2e")
 			(effects
@@ -12354,7 +12354,7 @@
 		(layer "Dwgs.User")
 		(uuid "8d195305-560b-4e99-8a7e-8ef842766091")
 		(pts
-			(xy 180 108) (xy 180 99)
+			(xy 183.5 108) (xy 183.5 99)
 		)
 		(height 9.5)
 		(orientation 1)
@@ -12376,7 +12376,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "9mm"
-			(at 188.35 103.5 90)
+			(at 191.85 103.5 90)
 			(layer "Dwgs.User")
 			(uuid "8d195305-560b-4e99-8a7e-8ef842766091")
 			(effects
