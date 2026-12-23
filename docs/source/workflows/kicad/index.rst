@@ -39,6 +39,15 @@ The ``[skip ci]`` flag tells GitHub to skip most Continuous Integrations workflo
 
     If either of the **ERC** or the **DRC** fail, their reports will be available in the workflow summary explaining what went wrong according to the project file rules.
 
+.. tip::
+
+    Running the `KiCAD Jobset <https://docs.kicad.org/master/en/kicad/kicad.html#jobsets>`_ for a ``project`` can be done with following command:
+
+    .. code-block:: bash
+
+        cd kicad/projects/project
+        kicad-cli jobset run --file "../equipe-paralela.kicad_jobset" --stop-on-error "project.kicad_pro"
+
 When It Does
 ------------
 
