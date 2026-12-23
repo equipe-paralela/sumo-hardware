@@ -1654,7 +1654,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.jsumo.com/microstart-sumo-minisumo-robot-start-module"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1734,8 +1734,8 @@
 			)
 			(symbol "Receiver_Infrared_MicroStart_1_1"
 				(rectangle
-					(start -3.81 -5.08)
-					(end 3.81 5.08)
+					(start -3.81 5.08)
+					(end 3.81 -5.08)
 					(stroke
 						(width 0.254)
 						(type solid)
@@ -1747,6 +1747,38 @@
 				)
 			)
 			(embedded_fonts no)
+			(embedded_files
+				(file
+					(name "Receiver_Infrared_VS1838B.kicad_mod")
+					(type other)
+					(data |KLUv/WC7EMUoAApVcA4oAG+2DhweKv6HsNDofdzsEkeCU2fL+FVrOWy4lSWykJKK2/v/HyFVrPEA
+						2ADCAJwKe5O5RtkUMWddDxcJJVGefwmnny6wUIKaL3qJV/N36Q9xJoY2Vb2UjTQxVtDbgCofcTSE
+						xQNiaOI4/5h4i8TzsBia/IXFaVg8DyY2LJznfYwP0UOb4DfHXrK2p8a3ufo5GUsPnzMlgUtEeTDh
+						WB44X5HAn3iM4xF50EQxNhNNnnZoaFgoAQJEIFAS5d/jm48VT/MQpoG8IwIZiqRJluTCgYmE1XMe
+						RggwDChJ8xXtUIYipaFU+Ic/iJI0zNPNP16CQ8PigWlSljQlD2Zxmqfg0LBQBrBi9ABCA37TTXwg
+						aDRPYfn3EUryPJYG8jBMdAgNkz3m8lNvQoZi6ooLxdddjBSfu8jtNcaS0XLZCjc9sk62KqmlXGai
+						rM/wm9NjlCyqS2Zo85tK6X5jbM2YobxtYk6b30P5GnO6udinRKrYpfQKohdbXNGtzn+oE+lvpnYx
+						1R8zxhpcHIyTPKTicUgSD1wq/ATTPA4zFHy0pBQDZfI0/Sz+sTgakMg8Eqd5CEVkQuObbjjNO0Xk
+						0YANafzTb3FAIu9gJBoSEiJMI/EkzfN0THCpBFlXVTrUnu7U5ipTqe2QewkpD2Z5IEvznH+rsbXW
+						Ll4u11feWkz5Xoyb6hFlK0asd1Nbxrqrm3IyYs6oaRO5x2ToLami1ZBC7rpbM2aYrL2pOm02+NqV
+						eXJf7ulTJ5VtJU9/ttnY0+yYnmuul2IMRcviJn7+eMFsvTpT+6Y6bamUcugaGbf43jN3jHMt5tK5
+						NxcvTucIvqbquVdjTwruJq96IqY2IUwpt73Hy1pq4whZY/hczH/QU720yZhLqVhrx9aCEZ6GwFLU
+						2oIP1z/9w89FzbN123TUOp2Dm5hrYiC4275t9IsHdZpPP0yD3tGPL1RYeN6JkYH84zAEOA2oBFQ0
+						3fjiYDAEZCjQYEGCCAcIFDgeMhQN+BC+U7z/iqv9tl4v+5vTdduE6igZrra6XDnnEca1abFK1dBT
+						k26u5lS2+kdFbe3zvknK839Me5sXSlZ3CRXaZJY+/1WC3NRJeHTjJcCl8YajKZpvwHcij0jjKTAU
+						30w4vSCAkjgocTiWBjbGO16zvCSiNHPTt+yt3rnic+nrzbFc5E+X0wwQBBhAREAYgIjAAMCJJI+F
+						f1Jy1NBB1UszreOMK23uYp5Je92LDD1kpi2AnaABnUIIGWNEZkSEgiS1MXCICI3g6AZJnX8PuHGl
+						HuJ3MeGzxmbtTXbWbFMS5z7Jwk8SsM86R5zz9hfNkk0h7RABnHymAzqmXBKOP4jRUl7KRmCaM6Ge
+						E1/HocIg6O7+ymGZt6TOKIupdOFDY6HV9FtvUND78SAcYq/yCKxY9LBlPFDuAAEdkxAH9oThrSjx
+						AAOsIZqgbQL144q5swsdoeGZGiwdyC1cYBNdayCMhHaEqWsMSxYhOFKuO45C2b4nULchFr1QAzy7
+						4BVdCvC8hSQTPMw3HW51XhWtLaOKum5vC2oiZpqeaTvuFVTV9AtCRlt+GoWmvXCWP+qoqSbPVBMg
+						sB2ErWUVCGFpu22n4Y4zWLVVszac13ykMUdMDBxCWxnpZa7QRqm3ovcUoxnPnbom0lIFP8m6XVVo
+						kyPKzmX7wMtu7kOsGVJHkKOrtsb8otUE4Q3gmTIUEkMf6tGOfGpnNSac7RrHyR2uAKih898GV2/x
+						5EGr|
+					)
+					(checksum "F538B125C809A1E7C42213D4B78B87AE")
+				)
+			)
 		)
 		(symbol "dolphin:Receiver_Infrared_VS1838B"
 			(exclude_from_sim no)
@@ -1785,7 +1817,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.sivago.com.cn/upload/pdf/2022/VS1838B.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1865,8 +1897,8 @@
 			)
 			(symbol "Receiver_Infrared_VS1838B_1_1"
 				(rectangle
-					(start -3.81 -5.08)
-					(end 3.81 5.08)
+					(start -3.81 5.08)
+					(end 3.81 -5.08)
 					(stroke
 						(width 0.254)
 						(type solid)
@@ -1878,6 +1910,38 @@
 				)
 			)
 			(embedded_fonts no)
+			(embedded_files
+				(file
+					(name "Receiver_Infrared_VS1838B.kicad_mod")
+					(type other)
+					(data |KLUv/WC7EMUoAApVcA4oAG+2DhweKv6HsNDofdzsEkeCU2fL+FVrOWy4lSWykJKK2/v/HyFVrPEA
+						2ADCAJwKe5O5RtkUMWddDxcJJVGefwmnny6wUIKaL3qJV/N36Q9xJoY2Vb2UjTQxVtDbgCofcTSE
+						xQNiaOI4/5h4i8TzsBia/IXFaVg8DyY2LJznfYwP0UOb4DfHXrK2p8a3ufo5GUsPnzMlgUtEeTDh
+						WB44X5HAn3iM4xF50EQxNhNNnnZoaFgoAQJEIFAS5d/jm48VT/MQpoG8IwIZiqRJluTCgYmE1XMe
+						RggwDChJ8xXtUIYipaFU+Ic/iJI0zNPNP16CQ8PigWlSljQlD2Zxmqfg0LBQBrBi9ABCA37TTXwg
+						aDRPYfn3EUryPJYG8jBMdAgNkz3m8lNvQoZi6ooLxdddjBSfu8jtNcaS0XLZCjc9sk62KqmlXGai
+						rM/wm9NjlCyqS2Zo85tK6X5jbM2YobxtYk6b30P5GnO6udinRKrYpfQKohdbXNGtzn+oE+lvpnYx
+						1R8zxhpcHIyTPKTicUgSD1wq/ATTPA4zFHy0pBQDZfI0/Sz+sTgakMg8Eqd5CEVkQuObbjjNO0Xk
+						0YANafzTb3FAIu9gJBoSEiJMI/EkzfN0THCpBFlXVTrUnu7U5ipTqe2QewkpD2Z5IEvznH+rsbXW
+						Ll4u11feWkz5Xoyb6hFlK0asd1Nbxrqrm3IyYs6oaRO5x2ToLami1ZBC7rpbM2aYrL2pOm02+NqV
+						eXJf7ulTJ5VtJU9/ttnY0+yYnmuul2IMRcviJn7+eMFsvTpT+6Y6bamUcugaGbf43jN3jHMt5tK5
+						NxcvTucIvqbquVdjTwruJq96IqY2IUwpt73Hy1pq4whZY/hczH/QU720yZhLqVhrx9aCEZ6GwFLU
+						2oIP1z/9w89FzbN123TUOp2Dm5hrYiC4275t9IsHdZpPP0yD3tGPL1RYeN6JkYH84zAEOA2oBFQ0
+						3fjiYDAEZCjQYEGCCAcIFDgeMhQN+BC+U7z/iqv9tl4v+5vTdduE6igZrra6XDnnEca1abFK1dBT
+						k26u5lS2+kdFbe3zvknK839Me5sXSlZ3CRXaZJY+/1WC3NRJeHTjJcCl8YajKZpvwHcij0jjKTAU
+						30w4vSCAkjgocTiWBjbGO16zvCSiNHPTt+yt3rnic+nrzbFc5E+X0wwQBBhAREAYgIjAAMCJJI+F
+						f1Jy1NBB1UszreOMK23uYp5Je92LDD1kpi2AnaABnUIIGWNEZkSEgiS1MXCICI3g6AZJnX8PuHGl
+						HuJ3MeGzxmbtTXbWbFMS5z7Jwk8SsM86R5zz9hfNkk0h7RABnHymAzqmXBKOP4jRUl7KRmCaM6Ge
+						E1/HocIg6O7+ymGZt6TOKIupdOFDY6HV9FtvUND78SAcYq/yCKxY9LBlPFDuAAEdkxAH9oThrSjx
+						AAOsIZqgbQL144q5swsdoeGZGiwdyC1cYBNdayCMhHaEqWsMSxYhOFKuO45C2b4nULchFr1QAzy7
+						4BVdCvC8hSQTPMw3HW51XhWtLaOKum5vC2oiZpqeaTvuFVTV9AtCRlt+GoWmvXCWP+qoqSbPVBMg
+						sB2ErWUVCGFpu22n4Y4zWLVVszac13ykMUdMDBxCWxnpZa7QRqm3ovcUoxnPnbom0lIFP8m6XVVo
+						kyPKzmX7wMtu7kOsGVJHkKOrtsb8otUE4Q3gmTIUEkMf6tGOfGpnNSac7RrHyR2uAKih898GV2/x
+						5EGr|
+					)
+					(checksum "F538B125C809A1E7C42213D4B78B87AE")
+				)
+			)
 		)
 		(symbol "power:+3V3"
 			(power global)
@@ -3589,6 +3653,92 @@
 		)
 	)
 	(symbol
+		(lib_id "dolphin:Receiver_Infrared_MicroStart")
+		(at 148.59 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ddee865-15d0-4f1d-a51c-e7b054785319")
+		(property "Reference" "IR1"
+			(at 153.67 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "MicroStart"
+			(at 153.67 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "dolphin:Receiver_Infrared_MicroStart"
+			(at 148.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jsumo.com/microstart-sumo-minisumo-robot-start-module"
+			(at 148.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "38 kHz infrared receiver module for sony protocol"
+			(at 148.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e41ac2c3-2a81-47dc-827a-a6632cb63d36")
+		)
+		(pin "2"
+			(uuid "02b71ceb-4b93-463b-81df-3c6037783519")
+		)
+		(pin "3"
+			(uuid "fe32d446-bf54-4ea3-a76f-7fba22064dd5")
+		)
+		(instances
+			(project "failsafe"
+				(path "/5b3a4462-a93e-472b-b3bd-80e0d9149143/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a"
+					(reference "IR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "dolphin:LOGO_Paralela_10MM")
 		(at 184.15 171.45 0)
 		(unit 1)
@@ -4223,88 +4373,6 @@
 		)
 	)
 	(symbol
-		(lib_id "dolphin:Receiver_Infrared_VS1838B")
-		(at 34.29 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "54e6eaac-d883-4d1d-a052-cda72ec20ecf")
-		(property "Reference" "IR2"
-			(at 34.29 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VS1838B"
-			(at 34.29 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "dolphin:Receiver_Infrared_VS1838B"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "38 kHz infrared receiver module"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "6c099f2f-078f-4f30-a721-915d435edc19")
-		)
-		(pin "2"
-			(uuid "c878a9df-ee41-482b-b4e7-d196bb584d9c")
-		)
-		(pin "1"
-			(uuid "dc565434-2a7f-419c-9116-1bb33077076e")
-		)
-		(instances
-			(project "failsafe"
-				(path "/5b3a4462-a93e-472b-b3bd-80e0d9149143/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a"
-					(reference "IR2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 44.45 54.61 0)
 		(unit 1)
@@ -4702,89 +4770,6 @@
 		)
 	)
 	(symbol
-		(lib_id "dolphin:Receiver_Infrared_MicroStart")
-		(at 148.59 121.92 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93a442f7-0a24-4b1e-a520-79133052fc9d")
-		(property "Reference" "IR1"
-			(at 148.59 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MicroStart"
-			(at 148.59 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "dolphin:Receiver_Infrared_MicroStart"
-			(at 148.59 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "38 kHz infrared receiver module for sony protocol"
-			(at 148.59 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cdf9886c-e4f2-4fd6-a6b4-dc63decfcc96")
-		)
-		(pin "2"
-			(uuid "90677e5f-565a-4f5f-b2a8-36314ed6448a")
-		)
-		(pin "3"
-			(uuid "3650e517-9edb-412a-898d-3d7902da6a70")
-		)
-		(instances
-			(project "failsafe"
-				(path "/5b3a4462-a93e-472b-b3bd-80e0d9149143/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a"
-					(reference "IR1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 88.9 77.47 0)
 		(unit 1)
@@ -5100,6 +5085,89 @@
 			(project "failsafe"
 				(path "/5b3a4462-a93e-472b-b3bd-80e0d9149143/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dolphin:Receiver_Infrared_VS1838B")
+		(at 34.29 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df8ee399-3116-4533-8ecd-291c9ebefac6")
+		(property "Reference" "IR2"
+			(at 34.29 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VS1838B"
+			(at 34.29 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "dolphin:Receiver_Infrared_VS1838B"
+			(at 34.29 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.sivago.com.cn/upload/pdf/2022/VS1838B.pdf"
+			(at 34.29 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "38 kHz infrared receiver module"
+			(at 34.29 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30c6d8c3-6ddd-4801-867f-38c7828895b1")
+		)
+		(pin "2"
+			(uuid "84254237-b176-4694-b33b-6af8610ff5fc")
+		)
+		(pin "3"
+			(uuid "9471cb9f-918e-4bb5-8343-818c7cc77498")
+		)
+		(instances
+			(project "failsafe"
+				(path "/5b3a4462-a93e-472b-b3bd-80e0d9149143/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a"
+					(reference "IR2")
 					(unit 1)
 				)
 			)

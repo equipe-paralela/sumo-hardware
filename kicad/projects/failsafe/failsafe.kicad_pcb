@@ -139,7 +139,7 @@
 		(property "Reference" "R5"
 			(at 2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "bcf712fa-7150-412b-bfd1-77c800959952")
+			(uuid "ee3e0291-0a98-4bd7-ad43-c1500fc5b737")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -150,7 +150,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "9160ea3a-18f3-47b0-86c3-e677693e0ad8")
+			(uuid "92a8cc87-35e0-4ef6-8359-6d00c4138744")
 			(effects
 				(font
 					(size 1 1)
@@ -162,7 +162,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "94db1a53-209d-42f1-9371-61d5f83b5802")
+			(uuid "27d73a5e-5c11-4751-ab2d-c513c37742e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -173,22 +173,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "77bb5f65-7ffd-42b8-9090-20b6c5481a09")
+			(uuid "4407e6b3-cc53-4833-9e61-6348b4370f42")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d1ef367c-ba71-48fa-abd6-688342388f01")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -610,7 +598,7 @@
 		(property "Reference" "C1"
 			(at 0 0 270)
 			(layer "F.SilkS")
-			(uuid "756f047f-63f7-4e36-b4b2-b8dc5fa8f5e7")
+			(uuid "ccc8eebc-f129-4595-82b9-fede6cb553da")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -621,7 +609,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "4ab14669-3bf7-44aa-b2bc-75c12c47c1d3")
+			(uuid "b44c704f-54d7-4972-93e0-ab6e6efa372a")
 			(effects
 				(font
 					(size 1 1)
@@ -633,7 +621,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a46d2fd-62f1-4ac3-9634-bfeebc17c68d")
+			(uuid "b6ce2bb7-b2c8-4836-869a-c3082bbf6bc7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -644,22 +632,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a86fedd5-eaba-448a-828e-ed2c329ecc18")
+			(uuid "48f64b15-7a49-4449-b09b-4b96788a2fdc")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0a5fc9aa-27a4-4dfe-ab1c-9ab41848079a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -769,7 +745,7 @@
 		(property "Reference" "Q1"
 			(at 1.5 -1.1 0)
 			(layer "F.SilkS")
-			(uuid "32bb2c5c-f545-4a18-9e89-39e2b13aa75f")
+			(uuid "40b13862-4c47-4157-a4f5-2970f916474f")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -780,7 +756,7 @@
 		(property "Value" "AO3401A"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "c5319f43-f346-4956-8189-12fe7e7192fb")
+			(uuid "ba4085b9-e078-42ea-8e4a-f24121006274")
 			(effects
 				(font
 					(size 1 1)
@@ -792,7 +768,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c32af137-388f-485f-bb50-52da66ef7022")
+			(uuid "94524576-5609-4f39-982c-9e8bd19d05ec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -803,22 +779,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a46018b-e17e-4fb1-b746-63b7e2bdc156")
+			(uuid "1d206f70-87ba-476f-9902-0424f562695f")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e9a4edef-c3f1-40bc-9d22-d32f62912e6a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -1151,7 +1115,7 @@
 		(property "Reference" "D7"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "20a3f299-e14b-439c-83f4-a3a63eb22a3b")
+			(uuid "34c5ab12-23e7-4ed9-afae-42f5dd9a7683")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -1162,7 +1126,7 @@
 		(property "Value" "BLUE_2V6"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "b796d67d-f835-4422-92a7-f0b2623909e4")
+			(uuid "c85c6f87-05ee-49bf-9387-100b2478a517")
 			(effects
 				(font
 					(size 1 1)
@@ -1174,7 +1138,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "82b6969f-1d73-44ae-be68-c7b763898ba9")
+			(uuid "14b9cf84-3afd-4b0f-a92d-5a096bb396e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1185,22 +1149,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c1dd9ba-bb44-4d72-b43d-a271f8727229")
+			(uuid "d10a2f3d-8b8f-4cea-a154-4523b9afc119")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a6c156f7-b77b-4781-bd05-b4d0589389fc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -1686,7 +1638,7 @@
 		(property "Reference" "D6"
 			(at 0 0 180)
 			(layer "F.SilkS")
-			(uuid "3cd02cd6-78bd-4bc0-b259-c7f6583720f3")
+			(uuid "89d69f38-e098-45f2-b182-1011dd0b8347")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -1697,7 +1649,7 @@
 		(property "Value" "BLUE_2V6"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "f9aa4a5a-ee08-4d1e-bbe0-bd86a6b241f7")
+			(uuid "17a200e8-175f-4c36-8ff8-acf2d26edd2f")
 			(effects
 				(font
 					(size 1 1)
@@ -1709,7 +1661,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18b44412-4796-4930-9664-4bcc5ddb9f1d")
+			(uuid "61717917-2389-449c-be9a-dd3b1d8dbf8b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1720,22 +1672,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aef7bc5c-7b2e-42c2-84f0-130c63779f4c")
+			(uuid "1f1100b8-bd0f-4329-987a-42aae743e0c7")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "913d7b3b-1a41-4dd5-8cc8-46a57b0c19ac")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -1908,7 +1848,7 @@
 		(property "Reference" "R4"
 			(at 2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "c9e280a6-3ddc-40ad-8163-85a5f0c47c6c")
+			(uuid "dd8700cd-ba10-42af-96f6-e3b0ad4f7344")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -1919,7 +1859,7 @@
 		(property "Value" "10k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "843c2590-d520-4cae-aafe-1ec5cb950942")
+			(uuid "11d584e8-55af-40c2-b3d6-c4035ae70dcb")
 			(effects
 				(font
 					(size 1 1)
@@ -1931,7 +1871,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d406ad2-9f12-46e7-88b9-aaa64f1ef76d")
+			(uuid "7298b02e-4e4b-4837-9b1b-29ef26c2f5dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1942,22 +1882,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "468e6193-0b6e-40e0-b431-92cc980ec075")
+			(uuid "3ad1f6dd-d704-414b-9bf0-4253ad9ffebc")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d7eac0c2-1c8b-43d8-83cc-fcaf54ca5b79")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -2706,7 +2634,7 @@
 		(property "Reference" "R6"
 			(at 2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "5b9ff6e1-0efa-4270-935d-f177e78c1d77")
+			(uuid "9fd351f5-738c-4982-ab70-176e883a0303")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -2717,7 +2645,7 @@
 		(property "Value" "100"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "14157503-5a74-4204-80de-a38105710b42")
+			(uuid "45625eeb-05ae-4227-bed0-fab61bcb7da9")
 			(effects
 				(font
 					(size 1 1)
@@ -2729,7 +2657,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59b69e55-db92-4ecd-8777-ec8a1e9ca9c4")
+			(uuid "c027bbe4-f95c-4355-8312-886fff9930d9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2740,27 +2668,15 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb8b78e4-1dd8-4cdb-86e0-24a8ef1cc1a5")
+			(uuid "b8eefff1-90de-4ef8-929a-4d6b6f44354a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6071e0aa-053b-4d7b-9a60-fb1605f674aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
-		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/96f5afb3-86a2-4bdd-8e6b-8e08519e43f6")
+		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/d57dc7f6-5e33-4c4f-86c3-0f5dcaee303e")
 		(sheetname "/infrared/")
 		(sheetfile "infrared.kicad_sch")
 		(units
@@ -2829,7 +2745,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net "/infrared/IR_VCC")
+			(net "IR_VCC")
 			(pintype "passive")
 			(uuid "f22cb87d-db8a-4ca2-8ee7-299d0e8f4122")
 		)
@@ -2864,7 +2780,7 @@
 		(property "Reference" "Q2"
 			(at 1.5 -1.1 0)
 			(layer "F.SilkS")
-			(uuid "f93d3f3f-e5ac-4637-996d-edad7f5c7d41")
+			(uuid "b1e33f31-b3e6-4f23-8d8b-220b1ba36a1f")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -2875,7 +2791,7 @@
 		(property "Value" "BSS138"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "1c26dd12-372f-4a08-9fc0-8d52b537e067")
+			(uuid "7c9d41b0-5734-4af7-a789-1c6d47ae96b9")
 			(effects
 				(font
 					(size 1 1)
@@ -2887,7 +2803,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f69af8d-7651-45af-96f7-beaa9cc9b1dd")
+			(uuid "db3cdd22-e460-4df9-b5bc-216ce35ae98c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2898,22 +2814,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c34e1ea5-48f9-486d-a6ab-4d3d89b301ac")
+			(uuid "5f2d0a17-0bf8-4ac8-b049-33a957896b14")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "568f0855-9b62-49c5-b897-88330ec02113")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3243,9 +3147,10 @@
 		(at 180 108)
 		(descr "Mounting Hole 3.2mm, M3, generated by kicad-footprint-generator mountinghole.py")
 		(tags "mountinghole M3")
-		(property "Reference" "M3"
+		(property "Reference" "H2"
 			(at -3 3 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0993545c-0da7-4e66-85e8-f40fa560923b")
 			(effects
 				(font
@@ -3287,20 +3192,8 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1d5064c9-8f56-426e-aa5f-c61f18fe561f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/5f9ab2ed-fa9c-45ae-9362-a07e7dac80ec")
+		(path "/c3edc8bb-9392-47ac-b486-053e0bd76516")
 		(sheetname "/")
 		(sheetfile "failsafe.kicad_sch")
 		(units
@@ -3350,7 +3243,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)")
+			(net "unconnected-(H2-Pad1)")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3362,7 +3255,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_5")
+			(net "unconnected-(H2-Pad1)_5")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3374,7 +3267,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_7")
+			(net "unconnected-(H2-Pad1)_7")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3386,7 +3279,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_6")
+			(net "unconnected-(H2-Pad1)_6")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3398,7 +3291,7 @@
 			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_2")
+			(net "unconnected-(H2-Pad1)_2")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3410,7 +3303,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_1")
+			(net "unconnected-(H2-Pad1)_1")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3422,7 +3315,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_8")
+			(net "unconnected-(H2-Pad1)_8")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3434,7 +3327,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_4")
+			(net "unconnected-(H2-Pad1)_4")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3446,7 +3339,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H1-Pad1)_3")
+			(net "unconnected-(H2-Pad1)_3")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -3776,7 +3669,7 @@
 		(property "Reference" "R2"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "99e1f0e8-91b8-49b0-9ca5-b650261b72cf")
+			(uuid "f1371329-38a0-44a5-a82b-366e7984722a")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -3787,7 +3680,7 @@
 		(property "Value" "10k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "3666a36b-d845-4561-b444-7b558b1fa2b8")
+			(uuid "c32b8eab-dd8c-431f-aeae-53bccd90a396")
 			(effects
 				(font
 					(size 1 1)
@@ -3799,7 +3692,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f746a67a-7d4b-45df-aacb-5af2a3a1932b")
+			(uuid "47c2ffeb-f7ed-41d8-8d35-28ca10ca31a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3810,22 +3703,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4b2b3b8-1ee1-4270-90e3-d861da222cbe")
+			(uuid "104f8e4c-7f81-454d-9af6-a86a8180efed")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4300b219-f839-44d7-8617-24c9ab6e4feb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3934,7 +3815,7 @@
 		(property "Reference" "C2"
 			(at 0 0 270)
 			(layer "F.SilkS")
-			(uuid "e089d00a-10cc-4e7a-a41e-effe07a85513")
+			(uuid "d4a14257-ce1b-4e73-a2ee-173d2a5fa648")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -3945,7 +3826,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "0660a012-f328-4b79-8e9a-83dbe2767159")
+			(uuid "0ab00c5c-40c6-4399-9100-cbff0497e8c0")
 			(effects
 				(font
 					(size 1 1)
@@ -3957,7 +3838,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9e155f80-0d64-442b-9372-4844699f7485")
+			(uuid "528720c9-b449-4c0d-827c-9f1875a68701")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3968,22 +3849,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f6737d0-2e1b-4ecc-a3bc-67747529ccce")
+			(uuid "63993d53-6e05-4b1a-ab08-b5e04aa046ff")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a9c2bc94-46c0-40bd-a421-87f582f865ec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -4093,7 +3962,7 @@
 		(property "Reference" "R3"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "68fc37b3-949d-49c7-ad4f-053f366d2fbd")
+			(uuid "b87adf3a-4c60-465e-bb03-53a5899bf9e1")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -4104,7 +3973,7 @@
 		(property "Value" "100k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "80852545-8f73-41f9-b6af-751c41b745e7")
+			(uuid "89d356f4-276e-46c2-b160-0d758fcde8ad")
 			(effects
 				(font
 					(size 1 1)
@@ -4116,7 +3985,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c21b16a6-76ba-447d-a424-fb77709c4bdc")
+			(uuid "83fbc3cb-58c8-428c-b0d7-ad100af63c8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4127,22 +3996,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b5a7683-2ed6-4251-a709-5b2be49a2604")
+			(uuid "a244a455-c52f-4a70-bfd6-496f66cf3508")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6ccb8929-c2d1-4bb2-80f7-c4b4de0d644e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -4372,7 +4229,7 @@
 			(at -1.2 -3.4 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "7761ce01-d4a8-42e4-8874-32a16e08cf04")
+			(uuid "06f30ee7-b5bc-4dc3-9130-a5a3a135d68c")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -4384,7 +4241,7 @@
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "5162b2ad-a496-4c25-a423-d01587f5645d")
+			(uuid "751e1c67-ee55-4d43-b237-cc3d01996696")
 			(effects
 				(font
 					(size 1 1)
@@ -4392,12 +4249,12 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jsumo.com/microstart-sumo-minisumo-robot-start-module"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49774207-ac7f-4259-9881-08feb3e57315")
+			(uuid "b323f6d7-569a-4590-a986-654293bd3f99")
 			(effects
 				(font
 					(size 1 1)
@@ -4410,7 +4267,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1c91075-e45d-4ff3-9145-362602fb8ac1")
+			(uuid "21e32d5e-db3c-41ec-b985-b2198eb8ee96")
 			(effects
 				(font
 					(size 1 1)
@@ -4418,9 +4275,15 @@
 				)
 			)
 		)
-		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/0560e5e0-e985-4e6f-9fd7-41f1e1c7b206")
+		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/0ddee865-15d0-4f1d-a51c-e7b054785319")
 		(sheetname "/infrared/")
 		(sheetfile "infrared.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4653,7 +4516,7 @@
 		(property "Reference" "C6"
 			(at 3.355113 -2.5 0)
 			(layer "F.SilkS")
-			(uuid "15a86a72-efbf-42ea-aef1-2058c5dbc96a")
+			(uuid "d4db029f-b915-46a2-ae86-6e38eb3a3262")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -4664,7 +4527,7 @@
 		(property "Value" "10u 16V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "8fee0941-fb0f-490c-8df4-4fd3bb1ae081")
+			(uuid "5b2eb55a-2154-4c88-b307-bc6f8786022b")
 			(effects
 				(font
 					(size 1 1)
@@ -4676,7 +4539,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66c9b279-6dcd-483b-b194-d0e22caa722d")
+			(uuid "f15fb73d-4c1b-442b-a932-ec1ef0ab12be")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4687,22 +4550,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "81e2019d-8437-4d7c-a7b3-c01c9fdc1a72")
+			(uuid "13efc593-4130-4640-b3af-daa4e5e36d31")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "24663ad7-19c8-4403-8be8-ab499f546509")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -6012,10 +5863,11 @@
 		(at 117 108)
 		(descr "Mounting Hole 3.2mm, M3, generated by kicad-footprint-generator mountinghole.py")
 		(tags "mountinghole M3")
-		(property "Reference" "M3"
+		(property "Reference" "H1"
 			(at 3 3 0)
 			(layer "F.SilkS")
-			(uuid "3fdff502-a2bb-49af-995d-b4c4aeb6e8cc")
+			(hide yes)
+			(uuid "8d340b18-21c1-4093-bbe4-d907d19d507d")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -6026,7 +5878,7 @@
 		(property "Value" "M3"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "cf49e95c-9ed1-4ece-94b7-30236c1d5836")
+			(uuid "e73441f7-69b0-4a39-a375-85173e771e7e")
 			(effects
 				(font
 					(size 1 1)
@@ -6038,7 +5890,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44db8f4c-c1f4-4346-96d5-e6829420eb7e")
+			(uuid "a5834969-e96f-4716-9146-5bef77ffdca1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6049,27 +5901,15 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fdfc7931-aaa4-4df5-860a-c3fccde86e98")
+			(uuid "7ef0e02d-cfab-4886-af36-c3a9fb1c0b0f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "62449833-0609-4f91-83b3-92ba8a750a36")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/c3edc8bb-9392-47ac-b486-053e0bd76516")
+		(path "/5f9ab2ed-fa9c-45ae-9362-a07e7dac80ec")
 		(sheetname "/")
 		(sheetfile "failsafe.kicad_sch")
 		(units
@@ -6119,7 +5959,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_4")
+			(net "unconnected-(H1-Pad1)_4")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6131,7 +5971,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_3")
+			(net "unconnected-(H1-Pad1)_3")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6143,7 +5983,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_5")
+			(net "unconnected-(H1-Pad1)_5")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6155,7 +5995,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_6")
+			(net "unconnected-(H1-Pad1)_6")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6167,7 +6007,7 @@
 			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)")
+			(net "unconnected-(H1-Pad1)")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6179,7 +6019,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_2")
+			(net "unconnected-(H1-Pad1)_2")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6191,7 +6031,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_7")
+			(net "unconnected-(H1-Pad1)_7")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6203,7 +6043,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_8")
+			(net "unconnected-(H1-Pad1)_8")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6215,7 +6055,7 @@
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(H2-Pad1)_1")
+			(net "unconnected-(H1-Pad1)_1")
 			(pinfunction "1_1")
 			(pintype "input+no_connect")
 			(zone_connect 2)
@@ -6545,7 +6385,7 @@
 			(at -1.2 -3.4 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "28bfe972-1f21-451b-a443-8d969d80e488")
+			(uuid "d562df78-cd8e-4d81-a9ea-18f1c82b74de")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -6557,7 +6397,7 @@
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "8075968d-2ce3-4b30-8e0c-5c90a113f56a")
+			(uuid "f2f75758-2943-4690-a1cf-9b5ef84e4303")
 			(effects
 				(font
 					(size 1 1)
@@ -6565,12 +6405,12 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sivago.com.cn/upload/pdf/2022/VS1838B.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "07a14ced-6c83-45bb-b84d-cda97c4e6ff9")
+			(uuid "b09c0d31-84f7-492a-b2cb-629d2fffe719")
 			(effects
 				(font
 					(size 1 1)
@@ -6583,7 +6423,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01ceba8d-2ddc-4abc-9701-bd3ebdfdd87b")
+			(uuid "5b777b79-fec5-4142-a813-f0ade14443fe")
 			(effects
 				(font
 					(size 1 1)
@@ -6591,9 +6431,15 @@
 				)
 			)
 		)
-		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/54e6eaac-d883-4d1d-a052-cda72ec20ecf")
+		(path "/2eab4f81-fd0d-4d4a-af14-ef3ddeef267a/df8ee399-3116-4533-8ecd-291c9ebefac6")
 		(sheetname "/infrared/")
 		(sheetfile "infrared.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6764,7 +6610,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/infrared/IR_VCC")
+			(net "IR_VCC")
 			(pinfunction "VCC_1")
 			(pintype "power_in")
 			(thermal_bridge_angle 90)
@@ -6815,7 +6661,7 @@
 		(property "Reference" "C3"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "63c3b0a3-b4e7-4c07-92a3-9a7a8310209a")
+			(uuid "86e4ecf5-22d6-4b5b-a766-07c112542574")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -6826,7 +6672,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "6de44967-3c49-4e23-ad55-9ca8aeb3b0d0")
+			(uuid "91ebbe6d-7b4c-4123-bed0-4025b21f239d")
 			(effects
 				(font
 					(size 1 1)
@@ -6838,7 +6684,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "300658d4-7185-40c9-b54a-b2d2fb392818")
+			(uuid "4de5ed28-9944-4640-b5f2-2dd4433b4c38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6849,22 +6695,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3147777b-8c1e-4173-b123-d4068707f44f")
+			(uuid "e486f286-4ff7-4e5c-a8cd-adc26eb8dcc6")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "090bff83-6069-4e9c-b2e8-8ed6164bc155")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -6974,7 +6808,7 @@
 		(property "Reference" "C8"
 			(at 2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "808dbad9-0880-4ba7-8176-2753a01cf778")
+			(uuid "eacfef4a-4037-4db9-9038-089e500d6627")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -6985,7 +6819,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "584d3d15-b3d1-49fc-940f-35247f405d02")
+			(uuid "5c56bc4b-e35e-4daf-aab5-acef16479d7b")
 			(effects
 				(font
 					(size 1 1)
@@ -6997,7 +6831,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93ee7454-d6cd-40fd-8a22-a32626d3df4a")
+			(uuid "3c5d454a-f179-4f20-9ab5-b79027b92067")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7008,22 +6842,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5ce3f278-11ca-4fa2-bf06-2db192bb9274")
+			(uuid "76cc5752-1058-4613-acb0-e5b0c385974f")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c21d6db8-90c1-4f35-8d18-568ac454f3f5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7132,7 +6954,7 @@
 		(property "Reference" "R1"
 			(at 0 0 180)
 			(layer "F.SilkS")
-			(uuid "dd5ea96a-c595-4060-8b5b-61f61f32914b")
+			(uuid "49ad6786-99f7-42b2-ab6e-8cbfe27d6360")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -7143,7 +6965,7 @@
 		(property "Value" "10k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "a51577c6-09b3-4470-8dd0-c65b2f02b713")
+			(uuid "578e8ef3-c501-48db-965b-0887651fa0fa")
 			(effects
 				(font
 					(size 1 1)
@@ -7155,7 +6977,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b309bc16-7d16-4024-b1c9-9f9d0352f8d5")
+			(uuid "e752c3b9-f85e-4357-ab0e-c642ebdad990")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7166,22 +6988,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ab97f8e-2810-41cc-98bc-9911b005930b")
+			(uuid "c976277e-f3ca-4979-9e20-546f6ba64b1a")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9aadeff3-4431-42f6-9c76-f7e778df9162")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7290,7 +7100,7 @@
 		(property "Reference" "C10"
 			(at 2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "1ab008ba-ea68-47e1-816f-c70121c389aa")
+			(uuid "bf58f595-5a12-43e7-8733-2359be6dc853")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -7301,7 +7111,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "744e3a33-d5dd-4db3-96d3-f1de788df192")
+			(uuid "7378ef06-1fdb-4a6d-aa5c-8dcda6768a48")
 			(effects
 				(font
 					(size 1 1)
@@ -7313,7 +7123,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a15adac-e9cb-4b43-9a04-3a3c1b71f1ae")
+			(uuid "0eb7db2c-4123-4727-9511-52b7decbcec8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7324,22 +7134,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b60b048d-9f86-48c5-99a6-63e5350f87c8")
+			(uuid "0d916573-a132-4bed-85ed-4825c40e310b")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "43c8ba68-2153-402f-88aa-72ae20900424")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7448,7 +7246,7 @@
 		(property "Reference" "C5"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "7451b104-d70e-4d6d-ad92-e44236805730")
+			(uuid "316bd197-99a2-412c-899e-7504decbff22")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -7459,7 +7257,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "4ca1a2b0-822f-4c58-aad4-af8407b9ffcb")
+			(uuid "b1ca0ec5-fdd2-4952-bbe1-8b67983207f2")
 			(effects
 				(font
 					(size 1 1)
@@ -7471,7 +7269,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e426091-2596-4801-b9df-f64237a8d67c")
+			(uuid "5a5cc6e4-f37c-43b4-90c8-2480ee06a282")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7482,22 +7280,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bcea81b4-bb0f-4a1a-8b3c-7e3e88c94f20")
+			(uuid "aa38593a-f613-43a2-85e9-b20255480a1d")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5f288c21-88b4-491b-b820-63d911086783")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7897,7 +7683,7 @@
 		(property "Reference" "C9"
 			(at -2.1 0 180)
 			(layer "F.SilkS")
-			(uuid "67e7e6a4-7f32-4f94-b8dd-15d6703832c0")
+			(uuid "dbba653d-9b02-4ff8-a08d-8d17dd01eb63")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -7908,7 +7694,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "b3dcad3f-d338-4fa0-bd03-d52f2d8d0662")
+			(uuid "7043fb29-6272-439f-9ffc-d311f10b1b00")
 			(effects
 				(font
 					(size 1 1)
@@ -7920,7 +7706,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2c1ae399-b0f6-4cd9-9506-dd3c9d9a8294")
+			(uuid "19aec98a-8cbf-4807-abcb-d252d6e6de4e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7931,22 +7717,10 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "09145b43-af87-41cd-8d3c-8610badf6b9c")
+			(uuid "e9d091f5-6e8f-4062-bcc9-6e5b53d120ad")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a147552a-ac9d-4d6c-80f3-b8c8671daaf8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -8055,7 +7829,7 @@
 		(property "Reference" "C4"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "7051b670-5f21-44f6-8342-2f8ccec10162")
+			(uuid "d8baf39c-c68c-49dd-a6b7-71e85a4095ed")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -8066,7 +7840,7 @@
 		(property "Value" "1u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "a43474e2-5983-41f3-87d6-e45fe0008543")
+			(uuid "5e617110-25a2-4b93-a0c5-6472fe5443b6")
 			(effects
 				(font
 					(size 1 1)
@@ -8078,7 +7852,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3fe54755-97dc-4607-abe0-fad67135da73")
+			(uuid "36281955-4e99-418b-95da-a89560423406")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8089,22 +7863,10 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "51240fe1-3441-494d-b51b-9970ed1b4c46")
+			(uuid "982e6ee0-c9d5-4744-8707-5077a63bbb95")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2664f7f4-639b-4f58-8638-73ff471c06af")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -8214,7 +7976,7 @@
 		(property "Reference" "R7"
 			(at 0 0 90)
 			(layer "B.SilkS")
-			(uuid "3213480a-b03b-4d86-911a-fe06264a7197")
+			(uuid "7ccf4a14-601a-4838-ab3e-86f7dc5edfea")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -8226,7 +7988,7 @@
 		(property "Value" "10k"
 			(at 0 -1.65 0)
 			(layer "B.Fab")
-			(uuid "4498a3c7-d1e7-4960-b190-ed4655d2663e")
+			(uuid "a0397178-f1d9-491e-9023-3fec6d78e274")
 			(effects
 				(font
 					(size 1 1)
@@ -8239,7 +8001,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c6ccc11e-5bfd-4145-b2f7-824ef70bd009")
+			(uuid "9a76c6f2-bf5b-4bed-9b5c-1e6345f210c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8251,23 +8013,10 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "54c6f7b3-410d-4ab8-bdfb-90bd2443000c")
+			(uuid "75b4fdea-1a21-4c76-b63f-a20f367d58e1")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "193d4236-0bcb-4af7-aab1-cc5943cc9e13")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -8378,7 +8127,7 @@
 		(property "Reference" "J2"
 			(at 3.6 -1.35 180)
 			(layer "B.SilkS")
-			(uuid "d058f786-1993-45cf-9ec0-71fe5870a223")
+			(uuid "178c1c54-cd05-498c-bf6d-6f9889be7b0a")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -8390,7 +8139,7 @@
 		(property "Value" "Conn_01x03"
 			(at 1.5 -3.4 0)
 			(layer "B.Fab")
-			(uuid "712465e0-ca26-48e7-a416-51c738101e07")
+			(uuid "9d08eafe-e826-4670-bb73-4b6d63e0e719")
 			(effects
 				(font
 					(size 1 1)
@@ -8403,7 +8152,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2d200a2a-38a8-434c-b83c-62a46710dafa")
+			(uuid "71afd67d-bb45-4c5c-b8b2-4ba291bbe002")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8415,23 +8164,10 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b2d17ef5-b1f3-4963-ad9b-8b031770dfb9")
+			(uuid "58026010-e05f-4ba6-b2a1-436966bd4cfd")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "connector/JST"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "49a403b4-2da9-405c-843f-6c35c48ed493")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -8760,7 +8496,7 @@
 		(property "Reference" "J1"
 			(at 8.15 -1.35 0)
 			(layer "B.SilkS")
-			(uuid "1cdee946-9168-4d38-8271-b6503f4746e8")
+			(uuid "a4a5c254-46fe-4795-a11e-70118946835e")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -8772,7 +8508,7 @@
 		(property "Value" "Conn_01x06"
 			(at 3.75 -3.4 0)
 			(layer "B.Fab")
-			(uuid "56486057-54c1-42e8-a9df-1a328113eea8")
+			(uuid "0029260d-0892-4c35-af43-8088fa8ba034")
 			(effects
 				(font
 					(size 1 1)
@@ -8785,7 +8521,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b6bca1a2-fb23-408c-996e-0d0b4b7a213a")
+			(uuid "ee7a4812-0137-4f7e-b871-ced0694d14ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8797,23 +8533,10 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2ccb0013-8c12-4baa-a2a9-40390ec08835")
+			(uuid "93fef4d9-0ab1-47b3-8af2-cd3f773277d0")
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "connector/JST"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "c6ca36fc-e83a-40d8-879c-85ca76ed421d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -10554,6 +10277,28 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "4bd415cf-a612-4e9c-ad2f-d6c71ed977d1")
+	)
+	(gr_text "M3"
+		(at 120 110.9 0)
+		(layer "F.SilkS")
+		(uuid "4cae6182-aff3-4edf-a68f-807c472dc0c1")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+		)
+	)
+	(gr_text "M3"
+		(at 177 110.9 0)
+		(layer "F.SilkS")
+		(uuid "415ee096-600f-492c-9a07-454cd419832a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+		)
 	)
 	(gr_text "20261212"
 		(at 148.5 100 0)
@@ -13619,30 +13364,6 @@
 		(uuid "7394e4eb-cdb4-4689-9064-2543c47314c2")
 	)
 	(segment
-		(start 123 100)
-		(end 123.1 100.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/infrared/IR_VCC")
-		(uuid "88c8c3db-ab8a-44d0-aa51-38eea48a7303")
-	)
-	(segment
-		(start 125.06 100.1)
-		(end 125.96 101)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "/infrared/IR_VCC")
-		(uuid "98b1a097-ad3d-479f-a1d6-a69623b96856")
-	)
-	(segment
-		(start 123.1 100.1)
-		(end 125.06 100.1)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "/infrared/IR_VCC")
-		(uuid "a1af5dfe-222b-4e15-a363-9412ecaf9db1")
-	)
-	(segment
 		(start 166.5625 103.0375)
 		(end 166.8 102.8)
 		(width 0.4)
@@ -13721,6 +13442,30 @@
 		(layer "B.Cu")
 		(net "/infrared/MS_OUT_3V3")
 		(uuid "fc9c8b13-2f82-4cbc-bb89-b6504c99d609")
+	)
+	(segment
+		(start 123 100)
+		(end 123.1 100.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "IR_VCC")
+		(uuid "88c8c3db-ab8a-44d0-aa51-38eea48a7303")
+	)
+	(segment
+		(start 125.06 100.1)
+		(end 125.96 101)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "IR_VCC")
+		(uuid "98b1a097-ad3d-479f-a1d6-a69623b96856")
+	)
+	(segment
+		(start 123.1 100.1)
+		(end 125.06 100.1)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "IR_VCC")
+		(uuid "a1af5dfe-222b-4e15-a363-9412ecaf9db1")
 	)
 	(zone
 		(net "GND")
