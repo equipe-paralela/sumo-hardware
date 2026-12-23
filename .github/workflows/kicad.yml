@@ -15,21 +15,21 @@ on:
 
 jobs:
   select-projects:
-    name: Select Projects to Verify
+    name: Select Projects
     outputs:
-      projects: ${{ steps.diff.outputs.projects }}
+      projects: ${{ steps.select.outputs.projects }}
     permissions:
       contents: read
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout with Full History
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
         with:
           fetch-depth: 0
 
       - name: Select Projects by Modified Files
-        id: diff
+        id: select
         run: |
           GLOBAL_FILES='equipe-paralela\.kicad_jobset|kicad/library/|kicad\.yml'
           PROJECTS_NAMES=("encoder" "line" "mainboard")
@@ -39,7 +39,7 @@ jobs:
           modified_files="$(
             git diff --name-only --diff-filter=ACDMRT $base_sha $head_sha | xargs
           )"
-          echo "diff files: '$modified_files'"
+          echo "modified files: '$modified_files'"
 
           modified_projects=()
           if [[ ! $modified_files =~ $GLOBAL_FILES ]]; then
@@ -97,7 +97,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends kicad-packages3d
 
-      - name: Execute equipe-paralela.kicad_jobset
+      - name: Execute KiCAD Jobset
         env:
           KICAD10_3DMODEL_DIR:    "/usr/share/kicad/3dmodels"
           KICAD10_FOOTPRINT_DIR:  "/usr/share/kicad/footprints"
@@ -134,7 +134,7 @@ jobs:
             exit 1
           fi
 
-      - name: Compress Gerbers and Drill Files to .zip
+      - name: Compress Gerbers Files to .zip
         run: |
           project_dir="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
 
