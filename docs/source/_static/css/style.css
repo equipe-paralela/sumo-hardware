@@ -1,0 +1,4 @@
+a.image-reference.link-preview,
+    .link-preview:has(img) {
+        border-bottom: none;
+    }
