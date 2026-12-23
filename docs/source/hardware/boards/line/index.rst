@@ -4,12 +4,76 @@ Line
 :Version: v1
 :Author: Guilherme Nunes Trofino
 
-.. toctree::
-    :maxdepth: 2
-
-    files/index
-
 Designed to precisely detects white edge lines on a black arena using the `QRE1113 <https://www.onsemi.com/pdf/datasheet/qre1113-d.pdf>`_ miniature reflective object sensor with a reduced form factor.
+
+Files
+=====
+
+.. dropdown:: BOM
+    :animate: fade-in-slide-down
+    :icon: database
+
+    .. csv-table::
+        :file: ../../../../../kicad/projects/line/exports/line.csv
+        :header-rows: 1
+
+.. dropdown:: SCH
+    :animate: fade-in-slide-down
+    :icon: file
+
+    .. pdf-include:: ../../../_static/pdf/line.pdf
+
+
+.. dropdown:: PCB
+    :animate: fade-in-slide-down
+    :icon: image
+
+    .. grid:: 2
+        :gutter: 1
+        :margin: 0
+        :padding: 0
+
+        .. grid-item-card::  Bottom
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/line/exports/images/line_bottom.png
+                        :scale: 90 %
+                        :alt: PCB Default Bottom View
+                        :align: center
+                        :name: line-pcb-view-bottom-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/line/exports/images/line_bottom_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Bottom View
+                        :align: center
+                        :name: line-pcb-view-bottom-isometric
+
+        .. grid-item-card::  Top
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/line/exports/images/line_top.png
+                        :scale: 90 %
+                        :alt: PCB Default Top View
+                        :align: center
+                        :name: line-pcb-view-top-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/line/exports/images/line_top_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Top View
+                        :align: center
+                        :name: line-pcb-view-top-isometric
 
 Features
 ========
