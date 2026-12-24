@@ -177,8 +177,8 @@ function init_viewer(container) {
     controls.autoRotateSpeed    = 1.5;
 
     // lights initialization
-    scene.add(new THREE.DirectionalLight(0xffffff, 2.0));
-    scene.add(new THREE.HemisphereLight(0xffffff, 0xffffff, 2.0));
+    const cameraLight = new THREE.DirectionalLight(0xffffff, 1.25);
+    scene.add(cameraLight);
 
     const loader = new GLTFLoader();
     loader.load(
@@ -263,6 +263,7 @@ function init_viewer(container) {
         requestAnimationFrame(animate);
 
         controls.update();
+        cameraLight.position.copy(camera.position);
 
         renderer.clear();
         renderer.render(scene, camera);
