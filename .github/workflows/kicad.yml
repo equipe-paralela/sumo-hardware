@@ -141,23 +141,24 @@ jobs:
           sudo apt-get install -y zip unzip
           sudo zip -r "$project_dir/exports/${{ matrix.project }}.zip" "$project_dir/exports/gerbers"
 
-      - name: Copy SCH PDF to docs
-        run: |
-          mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/pdf"
-
-          cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
-
       - name: Copy PCB GLB to docs
         run: |
           mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/models"
 
           cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.glb docs/source/_static/models/${{ matrix.project }}.glb
 
+      - name: Copy SCH PDF to docs
+        run: |
+          mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/pdf"
+
+          cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
+
       - name: Upload Artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 #v7.0.2
         with:
           name: artifacts-${{ matrix.project }}
           path: |
+            **/docs/source/_static/models/${{ matrix.project }}.glb
             **/docs/source/_static/pdf/${{ matrix.project }}.pdf
             **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.csv
             **/kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.glb
@@ -193,4 +194,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 #v7.3.1
         with:
           commit_message: "chore(ci): update generated KiCAD files [skip ci]"
-          file_pattern: 'docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.glb kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'
+          file_pattern: 'docs/source/_static/models/*.glb docs/source/_static/pdf/*.pdf kicad/**/*.csv kicad/**/*.glb kicad/**/*.pdf kicad/**/*.png kicad/**/*.step kicad/**/*.zip'
