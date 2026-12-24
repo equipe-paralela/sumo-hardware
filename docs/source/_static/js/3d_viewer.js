@@ -214,11 +214,13 @@ function init_viewer(container) {
                 });
             });
 
+            model.updateMatrixWorld(true);
             const box       = new THREE.Box3().setFromObject(model);
             const center    = box.getCenter(new THREE.Vector3());
             const size      = box.getSize(new THREE.Vector3());
 
             model.position.sub(center);
+            model.updateMatrixWorld(true);
             controls.target.set(0, 0, 0);
 
             const maximumDimension  = Math.max(size.x, size.y, size.z) || 1;
