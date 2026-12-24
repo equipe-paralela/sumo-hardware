@@ -147,6 +147,12 @@ jobs:
 
           cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.pdf docs/source/_static/pdf/${{ matrix.project }}.pdf
 
+      - name: Copy PCB GLB to docs
+        run: |
+          mkdir -p "${GITHUB_WORKSPACE}/docs/source/_static/models"
+
+          cp kicad/projects/${{ matrix.project }}/exports/${{ matrix.project }}.glb docs/source/_static/models/${{ matrix.project }}.glb
+
       - name: Upload Artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 #v7.0.2
         with:
