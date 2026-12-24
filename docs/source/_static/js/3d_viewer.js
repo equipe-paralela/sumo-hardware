@@ -2,6 +2,124 @@ import * as THREE           from 'https://esm.sh/three@0.170.0';
 import { OrbitControls }    from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader }       from 'https://esm.sh/three@0.170.0/examples/jsm/loaders/GLTFLoader.js';
 
+function createAxisLabel(text, colorHex) {
+    const canvas    = document.createElement('canvas');
+    canvas.width    = 64;
+    canvas.height   = 64;
+
+    const context           = canvas.getContext('2d');
+    context.font            = 'bold 40px sans-serif';
+    context.textAlign       = 'center';
+    context.textBaseline    = 'middle';
+    context.fillStyle       = colorHex;
+    context.fillText(text, 32, 34);
+
+    const texture       = new THREE.CanvasTexture(canvas);
+    texture.colorSpace  = THREE.SRGBColorSpace;
+
+    const material      = new THREE.SpriteMaterial(
+        { map: texture, depthTest: false }
+    );
+
+    const sprite        = new THREE.Sprite(material);
+    sprite.scale.set(0.42, 0.42, 1);
+
+    return sprite;
+}
+
+function createGizmo() {
+    const gizmoScene    = new THREE.Scene();
+
+    const halfExtent    = 1.55; // orthographic half-frustum (~3.1 units across)
+    const gizmoCamera   = new THREE.OrthographicCamera(
+        -halfExtent,
+        +halfExtent,
+        +halfExtent,
+        -halfExtent,
+        0.1,
+        20
+    );
+
+    const axes = [
+        {
+            direction: new THREE.Vector3(1, 0, 0),
+            color: 0xef4444,
+            css: '#ef4444',
+            label: 'X'
+        },
+        {
+            direction: new THREE.Vector3(0, 1, 0),
+            color: 0x22c55e,
+            css: '#22c55e',
+            label: 'Y'
+        },
+        {
+            direction: new THREE.Vector3(0, 0, 1),
+            color: 0x3b82f6,
+            css: '#3b82f6',
+            label: 'Z'
+        },
+    ];
+
+    const headLength    = 0.240;
+    const headRadius    = 0.120;
+    const shaftLength   = 0.680;
+    const shaftRadius   = 0.034;
+
+    const upAxis        = new THREE.Vector3(0, 1, 0);
+    for (const axis of axes) {
+        const group         = new THREE.Group();
+        const quaternion    = new THREE.Quaternion().setFromUnitVectors(
+            upAxis, axis.direction
+        );
+
+        // create axis head
+        const headGeometry  = new THREE.ConeGeometry(
+            headRadius, headLength, 16
+        );
+        headGeometry.translate(0, shaftLength + headLength / 2, 0);
+
+        const headMaterial  = new THREE.MeshBasicMaterial(
+            { color: axis.color }
+        );
+
+        const head = new THREE.Mesh(headGeometry, headMaterial);
+        head.quaternion.copy(quaternion);
+        group.add(head);
+
+        // create axis label
+        const label = createAxisLabel(axis.label, axis.css);
+        label.position.copy(axis.direction).multiplyScalar(
+            shaftLength + headLength + 0.20
+        );
+        group.add(label);
+
+        // create axis shaft
+        const shaftGeometry = new THREE.CylinderGeometry(
+            shaftRadius, shaftRadius, shaftLength, 16
+        );
+        shaftGeometry.translate(0, shaftLength / 2, 0);
+
+        const shaftMaterial = new THREE.MeshBasicMaterial(
+            { color: axis.color }
+        );
+
+        const shaft = new THREE.Mesh(shaftGeometry, shaftMaterial);
+        shaft.quaternion.copy(quaternion);
+        group.add(shaft);
+
+        gizmoScene.add(group);
+    }
+
+    const hub = new THREE.Mesh(
+        new THREE.SphereGeometry(0.055, 16, 16),
+        new THREE.MeshBasicMaterial({ color: 0x9ca3af })
+    );
+    gizmoScene.add(hub);
+
+    return { gizmoCamera, gizmoScene };
+}
+
 function init_viewer(container) {
     if (container.dataset.initialized === 'true') {
         return;
@@ -14,7 +132,7 @@ function init_viewer(container) {
     }
 
     // scene initialization
-    const scene         = new THREE.Scene();
+    const scene = new THREE.Scene();
 
     // camera initialization
     const width     = Math.max(container.clientWidth,  1);
@@ -26,13 +144,19 @@ function init_viewer(container) {
         2000
     );
 
-    // render initialization
+    // renderer initialization
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setClearColor(0x000000, 0);
     renderer.setPixelRatio(window.devicePixelRatio);
     renderer.setSize(width, height);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.autoClear = false;
     container.appendChild(renderer.domElement);
+
+    // CAD coordinate gizmo
+    const { gizmoCamera, gizmoScene } = createGizmo();
+    const gizmoSize     = 96; // CSS pixels in bottom-left corner
+    const gizmoMargin   =  5; // CSS pixels from bottom and left edges
 
     // orbitcontrols initialization
     const controls              = new OrbitControls(camera, renderer.domElement);
@@ -95,12 +219,42 @@ function init_viewer(container) {
     new ResizeObserver(handleResize).observe(container);
     window.addEventListener('resize', handleResize);
 
+    function renderGizmo() {
+        const direction = new THREE.Vector3();
+        camera.getWorldDirection(direction);
+        gizmoCamera.position.copy(direction).negate().multiplyScalar(5);
+        gizmoCamera.up.copy(camera.up);
+        gizmoCamera.lookAt(0, 0, 0);
+        gizmoCamera.updateProjectionMatrix();
+
+        const pixelRatio    = renderer.getPixelRatio();
+        const pixelSize     = Math.round(gizmoSize   * pixelRatio);
+        const pixelMargin   = Math.round(gizmoMargin * pixelRatio);
+        renderer.clearDepth();
+        renderer.setScissorTest(true);
+        renderer.setViewport(pixelMargin, pixelMargin, pixelSize, pixelSize);
+        renderer.setScissor(pixelMargin, pixelMargin, pixelSize, pixelSize);
+        renderer.render(gizmoScene, gizmoCamera);
+        renderer.setScissorTest(false);
+
+        const clientWidth   = renderer.domElement.clientWidth;
+        const clientHeight  = renderer.domElement.clientHeight;
+        renderer.setViewport(
+            0,
+            0,
+            Math.round(clientWidth  * pixelRatio),
+            Math.round(clientHeight * pixelRatio)
+        );
+    }
+
     function animate() {
         requestAnimationFrame(animate);
 
         controls.update();
 
+        renderer.clear();
         renderer.render(scene, camera);
+        renderGizmo();
     }
     animate();
 }
