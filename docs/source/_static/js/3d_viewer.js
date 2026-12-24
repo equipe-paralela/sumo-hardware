@@ -35,8 +35,10 @@ function init_viewer(container) {
     container.appendChild(renderer.domElement);
 
     // orbitcontrols initialization
-    const controls          = new OrbitControls(camera, renderer.domElement);
-    controls.enableDamping  = true;
+    const controls              = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping      = true;
+    controls.autoRotate         = true;
+    controls.autoRotateSpeed    = 1.5;
 
     // lights initialization
     scene.add(new THREE.DirectionalLight(0xffffff, 2.0));
