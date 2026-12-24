@@ -187,6 +187,30 @@ function init_viewer(container) {
             const model = gltf.scene;
             scene.add(model);
 
+            model.traverse((child) => {
+                if (!child.isMesh || !child.material) {
+                    return;
+                }
+
+                const materials = Array.isArray(child.material)
+                    ? child.material
+                    : [child.material];
+
+                materials.forEach((material) => {
+                    if (material.color) {
+                        material.color.r = Math.max(material.color.r, 0.10);
+                        material.color.g = Math.max(material.color.g, 0.10);
+                        material.color.b = Math.max(material.color.b, 0.10);
+                    }
+
+                    if ('envMapIntensity' in material) {
+                        material.envMapIntensity = 1.0;
+                    }
+
+                    material.needsUpdate = true;
+                });
+            });
+
             const box       = new THREE.Box3().setFromObject(model);
             const center    = box.getCenter(new THREE.Vector3());
             const size      = box.getSize(new THREE.Vector3());
