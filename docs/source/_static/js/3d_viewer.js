@@ -214,13 +214,6 @@ function init_viewer(container) {
                 });
             });
 
-            // sync size and aspect ratio
-            const clientWidth   = Math.max(container.clientWidth,  1);
-            const clientHeight  = Math.max(container.clientHeight, 1);
-            camera.aspect       = clientWidth / clientHeight;
-            renderer.setSize(clientWidth, clientHeight);
-
-            // center model at world origin (0, 0, 0)
             model.updateMatrixWorld(true);
             const box       = new THREE.Box3().setFromObject(model);
             const center    = box.getCenter(new THREE.Vector3());
@@ -230,23 +223,19 @@ function init_viewer(container) {
             model.updateMatrixWorld(true);
             controls.target.set(0, 0, 0);
 
-            // Fit model across full canvas width and height
-            const vFov  = THREE.MathUtils.degToRad(camera.fov);
-            const vFit  = (size.y / 2) / Math.tan(vFov / 2);
-
-            const hFov  = 2 * Math.atan(Math.tan(vFov / 2) * camera.aspect);
-            const hFit  = ((Math.max(size.x, size.z) / 2) / Math.tan(hFov / 2));
-
-            const distance  = Math.max(vFit, hFit, 0.1) * 1.45;
-
-            const viewDirection = new THREE.Vector3(
-                0.75, 0.75, 0.75
-            ).normalize();
-            camera.position.copy(viewDirection).multiplyScalar(distance);
-
             const maximumDimension  = Math.max(size.x, size.y, size.z) || 1;
-            camera.near             = Math.max(0.01, maximumDimension / 100);
-            camera.far              = Math.max(2000, maximumDimension * 10);
+            const fov               = THREE.MathUtils.degToRad(camera.fov);
+            const distance          = (
+                (maximumDimension / 2) / Math.tan(fov / 2) * 1.6
+            );
+
+            camera.position.set(
+                distance * 0.75,
+                distance * 0.75,
+                distance * 0.75
+            );
+            camera.near = Math.max(0.01, maximumDimension / 100);
+            camera.far  = maximumDimension * 10;
             camera.updateProjectionMatrix();
 
             controls.update();
