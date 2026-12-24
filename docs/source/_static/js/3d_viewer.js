@@ -151,6 +151,8 @@ function init_viewer(container) {
     renderer.setPixelRatio(window.devicePixelRatio);
     renderer.setSize(width, height);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.NeutralToneMapping;
+    renderer.toneMappingExposure = 1.00;
     renderer.autoClear = false;
     container.appendChild(renderer.domElement);
 
