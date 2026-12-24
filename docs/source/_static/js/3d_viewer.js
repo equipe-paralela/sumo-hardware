@@ -15,7 +15,6 @@ function init_viewer(container) {
 
     // scene initialization
     const scene         = new THREE.Scene();
-    scene.background    = new THREE.Color();
 
     // camera initialization
     const width     = Math.max(container.clientWidth,  1);
