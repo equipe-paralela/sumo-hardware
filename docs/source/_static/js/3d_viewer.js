@@ -1,6 +1,7 @@
 import * as THREE           from 'https://esm.sh/three@0.170.0';
-import { OrbitControls }    from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader }       from 'https://esm.sh/three@0.170.0/examples/jsm/loaders/GLTFLoader.js';
+import { OrbitControls }    from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
+import { RoomEnvironment }  from 'https://esm.sh/three@0.170.0/examples/jsm/environments/RoomEnvironment.js';
 
 function createAxisLabel(text, colorHex) {
     const canvas    = document.createElement('canvas');
@@ -152,6 +153,15 @@ function init_viewer(container) {
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.autoClear = false;
     container.appendChild(renderer.domElement);
+
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+
+    const environmentTexture = pmremGenerator.fromScene(
+        new RoomEnvironment(), 0.04
+    ).texture;
+    scene.environment           = environmentTexture;
+    scene.environmentIntensity  = 0.25;
+
 
     // CAD coordinate gizmo
     const { gizmoCamera, gizmoScene } = createGizmo();
