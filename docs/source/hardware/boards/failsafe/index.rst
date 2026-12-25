@@ -1,0 +1,113 @@
+Failsafe
+########
+
+:Version: v1
+:Author: Guilherme Nunes Trofino
+
+lorem ipsum.
+
+Files
+=====
+
+.. dropdown:: 3D
+    :animate: fade-in-slide-down
+    :icon: diamond
+
+    .. raw:: html
+
+        <div glb-viewer
+             glb-file="../../../_static/models/failsafe.glb"
+             style="width: 100%; height: 480px; border-radius: 6px; overflow: hidden; position: relative;">
+        </div>
+
+.. dropdown:: BOM
+    :animate: fade-in-slide-down
+    :icon: database
+
+    .. csv-table::
+        :file: ../../../../../kicad/projects/failsafe/exports/failsafe.csv
+        :header-rows: 1
+
+.. dropdown:: SCH
+    :animate: fade-in-slide-down
+    :icon: file
+
+    .. pdf-include:: ../../../_static/pdf/failsafe.pdf
+
+
+.. dropdown:: PCB
+    :animate: fade-in-slide-down
+    :icon: image
+
+    .. grid:: 2
+        :gutter: 1
+        :margin: 0
+        :padding: 0
+
+        .. grid-item-card::  Bottom
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/failsafe/exports/images/failsafe_bottom.png
+                        :scale: 90 %
+                        :alt: PCB Default Bottom View
+                        :align: center
+                        :name: failsafe-pcb-view-bottom-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/failsafe/exports/images/failsafe_bottom_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Bottom View
+                        :align: center
+                        :name: failsafe-pcb-view-bottom-isometric
+
+        .. grid-item-card::  Top
+            :shadow: none
+
+            .. tab-set::
+
+                .. tab-item:: Default
+
+                    .. figure:: ../../../../../kicad/projects/failsafe/exports/images/failsafe_top.png
+                        :scale: 90 %
+                        :alt: PCB Default Top View
+                        :align: center
+                        :name: failsafe-pcb-view-top-default
+
+                .. tab-item:: Isometric
+
+                    .. figure:: ../../../../../kicad/projects/failsafe/exports/images/failsafe_top_isometric.png
+                        :scale: 90 %
+                        :alt: PCB Isometric Top View
+                        :align: center
+                        :name: failsafe-pcb-view-top-isometric
+
+Features
+========
+
+Dimensions
+----------
+
+2 layer board with:
+
+========== =========== ======
+Coordinate Dimension   Name
+========== =========== ======
+x          ``50.0 mm`` length
+y          ``70.0 mm`` width
+z          ``21.5 mm`` height
+========== =========== ======
+
+Operating Voltages
+------------------
+
+
+
+Limitations
+===========
+
+lorem ipsum.
