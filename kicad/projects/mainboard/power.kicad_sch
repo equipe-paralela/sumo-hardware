@@ -3704,7 +3704,7 @@
 		)
 		(uuid "93025b0d-4784-4d5a-a83b-d7972273de8c")
 	)
-	(text "There are 2 possible power sources for the project:\n\n- DC-DC buck converter converter: 1S to 6S LiHV battery with a 30V limit\n- low drop-out linear voltage regulator: USB-C connector or ESCs\n\nPower sources should be multal excludent."
+	(text "There are 2 possible power sources for the project:\n\n- DC-DC buck converter converter: 1S to 6S LiHV battery with a 30V limit\n- low drop-out linear voltage regulator: USB-C connector or ESCs\n\nPower sources should be mutual excludent."
 		(exclude_from_sim no)
 		(at 31.75 44.45 0)
 		(effects
