@@ -10,6 +10,17 @@ Designed to precisely measure motor rotation using the `AS5147U <https://www.mou
 Files
 =====
 
+.. dropdown:: 3D
+    :animate: fade-in-slide-down
+    :icon: diamond
+
+    .. raw:: html
+
+        <div glb-viewer
+             glb-file="../../../_static/models/encoder.glb"
+             style="width: 100%; height: 480px; border-radius: 6px; overflow: hidden; position: relative;">
+        </div>
+
 .. dropdown:: BOM
     :animate: fade-in-slide-down
     :icon: database
