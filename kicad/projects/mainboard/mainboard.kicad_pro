@@ -83,54 +83,6 @@
       ],
       "drc_exclusions": [
         [
-          "drill_out_of_range|145600000|86260000|9edb515d-2bac-4aa0-8afd-ba606b964bc8|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|145600000|87660000|7ec6d102-2dc4-4189-93f7-b03edf1c2206|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|146300000|85560000|f8ed80d9-90cc-432c-916a-d8e492bf7402|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|146300000|86960000|ecc6bc80-a40f-452b-81f7-83aacd2935a5|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|146300000|88360000|bd7ec8ad-b99a-46d8-8f73-fea95d3379fe|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|147000000|86260000|90420912-8b59-4897-ab8a-444f8550e28d|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|147000000|87660000|589bbfe3-d777-4ad8-bec5-41233893749f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|147700000|85560000|9349d81c-dbe4-4169-b6e9-09197883de85|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|147700000|86960000|052b6d71-786f-4b29-8355-a895c22593dd|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|147700000|88360000|b4ed4b5d-36b7-40f7-9303-6552479cefa8|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|148400000|86260000|ab2460a9-2459-4cd2-8054-8e9133eeebd2|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|148400000|87660000|4cf2f0bb-82ef-484a-a204-9809debf816f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "silk_edge_clearance|121000000|116940000|72502a62-aa0d-41ff-ae47-147c79b66f53|e742e734-4488-45a0-a9f4-a52fdb845a24",
           ""
         ],
@@ -235,20 +187,20 @@
         "max_error": 0.005,
         "min_clearance": 0.152,
         "min_connection": 0.152,
-        "min_copper_edge_clearance": 0.25,
+        "min_copper_edge_clearance": 0.254,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.254,
-        "min_hole_to_hole": 0.254,
+        "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.1,
-        "min_through_hole_diameter": 0.3,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.15,
         "min_track_width": 0.152,
         "min_via_annular_width": 0.15,
-        "min_via_diameter": 0.6,
+        "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.1,
         "use_height_for_length_calcs": true
       },
@@ -807,7 +759,7 @@
         "uuid": "3dd8433a-d791-41c6-ab32-c2f4a4a2ba79"
       }
     ],
-    "used_designators": "MSTART1,U1-6,D1-21,Q1-11,R1-32,JP1-3,TP1-26,RC1-2,C1-16,#G1-10,J1-23,ESC_R1,ENC_R1,P1-2,#SYM1-9,H1-4,ENC_L1,SW1-2,#PWR1-85,S1-16,ESC_L1,IMU1,#FLG1-5",
+    "used_designators": "ENC_R1,P1-2,ESC_R1,J1-23,#G1-10,C1-16,TP1-26,JP1-3,R1-32,RC1-2,#FLG1-5,IMU1,ESC_L1,S1-16,#PWR1-85,SW1-2,ENC_L1,H1-4,#SYM1-9,Q1-11,U1-6,MSTART1,D1-21",
     "variants": []
   },
   "sheets": [
