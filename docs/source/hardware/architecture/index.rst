@@ -84,8 +84,10 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
             ESP   -->  |"1x PWM"| ESC_L
         end
 
-        LEDS("LED array"):::component_3V3
-        ESP -->|"1x RTM"| LEDS
+        subgraph LEDS ["RGB LEDs"]
+            WS2812B("WS2812B"):::component_3V3
+            ESP -->|"1x RTM"| WS2812B
+        end
 
         CONN("12x extra connectors"):::component_5V0
         ESP -->|"1x RTM"| CONN
