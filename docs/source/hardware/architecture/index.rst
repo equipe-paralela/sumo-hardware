@@ -75,7 +75,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
             ENC_L("encoder"):::component_3V3
             ESC_L("ESC"):::component_5V0
 
-            ENC_L ---->|"1x PWM"| ESP
+            ENC_L ---->|"2x A/B or 1x PWM"| ESP
             ESP   -->  |"1x PWM"| ESC_L
         end
 
@@ -89,7 +89,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
             ENC_R("encoder"):::component_3V3
             ESC_R("ESC"):::component_5V0
 
-            ENC_R ---->|"1x PWM"| ESP
+            ENC_R ---->|"2x A/B or 1x PWM"| ESP
             ESP   -->  |"1x PWM"| ESC_R
         end
 
