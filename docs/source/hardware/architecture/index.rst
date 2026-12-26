@@ -34,6 +34,10 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         subgraph MAINBOARD ["mainboard"]
             ESP("ESP32-S3"):::component_3V3
 
+            subgraph IMU ["inertial measurement unit"]
+                ICM45686("ICM-45686"):::component_3V3
+            end
+
             subgraph MUX ["multiplexer"]
                 CD74HC("CD74HC4067M"):::component_5V0
                 BSS1381("BSS138"):::component_3V3
@@ -57,6 +61,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
                 RM86V2 ==>|"5V"| BSS1382
             end
 
+            ICM45686 <-->|"4x SPI or 2x I2C"| ESP
             BSS1381 <--> ESP
             BSS1382 --> ESP
             LEV     --> ESP
