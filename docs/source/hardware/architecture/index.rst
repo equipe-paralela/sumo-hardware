@@ -21,6 +21,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         classDef component_VBT fill:#ffffff, stroke:#aa0000, stroke-width:2px, color:#000
 
         style MAINBOARD     fill:#fff, stroke:#000, stroke-width:1.25px
+        style MUX           fill:#fff, stroke:#000, stroke-width:1.25px
         style POWER         fill:#fff, stroke:#000, stroke-width:1.25px
         style L_MOTOR       fill:#fff, stroke:#000, stroke-width:1.25px
         style R_MOTOR       fill:#fff, stroke:#000, stroke-width:1.25px
@@ -32,20 +33,28 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         %% nodes
         subgraph MAINBOARD ["mainboard"]
             ESP("ESP32-S3"):::component_3V3
-            MUX("mulplexer"):::component_5V0
+
+            subgraph MUX ["multiplexer"]
+                CD74HC("CD74HC4067M"):::component_5V0
+                BSS1381("BSS138"):::component_3V3
+
+                CD74HC <==>|"5V"| BSS1381
+            end
+
             LEV("level shifter"):::component_3V3
 
             subgraph POWER ["power"]
                 MINI360("MINI360"):::component_5V0
-                KF33BD("KF33BD"):::component_3V3
+                AMS1117("AMS1117-3"):::component_3V3
 
-                MINI360 ==>|"5V"| KF33BD
+                MINI360 ==>|"5V"| AMS1117
             end
 
-            MUX    --> LEV
-            LEV    --> ESP
+            BSS1381 <--> ESP
+            BSS1382 --> ESP
+            LEV     --> ESP
 
-            KF33BD ==>|"3V3"| ESP
+            AMS1117 ==>|"3V3"| ESP
         end
 
         PWR("external power source"):::component_VBT
@@ -53,7 +62,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
 
         USB("USB-C connector"):::component_5V0
         USB --->|"DATA"| ESP
-        USB ===>|"5V"| KF33BD
+        USB ===>|"5V"| AMS1117
 
         subgraph L_MOTOR ["L motor"]
             ENC_L("encoder"):::component_3V3
@@ -86,11 +95,11 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         end
 
         subgraph SENSORS ["sensors"]
-            ODS("12x obstacle sensors"):::component_5V0
-            QRE("4x line sensors"):::component_5V0
+            ODS("6x JS200XF"):::component_5V0
+            QRE("4x QRE1113"):::component_5V0
 
-            ODS -->|"12x IO"| MUX
-            QRE -->|"4x IO" | MUX
+            ODS -->|"6x IO"| CD74HC
+            QRE -->|"4x IO"| CD74HC
         end
 
         linkStyle 0,6 stroke:#ffaa00, color:#000000, stroke-width:4px;
