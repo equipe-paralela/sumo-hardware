@@ -50,6 +50,13 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
                 MINI360 ==>|"5V"| AMS1117
             end
 
+            subgraph RCC ["radio receiver"]
+                RM86V2("RadioMaster R86V2"):::component_5V0
+                BSS1382("BSS138"):::component_3V3
+
+                RM86V2 ==>|"5V"| BSS1382
+            end
+
             BSS1381 <--> ESP
             BSS1382 --> ESP
             LEV     --> ESP
