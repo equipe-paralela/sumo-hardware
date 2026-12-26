@@ -70,7 +70,7 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         end
 
         PWR("external power source"):::component_VBT
-        PWR ==>|"1S - 6S"| MINI360
+        PWR ==>|"30V"| MINI360
 
         USB("USB-C connector"):::component_5V0
         USB --->|"DATA"| ESP
