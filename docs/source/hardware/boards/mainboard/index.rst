@@ -201,4 +201,5 @@ Peripherals
 Limitations
 ===========
 
-Resistive voltage dividers used only allow **unidirectional communication** on most inputs pins due to the ESP32-S3 3V3 operating voltage.
+With sensors connections passing by the multiplexer connecting, interruptions are not possible. Therefore, measures must use polling techniques to read sensor values.
+
