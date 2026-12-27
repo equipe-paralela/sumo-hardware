@@ -224,7 +224,7 @@ All connections marked as 5V tolerant have a `BSS138 <https://www.onsemi.com/pub
     * - GPIO 00
       - 27
       - disconnected
-      - 
+      -
     * - GPIO 01
       - 39
       - ``RC_CH1_3V3``
@@ -236,7 +236,7 @@ All connections marked as 5V tolerant have a `BSS138 <https://www.onsemi.com/pub
     * - GPIO 03
       - 15
       - disconnected
-      - 
+      -
     * - GPIO 04
       - 4
       - ``LRGB_DIN_3V3``
@@ -288,7 +288,7 @@ All connections marked as 5V tolerant have a `BSS138 <https://www.onsemi.com/pub
     * - GPIO 16
       - 9
       - disconnected
-      - 
+      -
     * - GPIO 17
       - 10
       - ``MUX_SEL0_3V3``
@@ -300,11 +300,11 @@ All connections marked as 5V tolerant have a `BSS138 <https://www.onsemi.com/pub
     * - GPIO 19
       - 13
       - ``USB_D-_5V``
-      - 
+      -
     * - GPIO 20
       - 14
       - ``USB_D+_5V``
-      - 
+      -
     * - GPIO 21
       - 23
       - ``MUX_SEL2_3V3``
@@ -344,11 +344,11 @@ All connections marked as 5V tolerant have a `BSS138 <https://www.onsemi.com/pub
     * - GPIO 45
       - 26
       - disconnected
-      - 
+      -
     * - GPIO 46
       - 16
       - disconnected
-      - 
+      -
     * - GPIO 47
       - 24
       - ``ESC_R_3V3``
