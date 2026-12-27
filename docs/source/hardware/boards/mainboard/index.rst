@@ -119,19 +119,34 @@ z          ``21.5 mm`` height
 Operating Voltages
 ------------------
 
+There are 2 possible mutual excludent power sources for the project described below:
+
 .. tab-set::
 
-    .. tab-item:: 4.2V to 25.2V
+    .. tab-item:: ESC or USB
 
-        1. leave the ``U1`` **soldered**
-        2. leave the ``D1`` LED and ``R18`` resistor **populated**
+        The `AMS1117-3.3 <http://www.advanced-monolithic.com/pdf/ds1117.pdf>`_ is low drop-out linear voltage regulator used to convert 5V from the ESCs and USB connectors into 3V3.
+
+        1. leave the ``U2`` **unsoldered**
+        2. leave the ``D9`` LED and ``R3`` resistor **unpopulated**
+        3. supply input voltage to the ``5V0`` pin via ESCs
+
+        .. note::
+
+            The USB connector has a reverse polarity protection with a `AO3401A <http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf>`_ P-channel MOSFET, and a `BZT52B10 <https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf>`_ zener diode to avoid damages from incorrect connections.
+
+    .. tab-item:: External LiHV Battery
+
+        The Mini 360 DC-DC buck converter is a switching regulator used to convert up to 6S LiHV battery voltages into 5V that is them converted to 3V3 by the low drop-out linear voltage regulator.
+
+        1. leave the ``U2`` **soldered**
+        2. leave the ``D9`` LED and ``R3`` resistor **populated**
         3. supply input voltage to the ``VIN`` pin via external power
 
-    .. tab-item:: 5V
+        .. note::
 
-        1. leave the ``U1`` **unsoldered**
-        2. leave the ``D1`` LED and ``R18`` resistor **unpopulated**
-        3. supply input voltage to the ``5V0`` pin via ESCs
+            The Mini 360 DC-DC buck converter is only an alternative power source.
+
 
 Limitations
 ===========
