@@ -1,10 +1,10 @@
 Mainboard
 #########
 
-:Version: v2
+:Version: v3
 :Author: Guilherme Nunes Trofino
 
-Designed for both autonomous and radio-controlled competitive robotics sumo categories using the `ESP32-S3 <https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/index.html>`_ microcontroller with closed-loop motor control using independent encoders and up to 16 sensors via an onboard `CD74HC4067M <https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf>`_ multiplexer.
+Designed for 3kgs sumo robots in autonomous and radio-controlled modes using the `ESP32-S3 <https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/index.html>`_ microcontroller.
 
 Files
 =====
