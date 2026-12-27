@@ -1,3 +1,5 @@
+.. _board-line:
+
 Line
 ####
 

@@ -1,3 +1,5 @@
+.. _board-encoder:
+
 Encoder
 #######
 
