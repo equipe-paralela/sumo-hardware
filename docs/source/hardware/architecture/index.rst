@@ -20,12 +20,15 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
         classDef component_5V0 fill:#ffffff, stroke:#ffaa00, stroke-width:2px, color:#000
         classDef component_VBT fill:#ffffff, stroke:#aa0000, stroke-width:2px, color:#000
 
+        style FAILSAFE      fill:#fff, stroke:#000, stroke-width:1.25px
+        style IMU           fill:#fff, stroke:#000, stroke-width:1.25px
+        style LEDS          fill:#fff, stroke:#000, stroke-width:1.25px
         style MAINBOARD     fill:#fff, stroke:#000, stroke-width:1.25px
         style MUX           fill:#fff, stroke:#000, stroke-width:1.25px
         style POWER         fill:#fff, stroke:#000, stroke-width:1.25px
+        style RCC           fill:#fff, stroke:#000, stroke-width:1.25px
         style L_MOTOR       fill:#fff, stroke:#000, stroke-width:1.25px
         style R_MOTOR       fill:#fff, stroke:#000, stroke-width:1.25px
-        style COMMUNICATION fill:#fff, stroke:#000, stroke-width:1.25px
         style SENSORS       fill:#fff, stroke:#000, stroke-width:1.25px
 
         linkStyle default stroke:#000000, color:#000000, stroke-width:1px;
@@ -36,6 +39,13 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
 
             subgraph IMU ["inertial measurement unit"]
                 ICM45686("ICM-45686"):::component_3V3
+                HEADER("header"):::component_3V3
+
+                HEADER <==>|"3V3"| ICM45686
+            end
+
+            subgraph LEDS ["RGB LEDs"]
+                WS2812B1("WS2812B"):::component_3V3
             end
 
             subgraph MUX ["multiplexer"]
@@ -45,67 +55,57 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
                 CD74HC <==>|"5V"| BSS1381
             end
 
-            LEV("level shifter"):::component_3V3
-
             subgraph POWER ["power"]
                 MINI360("MINI360"):::component_5V0
                 AMS1117("AMS1117-3"):::component_3V3
+                USB("USB-C"):::component_5V0
 
                 MINI360 ==>|"5V"| AMS1117
+                USB ==>|"5V"| AMS1117
             end
 
             subgraph RCC ["radio receiver"]
                 RM86V2("RadioMaster R86V2"):::component_5V0
                 BSS1382("BSS138"):::component_3V3
 
-                RM86V2 ==>|"5V"| BSS1382
+                RM86V2 ==>|"6x PWM"| BSS1382
             end
 
             ICM45686 <-->|"4x SPI or 2x I2C"| ESP
             BSS1381 <--> ESP
             BSS1382 --> ESP
-            LEV     --> ESP
-
             AMS1117 ==>|"3V3"| ESP
+            USB --->|"2x DATA"| ESP
+            ESP -->|"1x RTM"| WS2812B1
         end
 
         PWR("external power source"):::component_VBT
         PWR ==>|"30V"| MINI360
 
-        USB("USB-C connector"):::component_5V0
-        USB --->|"DATA"| ESP
-        USB ===>|"5V"| AMS1117
+        subgraph FAILSAFE ["failsafe"]
+            MS("MicroStart"):::component_3V3
+            IR("VS1838B"):::component_3V3
+            WS2812B2("WS2812B"):::component_3V3
+
+            MS <---->|"2x GPIO"| ESP
+            IR ---->|"1x GPIO" | ESP
+            WS2812B1 -->|"1x RTM"| WS2812B2
+        end
 
         subgraph L_MOTOR ["L motor"]
             ENC_L("encoder"):::component_3V3
             ESC_L("ESC"):::component_5V0
 
-            ENC_L ---->|"2x A/B or 1x PWM"| ESP
-            ESP   -->  |"1x PWM"| ESC_L
+            ENC_L ---->|"2x A/B"| ESP
+            ESP   --->  |"1x PWM"| ESC_L
         end
-
-        subgraph LEDS ["RGB LEDs"]
-            WS2812B("WS2812B"):::component_3V3
-            ESP -->|"1x RTM"| WS2812B
-        end
-
-        CONN("12x extra connectors"):::component_5V0
-        ESP -->|"1x RTM"| CONN
 
         subgraph R_MOTOR ["R motor"]
             ENC_R("encoder"):::component_3V3
             ESC_R("ESC"):::component_5V0
 
-            ENC_R ---->|"2x A/B or 1x PWM"| ESP
-            ESP   -->  |"1x PWM"| ESC_R
-        end
-
-        subgraph COMMUNICATION ["communication"]
-            RADIO("2.4 GHz radio receiver"):::component_5V0
-            IR("infrared receiver"):::component_5V0
-
-            RADIO --->|"6x PWM"| LEV
-            IR    --->|"1x IO" | LEV
+            ENC_R ---->|"2x A/B"| ESP
+            ESP   --->  |"1x PWM"| ESC_R
         end
 
         subgraph SENSORS ["sensors"]
@@ -116,9 +116,9 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
             QRE -->|"4x IO"| CD74HC
         end
 
-        linkStyle 0,6 stroke:#ffaa00, color:#000000, stroke-width:4px;
-        linkStyle 3   stroke:#00aa00, color:#000000, stroke-width:4px;
-        linkStyle 4   stroke:#aa0000, color:#000000, stroke-width:4px;
+        linkStyle 1,2,3,4,9,19,20                   stroke:#ffaa00, color:#000000, stroke-width:4px;
+        linkStyle 0,5,6,7,8,10,12,13,14,15,16,17,18 stroke:#00aa00, color:#000000, stroke-width:4px;
+        linkStyle 11                                stroke:#aa0000, color:#000000, stroke-width:4px;
 
 .. note::
 
