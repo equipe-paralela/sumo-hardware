@@ -153,11 +153,11 @@ There are 2 possible mutual excludent power sources for the project described be
 Peripherals
 -----------
 
-.. dropdown:: Addresable RGB LEDs
+.. dropdown:: Addressable RGB LEDs
     :animate: fade-in-slide-down
     :icon: cpu
 
-    Addresable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
+    Addressable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
 
     .. note::
 
