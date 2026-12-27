@@ -123,3 +123,13 @@ The hardware design architecture is described with `Mermaid <https://mermaid.js.
 .. note::
 
     Only the main connections are described, check the board pages for details.
+
+The inputs are in the left and the outputs are in the right, meaning that information goes from the sensors, is processed by the ESP32-S3, and then the actuators are controlled. Each block represents a physical structure in the project, either a mechanical part or PCB board.
+
+In the next pages each PCB board will be explained in details. In the diagram, each color represent an operating voltage:
+
+- red: up to 30V from an external power source
+- yellow: 5V from either the ESCs, the USB-C or the MINI360 regulator
+- green: 3V3 from the AMS1117-3 regulator
+
+Most devices receive the expected nominal voltage with the exceptions being the data lines from the USD to the ESP that connect 5V directly to the ESP, and the PWM lines from the ESP to the ESCs that connect 3V3 directly to the ESCs.
