@@ -96,11 +96,11 @@ Communication
 
     .. tab-item:: I2C
 
-        Pull-up resistors on the bottom with the SCK and SDA pins.
+        The SCK and SDA lines use the default ESP32-S3 pins described in the :ref:`pinout-mainboard` section and are available in the IMU connector.
 
     .. tab-item:: SPI
 
-        SCK, MISO and MOSI pins on the center connector of the board.
+        The CSn, SCK, MISO and MOSI lines use the default ESP32-S3 pins described in the :ref:`pinout-mainboard` section and are available in the IMU connector.
 
 
 Dimensions
