@@ -157,7 +157,7 @@ Peripherals
     :animate: fade-in-slide-down
     :icon: cpu
 
-    Addressable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
+    Addresable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
 
     .. note::
 
