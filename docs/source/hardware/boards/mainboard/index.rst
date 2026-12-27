@@ -147,6 +147,56 @@ There are 2 possible mutual excludent power sources for the project described be
 
             The Mini 360 DC-DC buck converter is only an alternative power source.
 
+Peripherals
+-----------
+
+.. dropdown:: Addresable RGB LEDs
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    Addressable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
+
+    .. note::
+
+        The `WS2812B <https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf>`_ RGB LEDs are not rated for 3V3 operation but they work with both 3V3 power and signals. If necessary, change their voltage to the 5V rating.
+
+.. dropdown:: Encoder
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    External board available at the :ref:`board-encoder` page.
+
+.. dropdown:: Failsafe
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    External board available at the :ref:`board-failsafe` page.
+
+.. dropdown:: IMU
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    The `ICM-45686 <https://www.mouser.com/catalog/specsheets/TDK_DS_000577_ICM_45686.pdf>`_ is a high-performance dual interface 6-axis MEMS MotionTracking device that supports both I2C and SPI communication used to refine the robots control.
+
+.. dropdown:: Multiplexer
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    The `CD74HC4067M <https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf>`_ is 16 channel multiplexer used to connect multiple sensor into a single ESP32-S3 ADC channel via firmware polling for:
+
+    - 4 line sensors
+
+    - 6 obstacle sensors
+
+    .. note::
+
+        External board available at the :ref:`board-line` page.
+
+.. dropdown:: Radio Receiver
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    The `RadioMaster R86V2 <https://radiomasterrc.com/products/r86-receiver>`_ receiver is a 6-channel 2.4 GHz radio receiver compatible with Frsky D8 / D16 and Futaba SFHSS protocols used to receive signals from a radio controller such as the `RadioMaster Pocket <https://radiomasterrc.com/collections/pocket-radio>`_.
 
 Limitations
 ===========
