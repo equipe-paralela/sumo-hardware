@@ -2314,8 +2314,8 @@
 		)
 	)
 	(rectangle
-		(start 115.57 54.61)
-		(end 138.43 90.17)
+		(start 121.92 54.61)
+		(end 144.78 90.17)
 		(stroke
 			(width 0)
 			(type dash)
