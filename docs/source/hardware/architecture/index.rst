@@ -128,8 +128,12 @@ The inputs are in the left and the outputs are in the right, meaning that inform
 
 In the next pages each PCB board will be explained in details. In the diagram, each color represent an operating voltage:
 
-- red: up to 30V from an external power source
-- yellow: 5V from either the ESCs, the USB-C or the MINI360 regulator
-- green: 3V3 from the AMS1117-3 regulator
+.. raw:: html
+
+    <ul>
+        <li><span style="color:#aa0000"><b>red</b></span>: up to 30V from an external power source</li>
+        <li><span style="color:#ffaa00"><b>yellow</b></span>: 5V from either the ESCs, the USB-C or the MINI360 regulator</li>
+        <li><span style="color:#00aa00"><b>green</b></span>: 3V3 from the AMS1117-3 regulator</li>
+    </ul>
 
 Most devices receive the expected nominal voltage with the exceptions being the data lines from the USD to the ESP that connect 5V directly to the ESP, and the PWM lines from the ESP to the ESCs that connect 3V3 directly to the ESCs.
