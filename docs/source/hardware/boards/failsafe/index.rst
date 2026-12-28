@@ -198,3 +198,40 @@ Limitations
 
 With no voltage regulators in the board, the only operating voltage accepted is 3V3.
 
+.. _pinout-failsafe:
+
+Pinout
+======
+
+.. list-table::
+    :align: center
+    :header-rows: 1
+
+    * - Connector Number
+      - Connection Name
+      - Connection Description
+      - 5V Tolerant
+    * - 1
+      - ``GND``
+      - Power connection to ground
+      - 
+    * - 2
+      - ``3V3``
+      - Power connection to 3V3
+      - 
+    * - 3
+      - ``IR_OUT_3V3``
+      - Infrared receiver VS1838B raw signal
+      - no
+    * - 4
+      - ``MS_OUT_3V3``
+      - Infrared receiver MicroStart decoded signal
+      - no
+    * - 5
+      - ``MS_NRST_3V3``
+      - Infrared receiver MicroStart reset signal.
+      - no
+    * - 6
+      - ``LRGB_DIN_3V3``
+      - Addressable RGB LEDs data input.
+      - no
