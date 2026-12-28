@@ -214,11 +214,11 @@ Pinout
     * - 1
       - ``GND``
       - Power connection to ground
-      - 
+      -
     * - 2
       - ``3V3``
       - Power connection to 3V3
-      - 
+      -
     * - 3
       - ``IR_OUT_3V3``
       - Infrared receiver VS1838B raw signal
