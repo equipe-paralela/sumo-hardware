@@ -109,9 +109,9 @@ Dimensions
 ========== =========== ======
 Coordinate Dimension   Name
 ========== =========== ======
-x          ``50.0 mm`` length
-y          ``70.0 mm`` width
-z          ``21.5 mm`` height
+x          ``70.0 mm`` length
+y          ``12.5 mm`` width
+z          ``18.0 mm`` height
 ========== =========== ======
 
 Operating Voltages
