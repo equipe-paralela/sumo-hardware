@@ -7,7 +7,7 @@ Failsafe
 :Version: v1
 :Author: Guilherme Nunes Trofino
 
-lorem ipsum.
+These project is designed to receive the infrared signals from both a VS1838B receiver and a JSumo MicroStart and act as a failsafe trigger for the autonomous 3kgs sumo robots mode.
 
 Files
 =====
