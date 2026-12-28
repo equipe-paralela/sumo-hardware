@@ -129,6 +129,68 @@ There is only 1 possible power sources for the project described below:
 
             The 3V3 connection has a reverse polarity protection with a `AO3401A <http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf>`_ P-channel MOSFET, and a `BZT52B10 <https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf>`_ zener diode to avoid damages from incorrect connections.
 
+Peripherals
+-----------
+
+.. dropdown:: Addressable RGB LEDs
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    Addressable RGB LEDs used to signal the firmware status. Each LED is connected in sequence from the previous.
+
+    .. note::
+
+        The `WS2812B <https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf>`_ RGB LEDs are not rated for 3V3 operation but they work with both 3V3 power and signals. If necessary, change their voltage to the 5V rating.
+
+.. dropdown:: Infrared Receiver, VS1838B
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    The `VS1838B <https://www.sivago.com.cn/upload/pdf/2022/VS1838B.pdf>`_ is an active low 38 kHz infrared receiver module capable of receiving the `Sony SIRC protocol <https://www.sbprojects.net/knowledge/ir/sirc.php>`_ raw signals.
+
+    .. note::
+
+        Decoding the received signals is responsability of the host via firware.
+
+.. dropdown:: Infrared Receiver, MicroStart
+    :animate: fade-in-slide-down
+    :icon: cpu
+
+    The `MicroStart <https://www.jsumo.com/microstart-sumo-minisumo-robot-start-module>`_ is a decoder for the `Sony SIRC protocol <https://www.sbprojects.net/knowledge/ir/sirc.php>`_ capable of decoding and converting raw signals into an high or low pulse according to the following state table:
+
+    .. list-table::
+        :align: center
+        :header-rows: 1
+
+        * - Decoded Command
+          - Previous State
+          - Current State
+          - ``MS_OUT_3V3``
+        * -
+          - ``WAITING``
+          - ``WAITING``
+          - 0V, low
+        * - button 1
+          - ``WAITING``
+          - ``READY``
+          - 0V, low
+        * - button 2
+          - ``READY``
+          - ``START``
+          - 3V3, high
+        * - button 3
+          - ``START``
+          - ``STOP``
+          - 0V, low
+        * -
+          - ``STOP``
+          - ``STOP``
+          - 0V, low
+
+    The MicroStart starts at a ``WAITING`` state and transitions sequentially as follows: ``WAITING``, ``READY``, ``START``, and ``STOP``.
+
+    .. note::
+        When in the ``STOP`` state, a full power reset is required to return to the ``WAITING`` state.
 
 
 Limitations
