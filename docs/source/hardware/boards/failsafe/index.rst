@@ -92,6 +92,15 @@ Files
 Features
 ========
 
+Communication
+-------------
+
+.. tab-set::
+
+    .. tab-item:: GPIO
+
+        All pins described in the :ref:`pinout-failsafe` section are GPIO only, no communication protocol is available.
+
 Dimensions
 ----------
 
