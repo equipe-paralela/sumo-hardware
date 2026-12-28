@@ -150,7 +150,7 @@ Peripherals
 
     .. note::
 
-        Decoding the received signals is responsability of the host via firware.
+        Decoding the received signals is responsibility of the host via firmware.
 
 .. dropdown:: Infrared Receiver, MicroStart
     :animate: fade-in-slide-down
