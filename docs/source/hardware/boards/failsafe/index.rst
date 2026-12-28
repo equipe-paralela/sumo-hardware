@@ -117,6 +117,18 @@ z          ``18.0 mm`` height
 Operating Voltages
 ------------------
 
+There is only 1 possible power sources for the project described below:
+
+.. tab-set::
+
+    .. tab-item:: 3V3
+
+        There is no voltage regulators in the board, the 3V3 voltage must be provided externally.
+
+        .. note::
+
+            The 3V3 connection has a reverse polarity protection with a `AO3401A <http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf>`_ P-channel MOSFET, and a `BZT52B10 <https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf>`_ zener diode to avoid damages from incorrect connections.
+
 
 
 Limitations
