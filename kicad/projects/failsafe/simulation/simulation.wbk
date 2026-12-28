@@ -29,7 +29,7 @@
       "margins": {
         "bottom": 45,
         "left": 70,
-        "right": 160,
+        "right": 70,
         "top": 30
       },
       "measurements": [],
@@ -62,6 +62,10 @@
         ".probe allp"
       ],
       "dottedSecondary": true,
+      "legend": {
+        "x": 1231,
+        "y": 68
+      },
       "margins": {
         "bottom": 45,
         "left": 70,
