@@ -196,4 +196,5 @@ Peripherals
 Limitations
 ===========
 
-lorem ipsum.
+With no voltage regulators in the board, the only operating voltage accepted is 3V3.
+
