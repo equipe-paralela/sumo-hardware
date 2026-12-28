@@ -3548,7 +3548,7 @@
 		)
 		(uuid "00676a02-0d94-4682-9a36-2e2fe3b300fc")
 	)
-	(hierarchical_label "MS_RST_3V3"
+	(hierarchical_label "MS_NRST_3V3"
 		(shape input)
 		(at 50.8 132.08 180)
 		(effects

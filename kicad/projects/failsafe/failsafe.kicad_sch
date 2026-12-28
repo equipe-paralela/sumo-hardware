@@ -3073,9 +3073,9 @@
 				(justify left)
 			)
 		)
-		(pin "MS_RST_3V3" input
+		(pin "MS_NRST_3V3" input
 			(at 63.5 124.46 180)
-			(uuid "78f23ed2-1341-4c09-a156-7c5304e0b1be")
+			(uuid "39161b85-f0c4-4b2e-95da-35038fa6a08c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3159,9 +3159,9 @@
 				(justify right)
 			)
 		)
-		(pin "MS_RST_3V3" output
+		(pin "MS_NRST_3V3" output
 			(at 50.8 124.46 0)
-			(uuid "f0b73fae-4c82-48b2-9bac-3f9b75da972d")
+			(uuid "d515f9a1-841a-4c28-9e6f-a21bcb60e7e2")
 			(effects
 				(font
 					(size 1.27 1.27)

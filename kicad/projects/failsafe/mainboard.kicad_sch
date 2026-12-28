@@ -2994,7 +2994,7 @@
 		)
 		(uuid "06fd71db-5666-41f4-9560-a5121068cfcf")
 	)
-	(hierarchical_label "MS_RST_3V3"
+	(hierarchical_label "MS_NRST_3V3"
 		(shape output)
 		(at 78.74 81.28 0)
 		(effects
