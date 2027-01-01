@@ -1,6 +1,9 @@
+.. _board-line:
+
 Line
 ####
 
+:Date: 2026-08-11
 :Version: v1
 :Author: Guilherme Nunes Trofino
 
