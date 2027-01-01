@@ -3885,7 +3885,7 @@
 			(uuid "2308abb6-a2af-42f8-a481-bc9342851f36")
 		)
 		(embedded_fonts no)
-		(model "/home/guilherme-nunes-trofino/Documents/git/sumo-hardware/kicad/library/3d_models/Connector_JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical.step"
+		(model "${KIPRJMOD}/../../library/3d_models/Connector_JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical.step"
 			(offset
 				(xyz 2.25 1.5 4.5)
 			)
@@ -30050,7 +30050,7 @@
 			(at -8 5 90)
 			(size 3.999998 2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "/power/VBAT_3V3")
+			(net "/power/VBAT_5V")
 			(pinfunction "VOUT_3")
 			(pintype "power_out")
 			(uuid "54cfee87-e2af-4888-8f7c-e3a6a20a5a36")
@@ -30234,7 +30234,7 @@
 			(at -0.725 0 90)
 			(size 0.3 0.3)
 			(layers "B.Cu" "B.Mask")
-			(net "/power/VBAT_3V3")
+			(net "/power/VBAT_5V")
 			(pinfunction "A_1")
 			(pintype "passive")
 			(zone_connect 2)
@@ -41085,7 +41085,7 @@
 		(end 135 113.3)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "/power/VBAT_3V3")
+		(net "/power/VBAT_5V")
 		(uuid "23ddd904-8294-44a9-b020-20725d9139c2")
 	)
 	(segment
@@ -41093,7 +41093,7 @@
 		(end 132.5 114.5)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "/power/VBAT_3V3")
+		(net "/power/VBAT_5V")
 		(uuid "7f39b64a-1ad9-4f0b-9794-d0510fc05377")
 	)
 	(segment
@@ -41101,7 +41101,7 @@
 		(end 133.8 114.5)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "/power/VBAT_3V3")
+		(net "/power/VBAT_5V")
 		(uuid "f16f1456-9fd2-4fb0-bb42-c9b94496fb3b")
 	)
 	(zone
