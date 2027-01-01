@@ -4736,7 +4736,7 @@
 		)
 		(uuid "fe4bc56e-27d8-4922-8871-7b07740164f4")
 	)
-	(label "VBAT_3V3"
+	(label "VBAT_5V"
 		(at 82.55 147.32 0)
 		(effects
 			(font
