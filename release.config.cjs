@@ -107,6 +107,21 @@ module.exports = {
             label: "Encoder Schematic PDF"
           },
           {
+            path: "kicad/projects/failsafe/exports/failsafe.zip",
+            name: "failsafe-GER-${nextRelease.gitTag}.zip",
+            label: "Failsafe Gerber Files"
+          },
+          {
+            path: "kicad/projects/failsafe/exports/failsafe.step",
+            name: "failsafe-PCB-${nextRelease.gitTag}.step",
+            label: "Failsafe PCB STEP"
+          },
+          {
+            path: "kicad/projects/failsafe/exports/failsafe.pdf",
+            name: "failsafe-SCH-${nextRelease.gitTag}.pdf",
+            label: "Failsafe Schematic PDF"
+          },
+          {
             path: "kicad/projects/line/exports/line.zip",
             name: "line-GER-${nextRelease.gitTag}.zip",
             label: "Line Sensor Gerber Files"

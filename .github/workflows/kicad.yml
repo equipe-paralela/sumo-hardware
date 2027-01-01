@@ -32,7 +32,7 @@ jobs:
         id: select
         run: |
           GLOBAL_FILES='equipe-paralela\.kicad_jobset|kicad/library/|kicad\.yml'
-          PROJECTS_NAMES=("encoder" "line" "mainboard")
+          PROJECTS_NAMES=("encoder" "failsafe" "line" "mainboard")
 
           base_sha="${{ github.event.pull_request.base.sha }}"
           head_sha="${{ github.sha }}"
