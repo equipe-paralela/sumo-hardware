@@ -94,8 +94,14 @@ jobs:
 
       - name: Install KiCAD 3D Models
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends kicad-packages3d
+          kicad_version=$(kicad-cli --version | grep -oP '\d+\.\d+\.\d+')
+          echo "Installing 3D models for KiCad ${kicad_version}"
+
+          rm -rf /usr/share/kicad/3dmodels
+
+          git clone --depth 1 --branch "${kicad_version}" \
+          https://gitlab.com/kicad/libraries/kicad-packages3D.git \
+          /usr/share/kicad/3dmodels
 
       - name: Execute KiCAD Jobset
         env:
@@ -138,6 +144,7 @@ jobs:
         run: |
           project_dir="${GITHUB_WORKSPACE}/kicad/projects/${{ matrix.project }}"
 
+          sudo apt-get update
           sudo apt-get install -y zip unzip
           sudo zip -r "$project_dir/exports/${{ matrix.project }}.zip" "$project_dir/exports/gerbers"
 
